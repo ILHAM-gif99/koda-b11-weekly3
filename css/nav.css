@@ -1,0 +1,51 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 72px;
+    background-color: #2C3639F7;
+    border-bottom: 2px solid black;
+}
+
+.btn-back{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#DCD7C947;
+    padding: 6px;
+    gap: 6px;
+    border-radius: 999px;
+    border: 1px solid #DCD7C947;
+}
+
+.btn-back > img{
+    width: 14px;
+    height: 14px;
+}
+
+.btn-back > a{
+    text-decoration: none;
+    color: #DCD7C9;
+}
+
+.logo{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 4px;
+}
+
+.logo > img{
+    width: 38px;
+    height: 38px;
+}
+
+.logo > p{
+    font-family: "Baloo 2";
+    color: #DCD7C9;
+    font-weight: 800;
+    font-style: bold;
+    font-size: 21px;
+}
