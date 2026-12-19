@@ -46,6 +46,7 @@
     font-family: "Baloo 2";
     color: #DCD7C9;
     font-weight: 800;
+        
     font-size: 21px;
 }
 
@@ -53,7 +54,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
 }
 
 .nav-dash{
@@ -61,10 +62,10 @@
     justify-content: center;
     align-items: center;
     gap: 8px;
+    text-decoration: none;
 }
 
-.nav-dash > a{
-    text-decoration: none;
+.nav-dash > p{
     color: #C1C4BC;
     font-family: "Space Grotesk";
     font-weight: 600px;
@@ -81,12 +82,37 @@
     gap: 8px;
 }
 
-.nav-dash-ns > a{
+.nav-dash-ns > p{
     text-decoration: none;
+    margin: 0;
     color: #D9C8B5;
     font-family: "Space Grotesk";
     font-weight: 600px;
     font-size: 14px;
+}
+
+.nav-dash-su{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #A27B5C;
+    border-radius: 999px;
+    padding: 12px;
+    text-decoration: none;
+    gap: 8px;
+}
+
+.nav-dash-su > p{
+    margin: 0;
+    color: #20282A;
+    font-family: "Space Grotesk";
+    font-weight: 600px;
+    font-size: 14px;
+}
+
+.nav-dash-su > img{
+    width: 14px;
+    height: 14px;
 }
 
 .nav-button{
@@ -127,4 +153,5 @@
     font-family: "Space Grotesk";
     font-weight: 600px;
     font-size: 10px;
+
 }
