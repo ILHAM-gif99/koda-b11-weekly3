@@ -276,6 +276,22 @@ body{
     color: #DCD7C9C7;
 }
 
+.selected{
+    background-color: #A27B5C;
+    border: 1px solid #DCD7C947;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 9px;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 9px;
+    width: 32px;
+    height: 32px;
+    font-family: "Space Grotesk";
+    font-weight: 600;
+    font-style: bold;
+    font-size: 10px;
+    color: #20282A;
+}
+
 .no:hover{
     background-color: #626f70;
     border: 1px solid #DCD7C947;
@@ -342,6 +358,28 @@ body{
     font-style: bold;
     font-size: 18px;
     color: #2C3639;
+}
+
+.order-seat{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.no-os{
+    background-color: #2C3639;
+    border-radius: 999px;
+    border: none;
+    padding: 6px 10px;
+}
+
+.no-os > p{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 600;
+    font-style: bold;
+    font-size: 12px;
+    color: #DCD7C9;
 }
 
 .receipt > p{
@@ -420,6 +458,7 @@ body{
 .input-promo{
     display: flex;
     justify-content: space-between;
+    gap: 4px;
 }
 
 .inp{
@@ -489,7 +528,7 @@ body{
     color: #2C3639;
 }
 
-.receipt > button{
+.btn-order{
     background-color: #A27B5C80;
     border-radius: 999px;
     border: none;
@@ -521,5 +560,27 @@ body{
     font-weight: 400;
     font-style: normal;
     font-size: 12px;
+    color: #20282A;
+}
+
+.btn-os{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border-radius: 999px;
+    border: none;
+    width: 340px;
+    height: 49px;
+    padding: 10px;
+    background-color: #A27B5C;
+}
+
+.btn-os > p{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 600;
+    font-style: bold;
+    font-size: 16px;
     color: #20282A;
 }
