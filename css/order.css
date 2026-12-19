@@ -480,6 +480,23 @@ body{
     color: #6F7B79;
 }
 
+.inp-isi{
+    border-radius: 999px;
+    border: 1px solid #2C363938;
+    padding: 10px;
+    width: 249px;
+    background-color: #E9E5DC;
+}
+
+.inp-isi::placeholder{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 600;
+    font-style: bold;
+    font-size: 13px;
+    color: #2C3639;
+}
+
 .input-promo > button{
     border-radius: 999px;
     background-color:#A27B5C;
