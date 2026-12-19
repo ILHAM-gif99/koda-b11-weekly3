@@ -46,7 +46,6 @@
     font-family: "Baloo 2";
     color: #DCD7C9;
     font-weight: 800;
-    font-style: bold;
     font-size: 21px;
 }
 
@@ -70,7 +69,6 @@
     font-family: "Space Grotesk";
     font-weight: 600px;
     font-size: 14px;
-    font-style: bold;
 }
 
 .nav-dash-ns{
@@ -89,7 +87,6 @@
     font-family: "Space Grotesk";
     font-weight: 600px;
     font-size: 14px;
-    font-style: bold;
 }
 
 .nav-button{
@@ -122,7 +119,6 @@
     font-family: "Space Grotesk";
     font-weight: 600px;
     font-size: 13px;
-    font-style: bold;
     margin-bottom: -10px;
 }
 
@@ -131,5 +127,4 @@
     font-family: "Space Grotesk";
     font-weight: 600px;
     font-size: 10px;
-    font-style: bold;
 }

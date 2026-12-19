@@ -44,7 +44,6 @@ body{
     font-family: sans-serif ;
     font-size: 12px;
     font-weight: 600;
-    font-style: bold;
     color: #D9C8B5;
 }
 .welcome img{
@@ -61,7 +60,7 @@ body{
 .jdl-desc{
     font-size: 38px;
     font-weight: 700;
-    font-style: bold;
+    
     color: #DCD7C9;
     font-family: "Baloo 2";
 }
@@ -100,7 +99,6 @@ body{
 .cine{
     font-family: "Space Grotesk";
     font-weight: 700;
-    font-style: bold;
     font-size: 10px;
     letter-spacing: 2px;
     color: #6F523A;
@@ -110,7 +108,6 @@ body{
     margin-top: -5px;
     font-family: "Baloo 2";
     font-weight: 800;
-    font-style: bold;
     font-size: 30px;
     color: #2C3639;
 }
@@ -130,7 +127,6 @@ body{
 .desc-tick > div > p{
     font-family: "Space Grotesk";
     font-weight: 500;
-    font-style: bold;
     font-size: 12px;
     color: #6F523A;
 }
@@ -168,7 +164,6 @@ body{
 .seat{
     font-family: "Space Grotesk";
     font-weight: 700;
-    font-style: bold;
     font-size: 9px;
     margin-bottom: -2px;
     margin-top: 20px;
@@ -177,7 +172,6 @@ body{
 .no-seat{
     font-family: "Space Grotesk";
     font-weight: 700;
-    font-style: bold;
     font-size: 12px;
 }
 
@@ -205,7 +199,6 @@ body{
 .benefits > p{
     font-family: "Space Grotesk";
     font-weight: 500;
-    font-style: bold;
     font-size: 14px;
     color: #C1C4BC;
 }
@@ -226,7 +219,6 @@ body{
     margin-top: 56px;
     font-family: "Space Grotesk";
     font-weight: 700;
-    font-style: bold;
     font-size: 10px;
     color: #6F523A;
 }
@@ -235,7 +227,6 @@ body{
     margin-top: 6px;
     font-family: "Baloo 2";
     font-weight: 700;
-    font-style: bold;
     font-size: 34px;
     color: #2C3639;
     margin-bottom: 2px;
@@ -267,7 +258,6 @@ body{
 .card-fm > label{
     font-family: "Space Grotesk";
     font-weight: 600;
-    font-style: bold;
     font-size: 14px;
     color: #2C3639;
 }
@@ -285,7 +275,6 @@ body{
 .card-fm > input::placeholder{
     font-family: "Space Grotesk";
     font-weight: 400;
-    font-style: bold;
     font-size: 14px;
     color: #6F7B79;
 }
@@ -293,7 +282,6 @@ body{
 .rekom{
     font-family: "Space Grotesk";
     font-weight: 400;
-    font-style: bold;
     font-size: 12px;
     color: #4E5B5B;
     margin-top: -2px;
@@ -305,7 +293,6 @@ body{
     border: none;
     color: #20282A;
     font-weight: 600;
-    font-style: bold;
     font-family: "Space Grotesk";
     background-color: #A27B5C;
     width: 578px;
@@ -338,11 +325,8 @@ body{
     text-decoration: none;
     color: #6F523A;
     font-weight: 700;
-    font-style: bold;
     font-size: 14px;
 }
 
-
-/* Footer */
 
 
