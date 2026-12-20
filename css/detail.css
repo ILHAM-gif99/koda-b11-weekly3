@@ -334,3 +334,65 @@ body{
     font-size: 12px;
     color: #4E5B5B;
 }
+
+.full-card{
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.card-mov{
+    display: flex;
+    justify-content: center;
+    background-color: #DCD7C90F;
+    border-radius: 18px;
+    border: 1px solid #DCD7C929;
+    padding: 15px;
+    gap: 10px;
+}
+
+
+.poster-card{
+    border-radius: 12px;
+    width: 84px;
+    height: 125px;
+}
+
+.ket-movie{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+.nm-movie{
+    margin: 0;
+    font-family: "Baloo 2";
+    font-weight: bold;
+    font-size: 21px;
+    color: #DCD7C9;
+}
+
+.time-movie{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #DCD7C9;
+    margin-top: 8px;
+}
+
+.ket-movie > a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #D9C8B5;
+    margin-top: 10px;
+    gap: 4px;
+}
