@@ -28,7 +28,7 @@ body{
 .code-film{
     position: relative;
     top: 35px;
-    left: 10px;
+    left: 220px;
     display: flex;
     background-color:#C9C2B3;
     border-radius: 999px;
@@ -340,6 +340,7 @@ body{
     justify-content: space-between;
     gap: 12px;
     margin-top: 18px;
+    margin-bottom: 110px;
 }
 
 .card-mov{
