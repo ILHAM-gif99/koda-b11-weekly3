@@ -533,10 +533,10 @@ body{
 
 .time1{
     display: flex;
-    justify-content: start;
+    justify-content: center;
     align-items: center;
     gap: 4px;
-    width: fit-content;
+    width: max-content;
 }
 
 .time1 > p{
@@ -608,5 +608,273 @@ body{
     font-weight: bold;
     font-size: 13px;
     color: #20282A;
+}
+
+@media(width < 648px){
+    .first{
+        flex-direction: column;
+        padding: 28px 24px;
+    }
+    .headline{
+        gap: 12px;
+    }
+
+    .jdl-utama{
+        font-size: 50px;
+        line-height: 40px;
+    }
+
+    .jdl-utama > span{
+        font-size: 50px;
+    }
+
+    .desc-jdl{
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .btn-top{
+        gap: 4px;
+    }
+
+    .button{
+        gap: 4px;
+        padding: 6px 8px;
+    }
+
+    .button > img{
+        width: 14px;
+        height: 14px;
+    }
+
+    .button > p{
+        font-size: 12px;
+    }
+
+    .button-2{
+        gap: 4px;
+        padding: 6px 8px;
+    }
+
+    .button-2 > img{
+        width: 14px;
+        height: 14px;
+    }
+
+    .button-2 > p{
+        font-size: 12px;
+    }
+    .info{
+        margin-top: 18px;
+    }
+
+    .card-info{
+        padding: 8px 12px;
+        margin-right: -40px;
+    }
+
+    .no{
+        font-size: 14px;
+    }
+
+    .card{
+        margin-top: 70px;
+        gap: 10px;
+        margin-bottom: -340px;
+    }
+
+    .start{
+        position: relative;
+        top: -450px;
+        right: 0px;
+    }
+
+    .start-2{
+        position: relative;
+        bottom: 150px;
+        right: -450px;;
+    }
+
+    .poster{
+        display: flex;
+        flex-direction: column;
+        width: 200px;
+        gap: 4px;
+    }
+
+    .poster > p{
+        font-size: 12px;
+    }
+
+    .time > p{
+        font-size: 10px;
+    }
+
+    .time > img{
+        width: 9px;
+        height: 9px;
+    }
+
+    .gambar > img{
+        width: 224px;
+        height: 300px;
+    }
+
+    .code-film > p{
+        font-size: 10px;
+    }
+
+    .movie-card-2{
+        position: relative;
+        top: -80px;
+        right: -120px;
+    }
+    .section-2{
+        margin-left: 24px;
+        margin-right: 24px;
+        margin-bottom: 40px;
+    }
+
+    .jdl-sect-2{
+        font-size: 32px;
+    }
+
+    .desc-sect-2{
+        font-size: 14px;
+    }
+
+    .container-card2{
+        flex-direction: column;
+    }
+
+    .card-sect2{
+        width: 370px;
+    }
+
+    .card2-sect2{
+        width: 370px;
+    }
+    
+    .container-card3{
+        display: grid;
+        grid-template-columns: repeat(2, 220px);
+    }
+
+    .gambar1 > img{
+        width: 230px;
+        height: 315px;
+    }
+
+    .code-film1{
+        top: 55px;
+        left: 165px;
+
+    }
+    .code-film1 > p{
+        font-size: 10px;
+    }
+
+    .code-date{
+        bottom: -305px;
+        right: -10px;
+    }
+    .code-date > p{
+        font-size: 10px;
+    }
+
+    .code-date > img{
+        width: 13px;
+        height: 13px;
+    }
+
+    .card-sect3{
+        width: 210px;
+        height: 210px;
+        padding: 5px 10px 0px 10px;
+    }
+
+    .category{
+        margin-bottom: -25px;
+        gap: 4px;
+    }
+
+    .genre1{
+        gap: 2px;
+        padding: 1px 4px;
+    }
+
+    .genre1 > p{
+        font-size: 8px;
+    }
+
+    .genre1 > img{
+        width: 8px;
+        height: 8px;
+    }
+
+    .action{
+        gap: 2px;
+        padding:1px 4px;
+    }
+
+    .action > p{
+        font-size: 8px;
+    }
+
+    .action > img{
+        width: 8px;
+        height: 8px;
+    }
+
+    .age{
+        padding: 1px 3px;
+    }
+
+    .age > p{
+        font-size: 8px;
+    }
+
+    .jdl-card-2{
+        font-size: 16px;
+    }
+
+    .time1 > p{
+        font-size: 10px;
+        margin-bottom: -4px;
+    }
+
+    .time1 > img{
+        width: 12px;
+        height: 12px;
+    }
+
+    .desc-card-3{
+        margin-top: 8px;
+        font-size: 12px;
+    }
+
+    .btn-sect3{
+        margin-top: 8px;
+    }
+
+    .from{
+        font-size: 9px;
+    }
+
+    .price{
+        font-size: 16px;
+    }
+
+    .btn-tick{
+        padding:8px 14px;
+    }
+
+    .btn-tick > p{
+        font-size: 10px;
+    }
+
+
+
+    
 }
 
