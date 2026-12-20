@@ -209,11 +209,12 @@ body{
     display: flex;
     background-color: #DCD7C9;
     justify-content: center;
-    gap: 20px;
+    gap: 10px;
+    width: 55%;
     border-bottom-right-radius: 28px;
     border-top-right-radius: 28px;
     padding-left: 42px;
-    padding-right: 42px;
+    padding-right: 35px;
     flex-direction: column;
 }
 
@@ -222,6 +223,7 @@ body{
     font-family: "Space Grotesk";
     font-weight: 700;
     font-size: 10px;
+    width: 100%;
     color: #6F523A;
 }
 
@@ -247,6 +249,7 @@ body{
     display: flex;
     flex-direction: column;
     gap: 10px;
+    width: 100%;
 }
 
 .card-fm{
@@ -255,6 +258,7 @@ body{
     justify-content: space-between;
     gap: 8px;
     margin-bottom: 10px;
+    width: 100%;
 }
 
 .card-fm > label{
@@ -268,7 +272,7 @@ body{
 .card-fm > input{
     border: 2px solid #2C363938;
     border-radius: 10px;
-    width: 565px;
+    width: 100%;
     height: 45px;
     background-color: #E9E5DC;
     padding-left: 10px;
@@ -297,7 +301,7 @@ body{
     font-weight: 600;
     font-family: "Space Grotesk";
     background-color: #A27B5C;
-    width: 578px;
+    width: 790px;
     height: 44px;
 }
 .sub-log{
@@ -305,6 +309,7 @@ body{
     flex-direction: column;
     justify-content: center;
     margin-bottom: 70px;
+    width: 100%;
 }
 
 .card-newacc{
@@ -361,7 +366,7 @@ body{
         gap: 10px;
         padding-left: 10px;
         padding-right: 10px;
-        width: fit-content;
+        width: 402px;
         height: fit-content;
         border-bottom-right-radius: 28px;
         border-bottom-left-radius: 28px;
@@ -369,13 +374,13 @@ body{
         border-top-left-radius: 0;
     }
     .card-fm > input{
-        width: 380px;
+        width: 95%;
         height: 45px;
         background-color: #E9E5DC;
         padding-left: 10px;
     }
     .btn-sub{
-        width: 402px;
+        width: 98%;
         height: 44px;
     }
     .sub-log{

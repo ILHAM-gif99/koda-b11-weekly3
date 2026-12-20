@@ -13,6 +13,14 @@ footer{
     gap: 20px;
 }
 
+.logo{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-top: -15px;
+}
+
+
 .desc-foot{
     display: flex;
     flex-direction: column;
@@ -93,4 +101,36 @@ footer{
     font-style: normal;
     font-size: 12px;
     margin-top: 50px;
+}
+
+@media(width < 648px){
+    footer{
+        padding: 20px 23px;
+    }
+    .top{
+        gap: 100px;
+    }
+
+    .desc-foot > p{
+        font-size: 12px;
+    }
+
+    .info{
+        display: flex;
+        justify-content: start;
+        align-items: start;
+        gap: 50px;
+    }
+
+    .exp{
+        width: fit-content;
+        gap: 12px;
+    }
+    .box{
+        width: fit-content;
+        gap: 12px;
+    }
+    .bott > p{
+    margin-top: 10px;
+}
 }
