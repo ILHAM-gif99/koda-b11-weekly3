@@ -285,3 +285,84 @@ body{
     width: 30px;
     height: 30px;
 }
+
+.section-2{
+    display: flex;
+    flex-direction: column;
+    margin-left: 42px;
+    margin-right: 42px;
+}
+
+.jdl-sect-2{
+    margin: 0;
+    font-family: "Baloo 2";
+    font-weight: bold;
+    font-size: 38px;
+    color: #DCD7C9;
+}
+
+.desc-sect-2{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 16px;
+    color: #C1C4BC;
+}
+
+.container-card2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-sect2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    background-color: #DCD7C9;
+    border-radius: 20px;
+    margin-top: 22px;
+    padding: 22px;
+    width: 410px;
+}
+
+.card2-sect2{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    background-color: #DCD7C9;
+    border-radius: 20px;
+    margin-top: 22px;
+    padding: 22px;
+    width: 410px;
+    height: 165px;
+}
+
+.icon-card-sect2{
+    width: 19px;
+    height: 19px;
+    background-color: #A27B5C;
+    padding: 12px;
+    border: none;
+    border-radius: 13px;
+}
+
+.jdl-card-2{
+    margin: 0;
+    margin-top: 19px;
+    font-family: "Baloo 2";
+    font-weight: bold;
+    font-size: 19px;
+    color: #2C3639;
+}
+
+.desc-card-2{
+    margin: 0;
+    margin-top: 10px;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 16px;
+    color: #4E5B5B;
+}
