@@ -110,8 +110,12 @@ footer{
     .top{
         gap: 100px;
     }
+    .logo{
+        margin-top: 16px;
+    }
 
     .desc-foot > p{
+        margin-top: 10px;
         font-size: 12px;
     }
 
