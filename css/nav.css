@@ -78,6 +78,7 @@
 .nav-dash-ns{
     display: flex;
     justify-content: center;
+    text-decoration: none;
     align-items: center;
     background-color: #A27B5C42;
     border-radius: 999px;
