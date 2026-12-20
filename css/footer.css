@@ -13,19 +13,33 @@ footer{
     gap: 20px;
 }
 
-.logo{
+.logo-foot{
     display: flex;
     justify-content: start;
     align-items: center;
-    margin-top: -15px;
+    gap: 8px;
 }
 
+.logo-foot > p{
+    font-family: "Baloo 2";
+    color: #DCD7C9;
+    font-weight: 800;
+    margin: 0;
+    font-size: 21px;
+}
+
+.logo-foot > img{
+    width: 38px;
+    height: 38px;
+}
 
 .desc-foot{
     display: flex;
     flex-direction: column;
     justify-content: start;
     align-items: start;
+    gap: 8px;
+    margin-top: 30px;
 }
 
 .desc-foot > p{
@@ -34,7 +48,7 @@ footer{
     font-weight: 400;
     font-style: normal;
     font-size: 14px;
-    margin-top: -10px;
+    margin-top: 10px;
     line-height: 22px;
 }
 
@@ -110,9 +124,23 @@ footer{
     .top{
         gap: 100px;
     }
-    .logo{
-        margin-top: 16px;
+    .logo-foot{
+        margin-top: 25px;
     }
+    
+    .logo-foot > p{
+        font-size: 18px;
+    }
+
+    .logo-foot > img{
+        width: 30px;
+        height: 30px;
+    }
+
+    .desc-foot{
+        margin-top: -5px;
+    }
+
 
     .desc-foot > p{
         margin-top: 10px;
