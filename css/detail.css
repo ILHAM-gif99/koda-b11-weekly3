@@ -224,6 +224,52 @@ body{
     margin-top: 18px;
 }
 
+.card-wo-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #DCD7C9;
+    border-radius: 20px;
+    width: 1370px;
+    height: auto;
+    padding: 22px;
+    margin-top: 18px;
+}
+
+.wo-show{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.message{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 22px;
+    margin-top: 13px;
+}
+
+.jdl-mes{
+    margin: 0;
+    font-family: "Baloo 2";
+    font-weight: bold;
+    font-size: 21px;
+    color: #2C3639;
+}
+
+.desc-mes{
+    margin: 0;
+    font-family: "Baloo 2";
+    font-weight: 400;
+    font-size: 14px;
+    color: #4E5B5B;
+    text-align: center;
+}
+
 .container-date{
     display: flex;
     flex-direction: column;
