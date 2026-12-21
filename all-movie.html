@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <title>CinePop</title>
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="logo-nav">
+            <img src="img/logo.png" alt="Logo">
+            <p>CinePop</p>
+        </div>
+        <div class="nav-menu">
+            <a class="nav-dash-ns" href="#">
+                <img src="img/icon-cinema.png" alt="prof">
+                <p>Now Showing</p>
+            </a>
+            <a class="nav-dash" href="#">
+                <img src="img/icon-search.png" alt="prof">
+                <p>Search movies</p>
+            </a>
+            <a class="nav-dash" href="login.html">
+                <img src="img/icon-search.png" alt="prof">
+                <p>Log in</p>
+            </a>
+            <a class="nav-dash-su" href="register.html">
+                <img src="img/icon-su.png" alt="prof">
+                <p>Sign up</p>
+            </a>
+        </div>
+    </nav>
+
+    <div class="section-all-mv">
+        <div class="banner">
+            <img src="img/icon-cinema.png" alt="cinema">
+            <p>Now showing in town</p>
+        </div>
+        <p class="jdl-sect-2">Now Showing</p>
+        <div class="desc-2">
+            <p class="desc-sect-2">Fresh picks on the marquee. Tap a movie for details and showtimes.</p>
+            <a class="all-mv" href="all-movie.html">
+                <img src="img/icon-reset-filter.png" alt="#">
+                <p>Clear filters</p>
+            </a>
+        </div>
+        <div class="card-all-mv">
+            <div class="filters">
+                <div class="jdl-filter">
+                    <div>
+                        <img src="img/icon-jdl-filter.png" alt="filter">
+                        <p>Filters</p>
+                    </div>
+                    <a class="collapse" href="#">
+                        Collapse
+                        <img src="img/icon-collapse.png" alt="dropdown">
+                    </a>
+                </div>
+                <p class="desc-filter">All active movies are included. Hidden movies <br>
+                    never appear.</p>
+                <form action="#">
+                    <div class="input">
+                        <label for="search-mv">Search movies</label>
+                        <input class="inp-filter" id="search" name="search" type="text"
+                            placeholder="Title, genre, or rating">
+                    </div>
+                    <div class="input">
+                        <label for="search-mv">Age Rating</label>
+                        <select class="opt-filter" name="age">
+                            <option value="">All ratings</option>
+                        </select>
+                    </div>
+                    <div class="input">
+                        <label for="search-mv">Runtime</label>
+                        <select class="opt-filter" name="runtime">
+                            <option value="">Any runtime</option>
+                        </select>
+                    </div>
+                    <div class="input">
+                        <label for="search-mv">Availability</label>
+                        <select class="opt-filter" name="availability">
+                            <option value="">Availability</option>
+                        </select>
+                    </div>
+                    <div class="input">
+                        <label for="search-mv">Max price</label>
+                        <select class="opt-filter" name="max-price">
+                            <option value="">Max price</option>
+                        </select>
+                    </div>
+                    <div class="input">
+                        <label for="search-mv">Sort by</label>
+                        <select class="opt-filter" name="age">
+                            <option value="">Featured</option>
+                        </select>
+                    </div>
+                </form>
+                <fieldset class="genres">
+                    <legend>Genre</legend>
+                    <div class="all-genre">
+                        <div class="genres2">
+                            <img src="img/icon-adven.png" alt="time">
+                            <p>All genres</p>
+                        </div>
+                        <div class="genres1">
+                            <img src="img/icon-adven.png" alt="time">
+                            <p>Action</p>
+                        </div>
+                        <div class="genres1">
+                            <img src="img/icon-adven.png" alt="time">
+                            <p>Comedy</p>
+                        </div>
+                        <div class="genres1">
+                            <img src="img/icon-adven.png" alt="time">
+                            <p>Sci-Fi</p>
+                        </div>
+                        <div class="genres1">
+                            <img src="img/icon-adven.png" alt="time">
+                            <p>Drama</p>
+                        </div>
+                        <div class="genres1">
+                            <img src="img/icon-adven.png" alt="time">
+                            <p>Horror</p>
+                        </div>
+                        <div class="genres1">
+                            <img src="img/icon-adven.png" alt="time">
+                            <p>Animation</p>
+                        </div>
+                        <div class="genres1">
+                            <img src="img/icon-adven.png" alt="time">
+                            <p>Adventure</p>
+                        </div>
+                        <div class="genres1">
+                            <img src="img/icon-adven.png" alt="time">
+                            <p>Romance</p>
+                        </div>
+                        <div class="genres1">
+                            <img src="img/icon-adven.png" alt="time">
+                            <p>Thriller</p>
+                        </div>
+                        <div class="genres1">
+                            <img src="img/icon-adven.png" alt="time">
+                            <p>Crime</p>
+                        </div>
+                    </div>
+                    <p>Select one or more genres. Results <br>
+                        include movies that match any selected <br>
+                        genre.</p>
+                </fieldset>
+            </div>
+            <div class="movies-all">
+                <div class="movie-card-sect3">
+                    <div class="gambar1">
+                        <div class="code-film1">
+                            <p>PG-13</p>
+                        </div>
+                        <div class="code-date">
+                            <img src="img/icon-time.png" alt="">
+                            <p>Next: Tue, 22 Dec</p>
+                        </div>
+                        <img src="img/poster-avg.png" alt="#">
+                    </div>
+                    <div class="card-sect3">
+                        <div class="category">
+                            <div class="genre1">
+                                <img src="img/icon-genre-sci.png" alt="time">
+                                <p>Sci-Fi</p>
+                            </div>
+                            <div class="action">
+                                <img src="img/icon-action.png" alt="time">
+                                <p>Action</p>
+                            </div>
+                            <div class="age">
+                                <p>+1</p>
+                            </div>
+                        </div>
+                        <p class="jdl-card-2">Avengers: Doomsday</p>
+                        <div class="time1">
+                            <img src="img/icon-time1.png" alt="time">
+                            <p>2h 31m</p>
+                        </div>
+                        <p class="desc-card-3">
+                            Beloved heroes from three distinct
+                            universes <br> are set on a deadly collision
+                            course and face an existential threat…
+                        </p>
+                        <div class="btn-sect3">
+                            <div class="desc-price">
+                                <p class="from">FROM</p>
+                                <p class="price">Rp 40.000</p>
+                            </div>
+                            <a class="btn-tick" href="#">
+                                <p>Get tickets</p>
+                                <img src="img/icon-next.png" alt="next">
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="movie-card-sect3">
+                    <div class="gambar1">
+                        <div class="code-film1">
+                            <p>PG-13</p>
+                        </div>
+                        <div class="code-date">
+                            <img src="img/icon-time.png" alt="">
+                            <p>Next: Tue, 22 Dec</p>
+                        </div>
+                        <img src="img/poster-nunu.png" alt="#">
+                    </div>
+                    <div class="card-sect3">
+                        <div class="category">
+                            <div class="genre1">
+                                <img src="img/icon-genre-sci.png" alt="time">
+                                <p>Sci-Fi</p>
+                            </div>
+                            <div class="genre1">
+                                <img src="img/icon-adven.png" alt="time">
+                                <p>Adventure</p>
+                            </div>
+                        </div>
+                        <p class="jdl-card-2">Dune: Part Three</p>
+                        <div class="time1">
+                            <img src="img/icon-time1.png" alt="time">
+                            <p>2h 31m</p>
+                        </div>
+                        <p class="desc-card-3">
+                            Nearly two decades after he seized
+                            control of the Imperium, Paul Atreides
+                            is now a ruthless Emperor, and must…
+                        </p>
+                        <div class="btn-sect3">
+                            <div class="desc-price">
+                                <p class="from">FROM</p>
+                                <p class="price">Rp 40.000</p>
+                            </div>
+                            <a class="btn-tick" href="#">
+                                <p>Get tickets</p>
+                                <img src="img/icon-next.png" alt="next">
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="movie-card-sect3">
+                    <div class="gambar1">
+                        <div class="code-film1">
+                            <p>PG-13</p>
+                        </div>
+                        <div class="code-date">
+                            <img src="img/icon-time.png" alt="">
+                            <p>No showtimes yet</p>
+                        </div>
+                        <img src="img/poster-spiderman.png" alt="#">
+                    </div>
+                    <div class="card-sect3">
+                        <div class="category">
+                            <div class="genre1">
+                                <img src="img/icon-genre-sci.png" alt="time">
+                                <p>Sci-Fi</p>
+                            </div>
+                            <div class="action">
+                                <img src="img/icon-action.png" alt="time">
+                                <p>Action</p>
+                            </div>
+                            <div class="age">
+                                <p>+1</p>
+                            </div>
+                        </div>
+                        <p class="jdl-card-2">Spider-Man: Brand New
+                            Day</p>
+                        <div class="time1">
+                            <img src="img/icon-time1.png" alt="time">
+                            <p>2h 25m</p>
+                        </div>
+                        <p class="desc-card-3">
+                            Fighting crime full-time as Spider-Man
+                            in a world that doesn't remember
+                            him-and the pressure of seeing his old
+                        </p>
+                        <div class="btn-sect3">
+                            <div class="desc-price">
+                                <p class="from">FROM</p>
+                                <p class="price">-</p>
+                            </div>
+                            <a class="btn-tick" href="#">
+                                <p>Get tickets</p>
+                                <img src="img/icon-next.png" alt="next">
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="movie-card-sect3">
+                    <div class="gambar1">
+                        <div class="code-film1">
+                            <p>PG-13</p>
+                        </div>
+                        <div class="code-date">
+                            <img src="img/icon-time.png" alt="">
+                            <p>Next: Tue, 22 Dec</p>
+                        </div>
+                        <img src="img/poster-hail.png" alt="#">
+                    </div>
+                    <div class="card-sect3">
+                        <div class="category">
+                            <div class="genre1">
+                                <img src="img/icon-genre-sci.png" alt="time">
+                                <p>Sci-Fi</p>
+                            </div>
+                            <div class="genre1">
+                                <img src="img/icon-adven.png" alt="time">
+                                <p>Adventure</p>
+                            </div>
+                            <div class="age">
+                                <p>+1</p>
+                            </div>
+                        </div>
+                        <p class="jdl-card-2">Project Hail Mary</p>
+                        <div class="time1">
+                            <img src="img/icon-time1.png" alt="time">
+                            <p>2h 37m</p>
+                        </div>
+                        <p class="desc-card-3">
+                            Science teacher Ryland Grace wakes
+                            up on a spaceship light years from
+                            home with no recollection of who he…
+                        </p>
+                        <div class="btn-sect3">
+                            <div class="desc-price">
+                                <p class="from">FROM</p>
+                                <p class="price">Rp 50.000</p>
+                            </div>
+                            <a class="btn-tick" href="#">
+                                <p>Get tickets</p>
+                                <img src="img/icon-next.png" alt="next">
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="movie-card-sect3">
+                    <div class="gambar1">
+                        <div class="code-film2">
+                            <p>R</p>
+                        </div>
+                        <div class="code-date">
+                            <img src="img/icon-time.png" alt="">
+                            <p>No showtimes yet</p>
+                        </div>
+                        <img src="img/poster-odysey.png" alt="#">
+                    </div>
+                    <div class="card-sect3">
+                        <div class="category">
+                            <div class="genre1">
+                                <img src="img/icon-adven.png" alt="time">
+                                <p>Adventure</p>
+                            </div>
+                            <div class="action">
+                                <img src="img/icon-action.png" alt="time">
+                                <p>Action</p>
+                            </div>
+                        </div>
+                        <p class="jdl-card-2">The Odyssey</p>
+                        <div class="time1">
+                            <img src="img/icon-time1.png" alt="time">
+                            <p>2h 53m</p>
+                        </div>
+                        <p class="desc-card-3">
+                            Odysseus, the legendary King of
+                            Ithaca, embarks on a long and
+                            perilous journey home following the
+                        </p>
+                        <div class="btn-sect3">
+                            <div class="desc-price">
+                                <p class="from">FROM</p>
+                                <p class="price">-</p>
+                            </div>
+                            <a class="btn-tick" href="#">
+                                <p>Get tickets</p>
+                                <img src="img/icon-next.png" alt="next">
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="movie-card-sect3">
+                    <div class="gambar1">
+                        <div class="code-film1">
+                            <p>PG-13</p>
+                        </div>
+                        <div class="code-date">
+                            <img src="img/icon-time.png" alt="">
+                            <p>1 show today</p>
+                        </div>
+                        <img src="img/poster-wildwood.png" alt="#">
+                    </div>
+                    <div class="card-sect3">
+                        <div class="category">
+                            <div class="genre1">
+                                <img src="img/icon-genre-sci.png" alt="time">
+                                <p>Animation</p>
+                            </div>
+                            <div class="genre1">
+                                <img src="img/icon-adven.png" alt="time">
+                                <p>Adventure</p>
+                            </div>
+                        </div>
+                        <p class="jdl-card-2">Wildwood</p>
+                        <div class="time1">
+                            <img src="img/icon-time1.png" alt="time">
+                            <p>2h 12m</p>
+                        </div>
+                        <p class="desc-card-3">
+                            Prue and her classmate Curtis are
+                            drawn into a magical forest filled with
+                            enchanted creatures, loyal allies, and
+                        </p>
+                        <div class="btn-sect3">
+                            <div class="desc-price">
+                                <p class="from">FROM</p>
+                                <p class="price">Rp 55.000</p>
+                            </div>
+                            <a class="btn-tick" href="#">
+                                <p>Get tickets</p>
+                                <img src="img/icon-next.png" alt="next">
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="btn-pg-mv">
+                    <a class="btn-page-no" href="#">
+                        <img src="img/icon-back.png" alt="back">
+                    </a>
+                    <a class="btn-page-select" href="#">
+                        1
+                    </a>
+                    <a class="btn-page-no" href="#">
+                        2
+                    </a>
+                    <a class="btn-page-next" href="#">
+                        ...
+                    </a>
+                    <a class="btn-page-no" href="#">
+                        9
+                    </a>
+                    <a class="btn-page-no" href="#">
+                        <img src="img/icon-next-gold.png" alt="next">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
