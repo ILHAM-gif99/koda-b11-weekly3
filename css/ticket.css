@@ -306,3 +306,38 @@ body{
     font-weight: bold;
     font-size: 12px;
 }
+
+.drop-profil{
+    position: fixed;
+    top: 10;
+    right: 0;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    background-color: #20282A;
+    padding: 7px;
+    border-radius: 14px;
+    border: 1px solid #DCD7C929;
+    width: 210px;
+    height: 84px;
+    margin-right: 25px;
+}
+
+.profile{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding: 10px;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.profile > p{
+    margin: 0;
+    color: #DCD7C9;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 16px;
+}
