@@ -22,23 +22,23 @@
             <p>CinePop</p>
         </div>
         <div class="nav-menu">
-            <div class="nav-dash-ns">
+            <a class="nav-dash" href="index.html">
+                <img src="img/icon-cinema.png" alt="prof">
+                <p>Now Showing</p>
+            </a>
+            <a class="nav-dash" href="all-movie.html">
                 <img src="img/icon-search.png" alt="prof">
-                <a href="#">Now Showing</a>
-            </div>
-            <div class="nav-dash">
-                <img src="img/icon-search.png" alt="prof">
-                <a href="#">Search movies</a>
-            </div>
-            <div class="nav-dash">
-                <img src="img/icon-search.png" alt="prof">
-                <a href="#">My Tickets</a>
-            </div>
+                <p>Search movies</p>
+            </a>
+            <a class="nav-dash-ns" href="ticket.html">
+                <img src="img/icon-ticket-gold.png" alt="prof">
+                <p href="#">My Tickets</p>
+            </a>
             <button class="nav-button">
                 <img class="pp" src="img/icon-pp.png" alt="prof">
                 <div class="profil">
                     <p class="name">Bruce</p>
-                    <p class="status">Customer</p>
+                    <p class="status-profil">Customer</p>
                 </div>
                 <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M3.19238 4.78857L6.38488 7.98107L9.57738 4.78857" stroke-width="1.06417"
@@ -103,7 +103,98 @@
                             <p class="total-all">Rp 72.000</p>
                         </div>
                         <div class="btn-tick">
-                            <a class="btn-vt" href="#">
+                            <a class="btn-vt" href="detail-ticket.html">
+                                <img src="img/icon-view-tick.png" alt="#">
+                                <p>View ticket</p>
+                            </a>
+                            <a class="btn-cancel" href="#">
+                                <img src="img/icon-cancel.png" alt="#">
+                                <p>Cancel</p>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="ticket-card">
+                <div class="card-top">
+                    <p>CP-DNKMN9</p>
+                    <div class="status">
+                        <img src="img/icon-confirmed.png" alt="#">
+                        <p>Confirmed</p>
+                    </div>
+                </div>
+                <div class="card-bott">
+                    <p>Project Hail Mary</p>
+                    <div class="desc-tick">
+                        <div class="info-ticket-card">
+                            <img src="img/icon-date-black.png" alt="#">
+                            <p>Tue, 22 Dec 2026 · 19:30</p>
+                        </div>
+                        <div class="info-ticket-card">
+                            <img src="img/icon-studio.png" alt="#">
+                            <p>Studio 2 - Velvet Room</p>
+                        </div>
+                        <div class="info-ticket-card">
+                            <img src="img/icon-pers-black.png" alt="#">
+                            <p>Promo POPCORN10 · saved Rp 10.000</p>
+                        </div>
+                    </div>
+                    <div class="seat">
+                        <p class="no-seat">E7</p>
+                        <p class="no-seat">E8</p>
+                    </div>
+                    <div class="total">
+                        <div class="final">
+                            <p class="paid">TOTAL PAID</p>
+                            <p class="total-all">Rp 90.000</p>
+                        </div>
+                        <div class="btn-tick">
+                            <a class="btn-vt" href="detail-ticket.html">
+                                <img src="img/icon-view-tick.png" alt="#">
+                                <p>View ticket</p>
+                            </a>
+                            <a class="btn-cancel" href="#">
+                                <img src="img/icon-cancel.png" alt="#">
+                                <p>Cancel</p>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="ticket-card">
+                <div class="card-top">
+                    <p>CP-DNKMN9</p>
+                    <div class="status">
+                        <img src="img/icon-confirmed.png" alt="#">
+                        <p>Confirmed</p>
+                    </div>
+                </div>
+                <div class="card-bott">
+                    <p>Dune: Part Three</p>
+                    <div class="desc-tick">
+                        <div class="info-ticket-card">
+                            <img src="img/icon-date-black.png" alt="#">
+                            <p>Tue, 22 Dec 2026 · 16:00</p>
+                        </div>
+                        <div class="info-ticket-card">
+                            <img src="img/icon-studio.png" alt="#">
+                            <p>Studio 2 - Velvet Room</p>
+                        </div>
+                    </div>
+                    <div class="seat">
+                        <p class="no-seat">B4</p>
+                        <p class="no-seat">B5</p>
+                        <p class="no-seat">C4</p>
+                    </div>
+                    <div class="total-2">
+                        <div class="final">
+                            <p class="paid">TOTAL PAID</p>
+                            <p class="total-all">Rp 120.000</p>
+                        </div>
+                        <div class="btn-tick">
+                            <a class="btn-vt" href="detail-ticket.html">
                                 <img src="img/icon-view-tick.png" alt="#">
                                 <p>View ticket</p>
                             </a>
@@ -135,116 +226,18 @@
                             <img src="img/icon-studio.png" alt="#">
                             <p>Studio 2 - Velvet Room</p>
                         </div>
-                        <div class="info-ticket-card">
-                            <img src="img/icon-pers-black.png" alt="#">
-                            <p>Promo POPCORN10 · saved Rp 8.000</p>
-                        </div>
                     </div>
                     <div class="seat">
-                        <p class="no-seat">D4</p>
-                        <p class="no-seat">D5</p>
+                        <p class="no-seat">A5</p>
+                        <p class="no-seat">A6</p>
                     </div>
-                    <div class="total">
+                    <div class="total-2">
                         <div class="final">
                             <p class="paid">TOTAL PAID</p>
-                            <p class="total-all">Rp 72.000</p>
+                            <p class="total-all">Rp 80.000</p>
                         </div>
                         <div class="btn-tick">
-                            <a class="btn-vt" href="#">
-                                <img src="img/icon-view-tick.png" alt="#">
-                                <p>View ticket</p>
-                            </a>
-                            <a class="btn-cancel" href="#">
-                                <img src="img/icon-cancel.png" alt="#">
-                                <p>Cancel</p>
-                            </a>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-            <div class="ticket-card">
-                <div class="card-top">
-                    <p>CP-DNKMN9</p>
-                    <div class="status">
-                        <img src="img/icon-confirmed.png" alt="#">
-                        <p>Confirmed</p>
-                    </div>
-                </div>
-                <div class="card-bott">
-                    <p>Avengers: Doomsday</p>
-                    <div class="desc-tick">
-                        <div class="info-ticket-card">
-                            <img src="img/icon-date-black.png" alt="#">
-                            <p>Tue, 22 Dec 2026 · 12:30</p>
-                        </div>
-                        <div class="info-ticket-card">
-                            <img src="img/icon-studio.png" alt="#">
-                            <p>Studio 2 - Velvet Room</p>
-                        </div>
-                        <div class="info-ticket-card">
-                            <img src="img/icon-pers-black.png" alt="#">
-                            <p>Promo POPCORN10 · saved Rp 8.000</p>
-                        </div>
-                    </div>
-                    <div class="seat">
-                        <p class="no-seat">D4</p>
-                        <p class="no-seat">D5</p>
-                    </div>
-                    <div class="total">
-                        <div class="final">
-                            <p class="paid">TOTAL PAID</p>
-                            <p class="total-all">Rp 72.000</p>
-                        </div>
-                        <div class="btn-tick">
-                            <a class="btn-vt" href="#">
-                                <img src="img/icon-view-tick.png" alt="#">
-                                <p>View ticket</p>
-                            </a>
-                            <a class="btn-cancel" href="#">
-                                <img src="img/icon-cancel.png" alt="#">
-                                <p>Cancel</p>
-                            </a>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-            <div class="ticket-card">
-                <div class="card-top">
-                    <p>CP-DNKMN9</p>
-                    <div class="status">
-                        <img src="img/icon-confirmed.png" alt="#">
-                        <p>Confirmed</p>
-                    </div>
-                </div>
-                <div class="card-bott">
-                    <p>Avengers: Doomsday</p>
-                    <div class="desc-tick">
-                        <div class="info-ticket-card">
-                            <img src="img/icon-date-black.png" alt="#">
-                            <p>Tue, 22 Dec 2026 · 12:30</p>
-                        </div>
-                        <div class="info-ticket-card">
-                            <img src="img/icon-studio.png" alt="#">
-                            <p>Studio 2 - Velvet Room</p>
-                        </div>
-                        <div class="info-ticket-card">
-                            <img src="img/icon-pers-black.png" alt="#">
-                            <p>Promo POPCORN10 · saved Rp 8.000</p>
-                        </div>
-                    </div>
-                    <div class="seat">
-                        <p class="no-seat">D4</p>
-                        <p class="no-seat">D5</p>
-                    </div>
-                    <div class="total">
-                        <div class="final">
-                            <p class="paid">TOTAL PAID</p>
-                            <p class="total-all">Rp 72.000</p>
-                        </div>
-                        <div class="btn-tick">
-                            <a class="btn-vt" href="#">
+                            <a class="btn-vt" href="detail-ticket.html">
                                 <img src="img/icon-view-tick.png" alt="#">
                                 <p>View ticket</p>
                             </a>
@@ -272,10 +265,10 @@
             <div class="info">
                 <div class="exp">
                     <p>EXPLORE</p>
-                    <a href="#">Now Showing</a>
-                    <a href="#">Browse all movies</a>
-                    <a href="#">Log in</a>
-                    <a href="#">Sign up</a>
+                    <a href="index.html">Now Showing</a>
+                    <a href="all-movie.html">Browse all movies</a>
+                    <a href="login.html">Log in</a>
+                    <a href="register.html">Sign up</a>
                 </div>
                 <div class="box">
                     <p>BROWSE</p>
