@@ -1,0 +1,127 @@
+body{
+    background-color: #2C3639F7;
+}
+
+.full{
+    display: flex;
+    justify-content: space-between;
+    padding: 28px 42px;
+}
+
+.panel{
+    display: flex;
+    flex-direction: column;
+    background-color: #3F4E4F;
+    border-radius: 20px;
+    border: 1px solid #DCD7C929;
+    width: 238px;
+    height: 460px;
+    padding: 27px 15px;
+}
+
+.headline{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 4px 12px;
+    border-bottom: 1px dashed #DCD7C92E;
+    margin-bottom: 8px;
+}
+
+.jdl-menu{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 11px;
+    color: #D9C8B5;
+}
+
+.name-logo{
+    margin: 0;
+    font-family: "Baloo 2";
+    font-weight: bold;
+    font-size: 21px;
+    color: #DCD7C9;
+}
+
+.menu{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+}
+
+
+.menu-show{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    padding: 10px 13px;
+    border-radius: 12px;
+    background-color: #A27B5C;
+    width: 90%;
+    gap: 12px;
+}
+
+.menu-show > p{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #20282A;
+}
+
+.menu-reg-full{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.menu-reg{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    padding: 10px 13px;
+    border-radius: 12px;
+    background-color: transparent;
+    gap: 12px;
+}
+
+.menu-reg > p{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #C1C4BC;
+}
+
+.notif{
+    background-color:#DCD7C924;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #C1C4BC;
+}
+
+.bottom-menu{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border-top: 1px dashed #DCD7C92E;
+    padding-top:12px ;
+    gap: 8px;
+}
+
+.bottom-menu > p{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #9DA5A0;
+}
