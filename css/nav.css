@@ -119,6 +119,23 @@
     height: 14px;
 }
 
+.nav-button-show{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 999px;
+    background-color: #A27B5C42;
+    border: 1px solid #DCD7C929;
+    width: 150px;
+    gap: 20px;
+    height: 45px;
+}
+
+.nav-button-show > img{
+    width: 34px;
+    height: 34px;
+}
+
 .nav-button{
     display: flex;
     justify-content: center;
