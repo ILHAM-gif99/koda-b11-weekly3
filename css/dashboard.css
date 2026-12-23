@@ -269,6 +269,7 @@ body{
     justify-content: space-between;
     align-items: start;
     margin-top: 20px;
+    gap: 20px;
 }
 
 .upcoming{
@@ -465,4 +466,202 @@ body{
     font-weight: bold;
     font-size: 11px;
     color: #4E5B5B;
+}
+
+.top-movies{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    background-color: #DCD7C9;
+    border-radius: 20px;
+    padding: 22px;
+    width: 410px;
+}
+
+.full-card-tmv{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 6px;
+}
+
+.card-top-mv{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #C9C2B3;
+    padding: 10px;
+    width: 390px;
+    border-radius: 20px;
+    margin-top: 10px;
+    gap: 20px;
+}
+
+.container-topmv{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-left: 10px;
+    gap: 10px;
+}
+
+.container-topmv > img{
+    width: 40px;
+    height: 60px;
+    border-radius: 10px;
+}
+
+.jdl-topmv{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.amount-tick{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #4E5B5B;
+}
+
+.card-top-mv > p{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.card-bott{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    background-color: #DCD7C9;
+    border-radius: 20px;
+    padding: 22px;
+    width: 1084px;
+    margin-top: 20px;
+}
+
+
+.table-book{
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+
+table{
+    border-collapse: collapse;
+}
+
+thead{
+    border-radius: 20px;
+    background-color:#C9C2B3;
+    border-spacing: 0 10px;
+}
+
+th{
+    border: none;
+    margin: 0;
+    width: 1020px;
+    padding: 20px;
+    text-align: left;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #4E5B5B;
+}
+
+td{
+    padding: 20px;
+}
+
+tbody{
+    padding: 2px;
+    background-color: #E9E5DC;
+    border-radius: 20px;
+}
+
+.code{
+    margin: 0;
+    font-family: "Cascadia Mono";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.nm-cust{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.email-cust{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #4E5B5B;
+}
+
+.movie{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 14px;
+    color: #4E5B5B;
+}
+
+.am-seat{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #4E5B5B;
+}
+
+.no-seat{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #4E5B5B;
+}
+
+.total{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #4E5B5B;
+}
+
+.status{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 6px;
+    background-color: #D2DBD2;
+    padding: 3px 9px;
+    width: 96px;
+    border-radius: 999px;
+    height: 20px;
+}
+
+.status > p{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #3D5646;
 }
