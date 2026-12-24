@@ -1,8 +1,8 @@
-body{
+body {
     background-color: #2C3639F7;
 }
 
-.section-1{
+.section-1 {
     display: flex;
     justify-content: start;
     align-items: center;
@@ -14,29 +14,30 @@ body{
     gap: 36px;
 }
 
-.poster{
+.poster {
     margin-bottom: -5px;
 }
 
-.poster > img{
+.poster>img {
     width: 280px;
     height: 420px;
     border-radius: 24px;
     border: 1px solid #DCD7C929;
 }
 
-.code-film{
+.code-film {
     position: relative;
     top: 35px;
     left: 220px;
     display: flex;
-    background-color:#C9C2B3;
+    background-color: #C9C2B3;
     border-radius: 999px;
     padding: 4px 6px;
     width: fit-content;
 
 }
-.code-film > p{
+
+.code-film>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 700;
@@ -44,14 +45,14 @@ body{
     color: #2C3639;
 }
 
-.description{
+.description {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: start;
 }
 
-.btn-show{
+.btn-show {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -59,9 +60,10 @@ body{
     text-decoration: none;
     gap: 4px;
     margin-bottom: 14px;
+    text-decoration: none;
 }
 
-.btn-show > p{
+.btn-show>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -69,7 +71,7 @@ body{
     color: #D9C8B5;
 }
 
-.category{
+.category {
     display: flex;
     justify-content: start;
     align-items: center;
@@ -77,7 +79,7 @@ body{
     margin-bottom: 12px;
 }
 
-.genre{
+.genre {
     display: flex;
     justify-content: start;
     align-items: center;
@@ -89,7 +91,7 @@ body{
     border: 1px solid #DCD7C933;
 }
 
-.genre > p{
+.genre>p {
     margin: 0;
     color: #DCD7C9;
     font-family: "Space Grotesk";
@@ -98,12 +100,38 @@ body{
     line-height: 18px;
 }
 
-.genre > img{
+.genre>img {
     width: 11px;
     height: 11px;
 }
 
-.jdl-card{
+.genre-bot {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 4px;
+    width: fit-content;
+    background-color: #DCD7C91F;
+    border-radius: 999px;
+    padding: 4px 8px;
+    border: 1px solid #DCD7C933;
+}
+
+.genre-bot>p {
+    margin: 0;
+    color: #DCD7C9;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    line-height: 18px;
+}
+
+.genre-bot>img {
+    width: 11px;
+    height: 11px;
+}
+
+.jdl-card {
     margin: 0;
     color: #DCD7C9;
     font-family: "Baloo 2";
@@ -113,7 +141,7 @@ body{
     margin-bottom: 14px;
 }
 
-.desc-movie{
+.desc-movie {
     margin: 0;
     color: #C1C4BC;
     font-family: "Space Grotesk";
@@ -123,25 +151,25 @@ body{
     margin-bottom: 24px;
 }
 
-.btn-top{
+.btn-top {
     display: flex;
     justify-content: start;
     align-items: center;
     gap: 8px;
 }
 
-.button{
+.button {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding:8px 14px;
+    padding: 8px 14px;
     background-color: #A27B5C;
     border-radius: 999px;
     text-decoration: none;
     gap: 6px;
 }
 
-.button > p{
+.button>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -149,11 +177,11 @@ body{
     color: #20282A;
 }
 
-.button-2{
+.button-2 {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding:8px 14px;
+    padding: 8px 14px;
     background-color: #DCD7C914;
     border-radius: 999px;
     text-decoration: none;
@@ -161,7 +189,7 @@ body{
     gap: 6px;
 }
 
-.button-2 > p{
+.button-2>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -169,25 +197,25 @@ body{
     color: #DCD7C9;
 }
 
-.section-2{
+.section-2 {
     margin: 31px 43px;
 }
 
 
-.headline-sec2{
+.headline-sec2 {
     display: flex;
     justify-content: space-between;
     align-items: end;
 }
 
-.sub-headline{
+.sub-headline {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: start;
 }
 
-.jdl-sect-2{
+.jdl-sect-2 {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: bold;
@@ -195,7 +223,7 @@ body{
     color: #DCD7C9;
 }
 
-.desc-sect-2{
+.desc-sect-2 {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -203,7 +231,7 @@ body{
     color: #C1C4BC;
 }
 
-.info-headline{
+.info-headline {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -211,7 +239,7 @@ body{
     color: #C1C4BC;
 }
 
-.card-sect-2{
+.card-sect-2 {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -224,7 +252,7 @@ body{
     margin-top: 18px;
 }
 
-.card-wo-2{
+.card-wo-2 {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -237,14 +265,14 @@ body{
     margin-top: 18px;
 }
 
-.wo-show{
+.wo-show {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-.message{
+.message {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -253,7 +281,7 @@ body{
     margin-top: 13px;
 }
 
-.jdl-mes{
+.jdl-mes {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: bold;
@@ -261,7 +289,7 @@ body{
     color: #2C3639;
 }
 
-.desc-mes{
+.desc-mes {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: 400;
@@ -270,7 +298,7 @@ body{
     text-align: center;
 }
 
-.container-date{
+.container-date {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -282,7 +310,7 @@ body{
     gap: 2px;
 }
 
-.day{
+.day {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -290,7 +318,7 @@ body{
     color: #DCD7C9;
 }
 
-.date{
+.date {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: normal;
@@ -298,7 +326,7 @@ body{
     color: #C1C4BC;
 }
 
-.card-room{
+.card-room {
     display: flex;
     flex-direction: column;
     padding: 15px 16px;
@@ -310,13 +338,13 @@ body{
     margin-top: 18px;
 }
 
-.clock{
+.clock {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.clock > p{
+.clock>p {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: bold;
@@ -324,7 +352,7 @@ body{
     color: #2C3639;
 }
 
-.nm-room{
+.nm-room {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -333,7 +361,7 @@ body{
     margin-top: 6px;
 }
 
-.card-price{
+.card-price {
     display: flex;
     justify-content: start;
     align-items: center;
@@ -343,7 +371,7 @@ body{
     margin-bottom: 10px;
 }
 
-.price{
+.price {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -351,7 +379,7 @@ body{
     color: #2C3639;
 }
 
-.seat{
+.seat {
     background-color: #D2DBD2;
     border-radius: 999px;
     margin: 0;
@@ -360,10 +388,11 @@ body{
     font-weight: bold;
     font-size: 12px;
     text-align: center;
+    padding: 4px;
     width: 83px;
 }
 
-.announ{
+.announ {
     display: flex;
     justify-content: start;
     align-items: center;
@@ -373,7 +402,7 @@ body{
     margin-top: 10px;
 }
 
-.announ > p{
+.announ>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -381,7 +410,7 @@ body{
     color: #4E5B5B;
 }
 
-.full-card{
+.full-card {
     display: flex;
     justify-content: space-between;
     gap: 12px;
@@ -389,7 +418,7 @@ body{
     margin-bottom: 110px;
 }
 
-.card-mov{
+.card-mov {
     display: flex;
     justify-content: center;
     background-color: #DCD7C90F;
@@ -400,20 +429,20 @@ body{
 }
 
 
-.poster-card{
+.poster-card {
     border-radius: 12px;
     width: 84px;
     height: 125px;
 }
 
-.ket-movie{
+.ket-movie {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: start;
 }
 
-.nm-movie{
+.nm-movie {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: bold;
@@ -421,7 +450,7 @@ body{
     color: #DCD7C9;
 }
 
-.time-movie{
+.time-movie {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -430,7 +459,7 @@ body{
     margin-top: 8px;
 }
 
-.ket-movie > a{
+.ket-movie>a {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -442,4 +471,85 @@ body{
     color: #D9C8B5;
     margin-top: 10px;
     gap: 4px;
+}
+
+@media(width < 648px) {
+    .section-1 {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .poster>img {
+        width: 230px;
+        height: 370px;
+    }
+
+    .code-film {
+        top: 35px;
+        left: 170px;
+    }
+
+    .code-film>p {
+        font-size: 10px;
+    }
+
+
+    .category {
+        flex-wrap: wrap;
+    }
+
+    .jdl-card {
+        font-size: 48px;
+        line-height: 45px;
+    }
+
+    .jdl-sect-2 {
+        font-size: 36px;
+    }
+
+    .desc-sect-2 {
+        font-size: 14px;
+    }
+
+    .card-sect-2 {
+        width: 405px;
+    }
+
+    .card-wo-2 {
+        width: 405px;
+    }
+
+    .container-date {
+        padding: 8px 13px;
+    }
+
+    .card-room {
+        width: 370px;
+    }
+
+    .announ {
+        align-items: start;
+        width: 370px;
+        gap: 4px;
+    }
+
+    .full-card {
+        justify-content: start;
+        flex-wrap: wrap;
+        width: 470px;
+    }
+
+    .card-mov {
+        flex-direction: column;
+        width: 185px;
+    }
+
+    .nm-movie {
+        font-size: 18px;
+    }
+
+    .time-movie {
+        font-size: 10px;
+    }
+
 }
