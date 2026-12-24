@@ -214,6 +214,29 @@ body {
     margin-top: 20px;
 }
 
+.section-main-mv {
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    background-color: #DCD7C9;
+    padding: 22px;
+}
+
+.jdl-main-mv {
+    margin: 0;
+    font-family: "Baloo 2";
+    font-weight: bold;
+    font-size: 26px;
+    color: #2C3639;
+}
+
+.desc-main-mv {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 14px;
+    color: #4E5B5B;
+}
 
 table {
     border-collapse: collapse;
@@ -620,4 +643,85 @@ tbody {
     height: 20px;
     gap: 4px;
     margin-top: -20px;
+}
+
+.btn-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+    margin-bottom: 22px;
+}
+
+.btn-bef {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: 1px solid #2C363938;
+    background-color: #2C36390A;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 15px;
+    color: #20282A;
+    border-radius: 999px;
+    gap: 4px;
+    width: 36px;
+    height: 36px;
+}
+
+.btn-no-select {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: 1px solid #2C363938;
+    background-color: #A27B5C;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 15px;
+    color: #20282A;
+    border-radius: 999px;
+    gap: 4px;
+    width: 36px;
+    height: 36px;
+}
+
+.btn-no {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: 1px solid #2C363938;
+    background-color: #2C36390A;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 15px;
+    color: #20282A;
+    border-radius: 999px;
+    gap: 4px;
+    width: 36px;
+    height: 36px;
+}
+
+.btn-next {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: 1px solid #2C363938;
+    background-color: #2C36390A;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 15px;
+    color: #20282A;
+    border-radius: 999px;
+    gap: 4px;
+    width: 36px;
+    height: 36px;
 }
