@@ -17,49 +17,51 @@
 </head>
 
 <body>
-    <nav class="nav">
-        <div class="logo-nav">
-            <img src="/img/logo.png" alt="Logo">
-            <p>CinePop</p>
-        </div>
-        <div class="nav-menu">
-            <a class="nav-dash-ns" href="index.html">
-                <img src="/img/icon-cinema.png" alt="prof">
-                <p>Now Showing</p>
-            </a>
-            <a class="nav-dash" href="all-movie.html">
-                <img src="/img/icon-search.png" alt="prof">
-                <p>Search movies</p>
-            </a>
-            <a class="nav-dash" href="ticket.html">
-                <img src="/img/icon-ticket-gold.png" alt="prof">
-                <p href="#">My Tickets</p>
-            </a>
-            <div class="wrap-drop">
-                <button id="drop" class="nav-button">
-                    <img class="pp-nav" src="/img/icon-pp.png" alt="prof">
-                    <div class="profil-nav">
-                        <p class="name-nav">Bruce</p>
-                        <p class="status-profil-nav">Customer</p>
+    <header>
+        <nav class="nav">
+            <div class="logo-nav">
+                <img src="/img/logo.png" alt="Logo">
+                <p>CinePop</p>
+            </div>
+            <div class="nav-menu">
+                <a class="nav-dash-ns" href="index.html">
+                    <img src="/img/icon-cinema.png" alt="prof">
+                    <p>Now Showing</p>
+                </a>
+                <a class="nav-dash" href="all-movie.html">
+                    <img src="/img/icon-search.png" alt="prof">
+                    <p>Search movies</p>
+                </a>
+                <a class="nav-dash" href="ticket.html">
+                    <img src="/img/icon-ticket-gold.png" alt="prof">
+                    <p href="#">My Tickets</p>
+                </a>
+                <div class="wrap-drop">
+                    <button id="drop" class="nav-button">
+                        <img class="pp-nav" src="/img/icon-pp.png" alt="prof">
+                        <div class="profil-nav">
+                            <p class="name-nav">Bruce</p>
+                            <p class="status-profil-nav">Customer</p>
+                        </div>
+                        <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3.19238 4.78857L6.38488 7.98107L9.57738 4.78857" stroke-width="1.06417"
+                                stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                        </svg>
+                    </button>
+                    <div id="drop_profil" class="drop-profil-none">
+                        <a href="user-profile.html" class="dropdown">
+                            <img src="/img/icon-profil.png" alt="#">
+                            <p>Profile</p>
+                        </a>
+                        <a href="#" class="dropdown">
+                            <img src="/img/icon-logout.png" alt="#">
+                            <p>Log out</p>
+                        </a>
                     </div>
-                    <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M3.19238 4.78857L6.38488 7.98107L9.57738 4.78857" stroke-width="1.06417"
-                            stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
-                    </svg>
-                </button>
-                <div id="drop_profil" class="drop-profil-none">
-                    <a href="user-profile.html" class="dropdown">
-                        <img src="/img/icon-profil.png" alt="#">
-                        <p>Profile</p>
-                    </a>
-                    <a href="#" class="dropdown">
-                        <img src="/img/icon-logout.png" alt="#">
-                        <p>Log out</p>
-                    </a>
                 </div>
             </div>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
     <main>
         <div class="display">
@@ -111,7 +113,6 @@
                                                 </clipPath>
                                             </defs>
                                         </svg>
-
                                         <p>12:30</p>
                                     </div>
                                     <div class="detail-date-no">
@@ -138,7 +139,6 @@
                                                 </clipPath>
                                             </defs>
                                         </svg>
-
                                         <p>Studio 2 - Velvet Room</p>
                                     </div>
                                     <div class="detail-room">
@@ -158,7 +158,6 @@
                                                 </clipPath>
                                             </defs>
                                         </svg>
-
                                         <p>2h 32m</p>
                                     </div>
                                     <div class="detail-room">
@@ -178,8 +177,6 @@
                                                 </clipPath>
                                             </defs>
                                         </svg>
-
-
                                         <p>Rp 40.000 / seat</p>
                                     </div>
                                 </div>
@@ -276,7 +273,7 @@
                     <p class="bottom-desc">Tap a seat to pick it. Swipe or use arrow keys to move around the map.</p>
                 </div>
             </section>
-            <section class="receipt">
+            <section id="receipt" class="receipt">
                 <div class="jdl-rec">
                     <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path
@@ -285,28 +282,32 @@
                         <path d="M5.90039 5.90039H5.90882" stroke-width="1.68583" stroke-linecap="round"
                             stroke-linejoin="round" stroke="#2C3639" />
                     </svg>
-
                     <h3>Your order</h3>
                 </div>
-                <p class="desc-rec">No seats picked yet</p>
+                <div id="order_seat" class="order-seat">
+                    <div id="no_os" class="no-os">
+                        <p id="desc_rec" class="desc-rec">No seats picked yet</p>
+                    </div>
+                </div>
+
                 <div class="disc">
-                    <div class="sect-seat">
-                        <p>Seats (0 x Rp 40.000)</p>
-                        <p>Rp 0</p>
+                    <div id="total_seat" class="sect-seat">
+                        <p id="total_awal" class="total-awal">Seats (0 x Rp 40.000)</p>
+                        <p id="price_awal" class="price-awal">Rp 0</p>
                     </div>
                     <div class="sect-promo">
                         <p>Promo discount</p>
-                        <p>Rp 0</p>
+                        <p id="total_promo">Rp 0</p>
                     </div>
                 </div>
-                <div class="total">
+                <div id="final-total" class="total">
                     <p>Total</p>
-                    <p>Rp 0</p>
+                    <p id="full_total">Rp 0</p>
                 </div>
                 <div class="section-pr">
                     <div class="input-promo">
                         <form>
-                            <input class="inp" type="text" placeholder="Promo code" name="code_promo">
+                            <input class="inp" type="text" placeholder="Promo code" id="code_promo" name="code_promo">
                         </form>
                         <button type="submit">Apply</button>
                     </div>
@@ -349,8 +350,35 @@
                             <p>HEMAT15</p>
                         </div>
                     </div>
+                    <div id="cont_promo" class="code-promo-none">
+                        <div class="mes-promo">
+                            <svg width="15" height="15" viewBox="0 0 15 15" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <g clip-path="url(#clip0_12_3994)">
+                                    <path
+                                        d="M13.1543 6.62489V7.17497C13.1535 8.46433 12.736 9.71891 11.964 10.7516C11.192 11.7843 10.1068 12.5398 8.8704 12.9053C7.63395 13.2709 6.31245 13.227 5.10299 12.7802C3.89353 12.3334 2.86091 11.5075 2.15914 10.4259C1.45737 9.34423 1.12405 8.06471 1.20888 6.77814C1.29372 5.49158 1.79217 4.2669 2.62989 3.28676C3.46762 2.30663 4.59973 1.62354 5.85739 1.33939C7.11506 1.05524 8.43088 1.18524 9.60861 1.71001"
+                                        stroke-width="1.19583" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke="#2C3639" />
+                                    <path d="M13.155 2.3916L7.17518 8.37742L5.38123 6.58347" stroke-width="1.19583"
+                                        stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_12_3994">
+                                        <rect width="14.35" height="14.35" fill="white" />
+                                    </clipPath>
+                                </defs>
+                            </svg>
+                            <p id="code_prm">Promo code not found</p>
+                        </div>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.4966 3.83252L3.83252 11.4966" stroke-width="1.2775" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#2C3639" />
+                            <path d="M3.83252 3.83252L11.4966 11.4966" stroke-width="1.2775" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#2C3639" />
+                        </svg>
+                    </div>
                 </div>
-                <a class="btn-order" href="seat-order.html">Select seats to continue</a>
+                <a id="btn_os" class="btn-order" href="seat-order.html">Select seats to continue</a>
                 <div class="pay-info">
                     <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <g clip-path="url(#clip0_12_3036)">
