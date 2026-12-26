@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/dashboard.css">
+    <link rel="stylesheet" href="/css/nav.css">
+    <link rel="stylesheet" href="/css/footer.css">
+    <title>CinePop</title>
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="logo-nav">
+            <img src="/img/logo.png" alt="Logo">
+            <p>CinePop</p>
+        </div>
+        <div class="nav-menu">
+            <a class="nav-dash" href="index.html">
+                <img src="/img/icon-cinema.png" alt="prof">
+                <p>Now Showing</p>
+            </a>
+            <a class="nav-dash" href="all-movie.html">
+                <img src="/img/icon-search.png" alt="prof">
+                <p>Search movies</p>
+            </a>
+            <a class="nav-dash-ns" href="ticket.html">
+                <img src="/img/icon-nav-admin.png" alt="prof">
+                <p>Admin Panel</p>
+            </a>
+            <button class="nav-button">
+                <img class="pp" src="/img/icon-pp.png" alt="prof">
+                <div class="profil">
+                    <p class="name">Administrator</p>
+                    <p class="status-profil">Admin</p>
+                </div>
+                <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3.19238 4.78857L6.38488 7.98107L9.57738 4.78857" stroke-width="1.06417"
+                        stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+    <section class="full">
+        <div class="panel">
+            <div class="headline">
+                <p class="jdl-menu">BOX OFFICE</p>
+                <p class="name-logo">CinePop</p>
+            </div>
+            <div class="menu">
+                <a class="menu-show" href="#">
+                    <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M3.07942 1.84766H11.7018C12.3821 1.84766 12.9336 2.39914 12.9336 3.07942V11.7018C12.9336 12.3821 12.3821 12.9336 11.7018 12.9336H3.07942C2.39914 12.9336 1.84766 12.3821 1.84766 11.7018V3.07942C1.84766 2.39914 2.39914 1.84766 3.07942 1.84766Z"
+                            stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
+                        <path d="M1.84766 5.54297H12.9336" stroke-width="1.23167" stroke-linecap="round"
+                            stroke-linejoin="round" stroke="#20282A" />
+                        <path d="M5.54248 12.9336V5.54297" stroke-width="1.23167" stroke-linecap="round"
+                            stroke-linejoin="round" stroke="#20282A" />
+                    </svg>
+                    <p>Dashboard</p>
+                </a>
+                <a class="menu-reg-full" href="admin-movies.html">
+                    <div class="menu-reg">
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_12_6104)">
+                                <path
+                                    d="M2.57445 1.23145H12.2061C12.9475 1.23145 13.5486 1.83251 13.5486 2.57396V12.2056C13.5486 12.947 12.9475 13.5481 12.2061 13.5481H2.57445C1.833 13.5481 1.23193 12.947 1.23193 12.2056V2.57396C1.23193 1.83251 1.833 1.23145 2.57445 1.23145Z"
+                                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#C1C4BC" />
+                                <path d="M4.31104 1.23145V13.5481" stroke-width="1.23167" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#C1C4BC" />
+                                <path d="M10.4692 1.23145V13.5481" stroke-width="1.23167" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#C1C4BC" />
+                                <path d="M1.23145 7.38965H13.5481" stroke-width="1.23167" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#C1C4BC" />
+                                <path d="M1.23145 4.31055H4.31086" stroke-width="1.23167" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#C1C4BC" />
+                                <path d="M1.23145 10.4688H4.31086" stroke-width="1.23167" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#C1C4BC" />
+                                <path d="M10.4692 10.4688H13.5487" stroke-width="1.23167" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#C1C4BC" />
+                                <path d="M10.4692 4.31055H13.5487" stroke-width="1.23167" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#C1C4BC" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_12_6104">
+                                    <rect width="14.78" height="14.78" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+                        <p>Movies</p>
+                    </div>
+                    <p class="notif">50</p>
+                </a>
+                <a class="menu-reg-full" href="#">
+                    <div class="menu-reg">
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1.84766 1.84766H6.15884V6.15884H1.84766V1.84766Z" stroke-width="1.23167"
+                                stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                            <path d="M8.62158 1.84766H12.9328V6.15884H8.62158V1.84766Z" stroke-width="1.23167"
+                                stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                            <path d="M8.62158 8.62207H12.9328V12.9333H8.62158V8.62207Z" stroke-width="1.23167"
+                                stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                            <path d="M1.84766 8.62207H6.15884V12.9333H1.84766V8.62207Z" stroke-width="1.23167"
+                                stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                        </svg>
+
+                        <p>Categories</p>
+                    </div>
+                    <p class="notif">10</p>
+                </a>
+                <a class="menu-reg-full" href="#">
+                    <div class="menu-reg">
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_12_6126)">
+                                <path
+                                    d="M2.46311 4.31055H12.3164C12.9967 4.31055 13.5481 4.86198 13.5481 5.54221V12.3164C13.5481 12.9966 12.9967 13.548 12.3164 13.548H2.46311C1.78288 13.548 1.23145 12.9966 1.23145 12.3164V5.54221C1.23145 4.86198 1.78288 4.31055 2.46311 4.31055Z"
+                                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#C1C4BC" />
+                                <path d="M10.4699 1.23145L7.39045 4.31086L4.31104 1.23145" stroke-width="1.23167"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke="#C1C4BC" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_12_6126">
+                                    <rect width="14.78" height="14.78" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+                        <p>Studios</p>
+                    </div>
+                    <p class="notif">2</p>
+                </a>
+                <a class="menu-reg-full" href="#">
+                    <div class="menu-reg">
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M3.07942 2.46387H11.7018C12.3821 2.46387 12.9336 3.01535 12.9336 3.69563V12.318C12.9336 12.9983 12.3821 13.5498 11.7018 13.5498H3.07942C2.39914 13.5498 1.84766 12.9983 1.84766 12.318V3.69563C1.84766 3.01535 2.39914 2.46387 3.07942 2.46387Z"
+                                stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                                stroke="#C1C4BC" />
+                            <path d="M9.85352 1.23145V3.69498" stroke-width="1.23167" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#C1C4BC" />
+                            <path d="M4.92676 1.23145V3.69498" stroke-width="1.23167" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#C1C4BC" />
+                            <path d="M1.84766 6.1582H12.9336" stroke-width="1.23167" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#C1C4BC" />
+                        </svg>
+
+                        <p>Schedules</p>
+                    </div>
+                    <p class="notif">42</p>
+                </a>
+                <a class="menu-reg-full" href="#">
+                    <div class="menu-reg">
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7015 3.0791L3.0791 11.7015" stroke-width="1.23167" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#C1C4BC" />
+                            <path
+                                d="M5.5428 4.00358C5.5428 4.85393 4.85344 5.54328 4.00309 5.54328C3.15273 5.54328 2.46338 4.85393 2.46338 4.00358C2.46338 3.15322 3.15273 2.46387 4.00309 2.46387C4.85344 2.46387 5.5428 3.15322 5.5428 4.00358Z"
+                                stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                                stroke="#C1C4BC" />
+                            <path
+                                d="M12.3167 10.777C12.3167 11.6274 11.6274 12.3167 10.777 12.3167C9.92666 12.3167 9.2373 11.6274 9.2373 10.777C9.2373 9.92666 9.92666 9.2373 10.777 9.2373C11.6274 9.2373 12.3167 9.92666 12.3167 10.777Z"
+                                stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                                stroke="#C1C4BC" />
+                        </svg>
+
+                        <p>Promos</p>
+                    </div>
+                    <p class="notif">3</p>
+                </a>
+                <a class="menu-reg-full" href="#">
+                    <div class="menu-reg">
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_12_6150)">
+                                <path
+                                    d="M12.6812 8.25867L8.26532 12.6746C8.15092 12.7891 8.01507 12.8799 7.86554 12.9419C7.71601 13.0039 7.55572 13.0358 7.39385 13.0358C7.23197 13.0358 7.07169 13.0039 6.92215 12.9419C6.77262 12.8799 6.63677 12.7891 6.52237 12.6746L1.23193 7.39028V1.23145H7.39077L12.6812 6.52188C12.9106 6.75267 13.0394 7.06486 13.0394 7.39028C13.0394 7.71569 12.9106 8.02789 12.6812 8.25867Z"
+                                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#C1C4BC" />
+                                <path d="M4.31104 4.31055H4.31719" stroke-width="1.23167" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#C1C4BC" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_12_6150">
+                                    <rect width="14.78" height="14.78" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+                        <p>Bookings</p>
+                    </div>
+                    <p class="notif">4</p>
+                </a>
+                <a class="menu-reg-full" href="#">
+                    <div class="menu-reg">
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_12_6157)">
+                                <path
+                                    d="M10.4699 12.9326V11.7008C10.4699 11.0475 10.2103 10.4209 9.7483 9.95886C9.2863 9.49686 8.65969 9.2373 8.00632 9.2373H3.07926C2.42589 9.2373 1.79928 9.49686 1.33727 9.95886C0.875273 10.4209 0.615723 11.0475 0.615723 11.7008V12.9326"
+                                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#C1C4BC" />
+                                <path
+                                    d="M8.00617 4.31119C8.00617 5.67176 6.90321 6.77472 5.54263 6.77472C4.18206 6.77472 3.0791 5.67176 3.0791 4.31119C3.0791 2.95062 4.18206 1.84766 5.54263 1.84766C6.90321 1.84766 8.00617 2.95062 8.00617 4.31119Z"
+                                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#C1C4BC" />
+                                <path
+                                    d="M14.1645 12.9326V11.7009C14.1641 11.155 13.9825 10.6248 13.648 10.1934C13.3136 9.76196 12.8454 9.45384 12.3169 9.31738"
+                                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#C1C4BC" />
+                                <path
+                                    d="M9.85352 1.92773C10.3834 2.06341 10.8531 2.3716 11.1885 2.80371C11.5239 3.23582 11.706 3.76727 11.706 4.31428C11.706 4.86129 11.5239 5.39274 11.1885 5.82485C10.8531 6.25696 10.3834 6.56515 9.85352 6.70083"
+                                    stroke-width="1.23167" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#C1C4BC" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_12_6157">
+                                    <rect width="14.78" height="14.78" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+                        <p>Users</p>
+                    </div>
+                    <p class="notif">2</p>
+                </a>
+            </div>
+            <div class="bottom-menu">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_12_6166)">
+                        <path
+                            d="M5.91981 10.853C5.91981 10.853 9.86648 8.87966 9.86648 5.91966V2.46633L5.91981 0.986328L1.97314 2.46633V5.91966C1.97314 8.87966 5.91981 10.853 5.91981 10.853Z"
+                            stroke-width="0.986667" stroke-linecap="round" stroke-linejoin="round" stroke="#D9C8B5" />
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_12_6166">
+                            <rect width="11.84" height="11.84" fill="white" />
+                        </clipPath>
+                    </defs>
+                </svg>
+                <p>Signed in as admin</p>
+            </div>
+        </div>
+        <div class="dash">
+            <div class="headline-dash">
+                <div class="container-head">
+                    <h1 class="jdl-utama">Dashboard</h1>
+                    <p class="desc-jdl">Welcome back, Administator. Here is how CinePop is doing.</p>
+                </div>
+                <div class="btn-head-dash">
+                    <a class="btn-movies" href="#">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_12_6173)">
+                                <path
+                                    d="M2.39824 1.14746H11.3717C12.0625 1.14746 12.6225 1.70745 12.6225 2.39824V11.3717C12.6225 12.0625 12.0625 12.6225 11.3717 12.6225H2.39824C1.70745 12.6225 1.14746 12.0625 1.14746 11.3717V2.39824C1.14746 1.70745 1.70745 1.14746 2.39824 1.14746Z"
+                                    stroke-width="1.1475" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#DCD7C9" />
+                                <path d="M4.01611 1.14746V12.6225" stroke-width="1.1475" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#DCD7C9" />
+                                <path d="M9.75391 1.14746V12.6225" stroke-width="1.1475" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#DCD7C9" />
+                                <path d="M1.14746 6.88477H12.6225" stroke-width="1.1475" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#DCD7C9" />
+                                <path d="M1.14746 4.0166H4.01692" stroke-width="1.1475" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#DCD7C9" />
+                                <path d="M1.14746 9.75391H4.01692" stroke-width="1.1475" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#DCD7C9" />
+                                <path d="M9.75391 9.75391H12.6234" stroke-width="1.1475" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#DCD7C9" />
+                                <path d="M9.75391 4.0166H12.6234" stroke-width="1.1475" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#DCD7C9" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_12_6173">
+                                    <rect width="13.77" height="13.77" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+                        <p>Movies</p>
+                    </a>
+                    <a class="btn-ms" href="#">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M2.86869 2.29492H10.9012C11.5349 2.29492 12.0487 2.80868 12.0487 3.44242V11.4749C12.0487 12.1087 11.5349 12.6224 10.9012 12.6224H2.86869C2.23494 12.6224 1.72119 12.1087 1.72119 11.4749V3.44242C1.72119 2.80868 2.23494 2.29492 2.86869 2.29492Z"
+                                stroke-width="1.1475" stroke-linecap="round" stroke-linejoin="round" stroke="#20282A" />
+                            <path d="M9.18018 1.14746V3.44303" stroke-width="1.1475" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#20282A" />
+                            <path d="M4.58984 1.14746V3.44303" stroke-width="1.1475" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#20282A" />
+                            <path d="M1.72119 5.7373H12.0487" stroke-width="1.1475" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#20282A" />
+                        </svg>
+                        <p>Manage schedules</p>
+                    </a>
+                </div>
+            </div>
+            <div class="card-top">
+                <div class="card">
+                    <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="42" height="42" rx="13" fill="#D2DBD2" />
+                        <g clip-path="url(#clip0_12_6191)">
+                            <path d="M21 12.2002V29.8002" stroke-width="1.6" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#3D5646" />
+                            <path
+                                d="M24.9997 15.4004H18.9997C18.2571 15.4004 17.5449 15.6954 17.0198 16.2205C16.4947 16.7456 16.1997 17.4578 16.1997 18.2004C16.1997 18.943 16.4947 19.6552 17.0198 20.1803C17.5449 20.7054 18.2571 21.0004 18.9997 21.0004H22.9997C23.7423 21.0004 24.4545 21.2954 24.9796 21.8205C25.5047 22.3456 25.7997 23.0578 25.7997 23.8004C25.7997 24.543 25.5047 25.2552 24.9796 25.7803C24.4545 26.3054 23.7423 26.6004 22.9997 26.6004H16.1997"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#3D5646" />
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_12_6191">
+                                <rect width="19.2" height="19.2" fill="white" transform="translate(11.3999 11.4004)" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    <p class="num">Rp 362.000</p>
+                    <p class="desc-card">Confirmed revenue</p>
+                    <div class="bott-card">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_12_6197)">
+                                <path
+                                    d="M12.3106 6.20032V6.71512C12.3099 7.92179 11.9191 9.09591 11.1966 10.0624C10.4741 11.0288 9.45858 11.7359 8.30143 12.078C7.14428 12.4201 5.90753 12.379 4.77564 11.9609C3.64375 11.5427 2.67735 10.7698 2.02059 9.75755C1.36382 8.74526 1.05188 7.5478 1.13127 6.34374C1.21067 5.13969 1.67715 3.99355 2.46115 3.07627C3.24515 2.159 4.30466 1.51972 5.48166 1.25379C6.65866 0.987864 7.8901 1.10953 8.99231 1.60064"
+                                    stroke-width="1.11917" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#6F7B79" />
+                                <path d="M12.3106 2.23828L6.71485 7.83959L5.03613 6.16087" stroke-width="1.11917"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke="#6F7B79" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_12_6197">
+                                    <rect width="13.4297" height="13.4297" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+                        <p>4 confirmed bookings</p>
+                    </div>
+
+                </div>
+                <div class="card">
+                    <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="42" height="42" rx="13" fill="#3F4E4F" />
+                        <g clip-path="url(#clip0_12_6202)">
+                            <path
+                                d="M27.872 22.128L22.136 27.864C21.9874 28.0128 21.8109 28.1308 21.6167 28.2113C21.4225 28.2918 21.2143 28.3333 21.004 28.3333C20.7937 28.3333 20.5855 28.2918 20.3913 28.2113C20.1971 28.1308 20.0206 28.0128 19.872 27.864L13 21V13H21L27.872 19.872C28.17 20.1718 28.3373 20.5773 28.3373 21C28.3373 21.4227 28.17 21.8282 27.872 22.128Z"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#DCD7C9" />
+                            <path d="M17 17H17.008" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+                                stroke="#DCD7C9" />
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_12_6202">
+                                <rect width="19.2" height="19.2" fill="white" transform="translate(11.3999 11.4004)" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    <p class="num">9</p>
+                    <p class="desc-card">Tickets sold</p>
+                    <div class="bott-card">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_12_6208)">
+                                <path d="M12.8701 3.35742L7.55421 8.67334L4.75635 5.87549L0.55957 10.0723"
+                                    stroke-width="1.11917" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#6F7B79" />
+                                <path d="M9.5127 3.35742H12.8701V6.71485" stroke-width="1.11917" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#6F7B79" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_12_6208">
+                                    <rect width="13.4297" height="13.4297" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+                        <p>Accros 3 movies</p>
+                    </div>
+
+                </div>
+                <div class="card">
+                    <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="42" height="42" rx="13" fill="#D9C8B5" />
+                        <g clip-path="url(#clip0_12_6213)">
+                            <path
+                                d="M15.3998 14.6006H26.5998C27.4835 14.6006 28.1998 15.3169 28.1998 16.2006V27.4006C28.1998 28.2842 27.4835 29.0006 26.5998 29.0006H15.3998C14.5161 29.0006 13.7998 28.2842 13.7998 27.4006V16.2006C13.7998 15.3169 14.5161 14.6006 15.3998 14.6006Z"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
+                            <path d="M24.1997 13V16.1992" stroke-width="1.6" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#2C3639" />
+                            <path d="M17.7998 13V16.1992" stroke-width="1.6" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#2C3639" />
+                            <path d="M13.7998 19.4004H28.1998" stroke-width="1.6" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#2C3639" />
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_12_6213">
+                                <rect width="19.2" height="19.2" fill="white" transform="translate(11.3999 11.4004)" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+
+                    <p class="num">38</p>
+                    <p class="desc-card">Upcoming showtimes</p>
+                    <div class="bott-card">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_12_6221)">
+                                <path
+                                    d="M12.3106 6.71485C12.3106 9.80527 9.80527 12.3106 6.71485 12.3106C3.62442 12.3106 1.11914 9.80527 1.11914 6.71485C1.11914 3.62442 3.62442 1.11914 6.71485 1.11914C9.80527 1.11914 12.3106 3.62442 12.3106 6.71485Z"
+                                    stroke-width="1.11917" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#6F7B79" />
+                                <path d="M6.71484 3.35742V6.71485L8.95313 7.83399" stroke-width="1.11917"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke="#6F7B79" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_12_6221">
+                                    <rect width="13.4297" height="13.4297" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+                        <p>3 left today</p>
+                    </div>
+
+                </div>
+                <div class="card">
+                    <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="42" height="42" rx="13" fill="#C9C2B3" />
+                        <g clip-path="url(#clip0_12_6226)">
+                            <path
+                                d="M24.9997 28.2004V26.6004C24.9997 25.7517 24.6626 24.9378 24.0624 24.3376C23.4623 23.7375 22.6484 23.4004 21.7997 23.4004H15.3997C14.551 23.4004 13.7371 23.7375 13.137 24.3376C12.5368 24.9378 12.1997 25.7517 12.1997 26.6004V28.2004"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
+                            <path
+                                d="M21.7999 17.0008C21.7999 18.7681 20.3672 20.2008 18.5999 20.2008C16.8326 20.2008 15.3999 18.7681 15.3999 17.0008C15.3999 15.2335 16.8326 13.8008 18.5999 13.8008C20.3672 13.8008 21.7999 15.2335 21.7999 17.0008Z"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
+                            <path
+                                d="M29.7999 28.1999V26.5999C29.7994 25.8909 29.5634 25.2021 29.129 24.6418C28.6946 24.0814 28.0864 23.6812 27.3999 23.5039"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
+                            <path
+                                d="M24.1997 13.9043C24.888 14.0805 25.4981 14.4809 25.9338 15.0421C26.3695 15.6034 26.606 16.2938 26.606 17.0043C26.606 17.7148 26.3695 18.4052 25.9338 18.9664C25.4981 19.5277 24.888 19.9281 24.1997 20.1043"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_12_6226">
+                                <rect width="19.2" height="19.2" fill="white" transform="translate(11.3999 11.4004)" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+
+                    <p class="num">1</p>
+                    <p class="desc-card">Registered customers</p>
+                    <div class="bott-card">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_12_6234)">
+                                <path
+                                    d="M6.71485 12.3106C6.71485 12.3106 11.1914 10.0723 11.1914 6.71485V2.79785L6.71485 1.11914L2.23828 2.79785V6.71485C2.23828 10.0723 6.71485 12.3106 6.71485 12.3106Z"
+                                    stroke-width="1.11917" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#6F7B79" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_12_6234">
+                                    <rect width="13.4297" height="13.4297" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+                        <p>1 admin</p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="card-midle">
+                <div class="upcoming">
+                    <div class="upcom-top">
+                        <div class="container-upcom">
+                            <p class="jdl-upcom">Upcoming showtimes</p>
+                            <p class="desc-upcom">The next screenings on the calendar</p>
+                        </div>
+                        <a class="btn-va" href="#">
+                            <p>View all</p>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3.2959 7.91016H12.5244" stroke-width="1.31833" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke="#6F523A" />
+                                <path d="M7.91016 3.2959L12.5244 7.91015L7.91016 12.5244" stroke-width="1.31833"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="thead">
+                        <p>MOVIE</p>
+                        <div class="thead-when">
+                            <p>WHEN</p>
+                            <p>OCCUPANCY</p>
+                        </div>
+                    </div>
+                    <div class="tbody">
+                        <div class="tbody-movie">
+                            <img src="/img/poster-wildwood.png" alt="#">
+                            <div>
+                                <p class="jdl-mv">Wildwood</p>
+                                <p class="time-mv">PG-13 · 2h 12m</p>
+                            </div>
+                        </div>
+                        <div class="tbody-when">
+                            <div class="date-upcoming">
+                                <p class="day">Today</p>
+                                <p class="room">18:00 · Studio 1</p>
+                            </div>
+                            <div class="occu-upcoming">
+                                <svg width="74" height="10" viewBox="0 0 74 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="73.64" height="10" rx="5" fill="#C9C2B3" />
+                                </svg>
+                                <p>0/96</p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="tbody">
+                        <div class="tbody-movie">
+                            <img src="/img/poster-recep.png" alt="#">
+                            <div>
+                                <p class="jdl-mv">Recep Ivedik 8 - Part 1: On Tab</p>
+                                <p class="time-mv">R · 1h 28m</p>
+                            </div>
+                        </div>
+                        <div class="tbody-when">
+                            <div class="date-upcoming">
+                                <p class="day">Today</p>
+                                <p class="room">19:30 · Studio 2</p>
+                            </div>
+                            <div class="occu-upcoming">
+                                <svg width="74" height="10" viewBox="0 0 74 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="73.64" height="10" rx="5" fill="#C9C2B3" />
+                                </svg>
+                                <p>0/60</p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="tbody">
+                        <div class="tbody-movie">
+                            <img src="/img/poster-steps.png" alt="#">
+                            <div>
+                                <p class="jdl-mv">Steps</p>
+                                <p class="time-mv">PG · 1h 47m</p>
+                            </div>
+                        </div>
+                        <div class="tbody-when">
+                            <div class="date-upcoming">
+                                <p class="day">Today</p>
+                                <p class="room">21:00 · Studio 1</p>
+                            </div>
+                            <div class="occu-upcoming">
+                                <svg width="74" height="10" viewBox="0 0 74 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="73.64" height="10" rx="5" fill="#C9C2B3" />
+                                </svg>
+                                <p>0/96</p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="tbody">
+                        <div class="tbody-movie">
+                            <img src="/img/poster-badday.png" alt="#">
+                            <div>
+                                <p class="jdl-mv">Bad Day</p>
+                                <p class="time-mv">PG-13 · 1h 43m</p>
+                            </div>
+                        </div>
+                        <div class="tbody-when">
+                            <div class="date-upcoming">
+                                <p class="day">Tomorrow</p>
+                                <p class="room">11:00 · Studio 1</p>
+                            </div>
+                            <div class="occu-upcoming">
+                                <svg width="74" height="10" viewBox="0 0 74 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="73.64" height="10" rx="5" fill="#C9C2B3" />
+                                </svg>
+                                <p>0/96</p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="tbody">
+                        <div class="tbody-movie">
+                            <img src="/img/poster-kabul.png" alt="#">
+                            <div>
+                                <p class="jdl-mv">Operation Kabul</p>
+                                <p class="time-mv">NR · 1h 37m</p>
+                            </div>
+                        </div>
+                        <div class="tbody-when">
+                            <div class="date-upcoming">
+                                <p class="day">Tomorrow</p>
+                                <p class="room">12:30 · Studio 2</p>
+                            </div>
+                            <div class="occu-upcoming">
+                                <svg width="74" height="10" viewBox="0 0 74 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="73.64" height="10" rx="5" fill="#C9C2B3" />
+                                </svg>
+                                <p>0/60</p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="tbody-end">
+                        <div class="tbody-movie">
+                            <img src="/img/poster-proxies.png" alt="#">
+                            <div>
+                                <p class="jdl-mv">Proxies</p>
+                                <p class="time-mv">PG-13 · 2h 12m</p>
+                            </div>
+                        </div>
+                        <div class="tbody-when">
+                            <div class="date-upcoming">
+                                <p class="day">Tomorrow</p>
+                                <p class="room">14:30 · Studio 1</p>
+                            </div>
+                            <div class="occu-upcoming">
+                                <svg width="74" height="10" viewBox="0 0 74 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="73.64" height="10" rx="5" fill="#C9C2B3" />
+                                </svg>
+                                <p>0/96</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="top-movies">
+                    <div class="upcom-top">
+                        <div class="container-upcom">
+                            <p class="jdl-upcom">Top movies</p>
+                            <p class="desc-upcom">Best sellers by tickets sold</p>
+                        </div>
+                    </div>
+                    <div class="full-card-tmv">
+                        <div class="card-top-mv">
+                            <div class="container-topmv">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="28" height="28" rx="14" fill="#2C3639" />
+                                    <path
+                                        d="M14.5662 18.3301V10.7551H14.3412L13.1662 13.5301H11.4912L13.2787 9.58008H16.1662V18.3301H14.5662Z"
+                                        fill="#D9C8B5" />
+                                </svg>
+                                <div class="container-topmv">
+                                    <img src="/img/poster-avg.png" alt="#">
+                                    <div>
+                                        <p class="jdl-topmv">Avengers:
+                                            Doomsday</p>
+                                        <p class="amount-tick">4 tickets sold</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <p>Rp 152.000</p>
+                        </div>
+                        <div class="card-top-mv">
+                            <div class="container-topmv">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="28" height="28" rx="14" fill="#2C3639" />
+                                    <path
+                                        d="M10.9812 18.3301V17.2801C10.9812 16.6717 11.0812 16.1676 11.2812 15.7676C11.4812 15.3592 11.7687 15.0259 12.1437 14.7676C12.527 14.5009 12.9937 14.2842 13.5437 14.1176L14.3812 13.8551C14.6895 13.7551 14.9479 13.6342 15.1562 13.4926C15.3645 13.3426 15.5229 13.1634 15.6312 12.9551C15.7479 12.7467 15.8062 12.5092 15.8062 12.2426V12.1926C15.8062 11.7759 15.6645 11.4467 15.3812 11.2051C15.0979 10.9551 14.7104 10.8301 14.2187 10.8301C13.7354 10.8301 13.3437 10.9634 13.0437 11.2301C12.752 11.4884 12.6062 11.8634 12.6062 12.3551V12.5801H11.0062V12.3801C11.0062 11.7467 11.1479 11.2092 11.4312 10.7676C11.7145 10.3259 12.0979 9.98841 12.5812 9.75508C13.0729 9.52174 13.6187 9.40508 14.2187 9.40508C14.8187 9.40508 15.3604 9.52174 15.8437 9.75508C16.327 9.98008 16.7062 10.3009 16.9812 10.7176C17.2645 11.1259 17.4062 11.6092 17.4062 12.1676V12.2926C17.4062 12.8509 17.2895 13.3259 17.0562 13.7176C16.8312 14.1009 16.5229 14.4176 16.1312 14.6676C15.7395 14.9092 15.2937 15.1092 14.7937 15.2676L13.9937 15.5176C13.6354 15.6259 13.3562 15.7467 13.1562 15.8801C12.9562 16.0051 12.8145 16.1467 12.7312 16.3051C12.6562 16.4551 12.6187 16.6384 12.6187 16.8551V16.9051H17.3312V18.3301H10.9812Z"
+                                        fill="#D9C8B5" />
+                                </svg>
+                                <div class="container-topmv">
+                                    <img src="/img/poster-nunu.png" alt="#">
+                                    <div>
+                                        <p class="jdl-topmv">Dune:
+                                            Part Three</p>
+                                        <p class="amount-tick">3 tickets sold</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <p>Rp 120.000</p>
+                        </div>
+                        <div class="card-top-mv">
+                            <div class="container-topmv">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="28" height="28" rx="14" fill="#2C3639" />
+                                    <path
+                                        d="M14.1647 18.5051C13.5063 18.5051 12.923 18.3884 12.4147 18.1551C11.9063 17.9217 11.5063 17.5884 11.2147 17.1551C10.9313 16.7134 10.7897 16.1926 10.7897 15.5926V15.3676H12.3897V15.5426C12.3897 16.0092 12.5522 16.3842 12.8772 16.6676C13.2022 16.9426 13.6313 17.0801 14.1647 17.0801C14.7063 17.0801 15.123 16.9509 15.4147 16.6926C15.7147 16.4342 15.8647 16.1092 15.8647 15.7176V15.5926C15.8647 15.3259 15.798 15.1092 15.6647 14.9426C15.5313 14.7759 15.3522 14.6551 15.1272 14.5801C14.9022 14.4967 14.648 14.4551 14.3647 14.4551H12.6147V12.7051L15.4397 11.2051V11.0051H11.0147V9.58008H17.2147V11.7051L14.5772 13.1051V13.3051H15.0397C15.4313 13.3051 15.8105 13.3842 16.1772 13.5426C16.5522 13.7009 16.8605 13.9467 17.1022 14.2801C17.3438 14.6051 17.4647 15.0301 17.4647 15.5551V15.7051C17.4647 16.2717 17.3272 16.7676 17.0522 17.1926C16.7772 17.6092 16.3897 17.9342 15.8897 18.1676C15.398 18.3926 14.823 18.5051 14.1647 18.5051Z"
+                                        fill="#D9C8B5" />
+                                </svg>
+
+                                <div class="container-topmv">
+                                    <img src="/img/poster-hail.png" alt="#">
+                                    <div>
+                                        <p class="jdl-topmv">Project Hail Mary</p>
+                                        <p class="amount-tick">2 tickets sold</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <p>Rp 90.000</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-bott">
+                <div class="upcom-top">
+                    <div class="container-upcom">
+                        <p class="jdl-upcom">Recent Booking</p>
+                        <p class="desc-upcom">Latest ticket purchases across all customers</p>
+                    </div>
+                    <a class="btn-va" href="#">
+                        <p>View all</p>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3.2959 7.91016H12.5244" stroke-width="1.31833" stroke-linecap="round"
+                                stroke-linejoin="round" stroke="#6F523A" />
+                            <path d="M7.91016 3.2959L12.5244 7.91015L7.91016 12.5244" stroke-width="1.31833"
+                                stroke-linecap="round" stroke-linejoin="round" stroke="#6F523A" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="table-book">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>CODE</th>
+                                <th>CUSTOMER</th>
+                                <th>MOVIE</th>
+                                <th>SEATS</th>
+                                <th>TOTAL</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="code">CP-DNKMN9</td>
+                                <td>
+                                    <p class="nm-cust">Bruce</p>
+                                    <p class="email-cust">bruce@cinepop.net</p>
+                                </td>
+                                <td class="movie">Avengers: Doomsday</td>
+                                <td>
+                                    <p class="am-seat">2 seats</p>
+                                    <p class="no-seat">D4, D5</p>
+                                </td>
+                                <td class="total">Rp 72.000</td>
+                                <td>
+                                    <div class="status">
+                                        <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g clip-path="url(#clip0_12_6393)">
+                                                <path
+                                                    d="M10.0283 5.05076V5.47012C10.0277 6.45309 9.70943 7.40955 9.12088 8.19684C8.53232 8.98413 7.70504 9.56008 6.76241 9.83878C5.81978 10.1175 4.81231 10.084 3.89025 9.74337C2.9682 9.40272 2.18096 8.77314 1.64595 7.94852C1.11094 7.1239 0.856826 6.14843 0.921502 5.16759C0.986178 4.18675 1.36618 3.2531 2.00484 2.50587C2.64349 1.75864 3.50658 1.23788 4.46538 1.02126C5.42419 0.804627 6.42733 0.903737 7.3252 1.30381"
+                                                    stroke-width="0.911667" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke="#3D5646" />
+                                                <path d="M10.0284 1.82324L5.47004 6.38613L4.10254 5.01863"
+                                                    stroke-width="0.911667" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke="#3D5646" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_12_6393">
+                                                    <rect width="10.94" height="10.94" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                        <p>Confirmed</p>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="code">CP-KDZPUK</td>
+                                <td>
+                                    <p class="nm-cust">Bruce</p>
+                                    <p class="email-cust">bruce@cinepop.net</p>
+                                </td>
+                                <td class="movie">Avengers: Doomsday</td>
+                                <td>
+                                    <p class="am-seat">2 seats</p>
+                                    <p class="no-seat">A5, A6</p>
+                                </td>
+                                <td class="total">Rp 80.000</td>
+                                <td>
+                                    <div class="status">
+                                        <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g clip-path="url(#clip0_12_6393)">
+                                                <path
+                                                    d="M10.0283 5.05076V5.47012C10.0277 6.45309 9.70943 7.40955 9.12088 8.19684C8.53232 8.98413 7.70504 9.56008 6.76241 9.83878C5.81978 10.1175 4.81231 10.084 3.89025 9.74337C2.9682 9.40272 2.18096 8.77314 1.64595 7.94852C1.11094 7.1239 0.856826 6.14843 0.921502 5.16759C0.986178 4.18675 1.36618 3.2531 2.00484 2.50587C2.64349 1.75864 3.50658 1.23788 4.46538 1.02126C5.42419 0.804627 6.42733 0.903737 7.3252 1.30381"
+                                                    stroke-width="0.911667" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke="#3D5646" />
+                                                <path d="M10.0284 1.82324L5.47004 6.38613L4.10254 5.01863"
+                                                    stroke-width="0.911667" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke="#3D5646" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_12_6393">
+                                                    <rect width="10.94" height="10.94" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                        <p>Confirmed</p>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="code">CP-69V36P</td>
+                                <td>
+                                    <p class="nm-cust">Bruce</p>
+                                    <p class="email-cust">bruce@cinepop.net</p>
+                                </td>
+                                <td class="movie">Dune: Part Three</td>
+                                <td>
+                                    <p class="am-seat">3 seats</p>
+                                    <p class="no-seat">B4, B5, C4</p>
+                                </td>
+                                <td class="total">Rp 120.000</td>
+                                <td>
+                                    <div class="status">
+                                        <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g clip-path="url(#clip0_12_6393)">
+                                                <path
+                                                    d="M10.0283 5.05076V5.47012C10.0277 6.45309 9.70943 7.40955 9.12088 8.19684C8.53232 8.98413 7.70504 9.56008 6.76241 9.83878C5.81978 10.1175 4.81231 10.084 3.89025 9.74337C2.9682 9.40272 2.18096 8.77314 1.64595 7.94852C1.11094 7.1239 0.856826 6.14843 0.921502 5.16759C0.986178 4.18675 1.36618 3.2531 2.00484 2.50587C2.64349 1.75864 3.50658 1.23788 4.46538 1.02126C5.42419 0.804627 6.42733 0.903737 7.3252 1.30381"
+                                                    stroke-width="0.911667" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke="#3D5646" />
+                                                <path d="M10.0284 1.82324L5.47004 6.38613L4.10254 5.01863"
+                                                    stroke-width="0.911667" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke="#3D5646" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_12_6393">
+                                                    <rect width="10.94" height="10.94" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                        <p>Confirmed</p>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="code">CP-86EWNG</td>
+                                <td>
+                                    <p class="nm-cust">Bruce</p>
+                                    <p class="email-cust">bruce@cinepop.net</p>
+                                </td>
+                                <td class="movie">Project Hail Mary</td>
+                                <td>
+                                    <p class="am-seat">2 seats</p>
+                                    <p class="no-seat">E7, E8</p>
+                                </td>
+                                <td class="total">Rp 90.000</td>
+                                <td>
+                                    <div class="status">
+                                        <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g clip-path="url(#clip0_12_6393)">
+                                                <path
+                                                    d="M10.0283 5.05076V5.47012C10.0277 6.45309 9.70943 7.40955 9.12088 8.19684C8.53232 8.98413 7.70504 9.56008 6.76241 9.83878C5.81978 10.1175 4.81231 10.084 3.89025 9.74337C2.9682 9.40272 2.18096 8.77314 1.64595 7.94852C1.11094 7.1239 0.856826 6.14843 0.921502 5.16759C0.986178 4.18675 1.36618 3.2531 2.00484 2.50587C2.64349 1.75864 3.50658 1.23788 4.46538 1.02126C5.42419 0.804627 6.42733 0.903737 7.3252 1.30381"
+                                                    stroke-width="0.911667" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke="#3D5646" />
+                                                <path d="M10.0284 1.82324L5.47004 6.38613L4.10254 5.01863"
+                                                    stroke-width="0.911667" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke="#3D5646" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_12_6393">
+                                                    <rect width="10.94" height="10.94" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                        <p>Confirmed</p>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+
+
+        </div>
+    </section>
+    <footer>
+        <div class="top">
+            <div class="desc-foot">
+                <div class="logo-foot">
+                    <img src="/img/logo.png" alt="Logo">
+                    <p>CinePop</p>
+                </div>
+                <p>Pick tonight's movie, choose your seat, and walk in <br>
+                    with a ticket already in your pocket.</p>
+            </div>
+            <div class="info">
+                <div class="exp">
+                    <p>EXPLORE</p>
+                    <a href="index.html">Now Showing</a>
+                    <a href="all-movie.html">Browse all movies</a>
+                    <a href="admin-dashboard.html">Admin dashboard</a>
+                    <a href="#">Bookings</a>
+                    <a href="#">Profile</a>
+                </div>
+                <div class="box">
+                    <p>BROWSE</p>
+                    <a href="#">Admin panel</a>
+                    <a href="#">Schedules</a>
+                </div>
+            </div>
+        </div>
+        <div class="bott">
+            <p>© 2026 CinePop.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
