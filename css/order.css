@@ -1,8 +1,10 @@
-body{
+body {
     background-color: #2C3639;
 }
 
-.display{
+/* Membagi display jadi 2  */
+
+.display {
     display: flex;
     justify-content: space-between;
     align-items: start;
@@ -11,7 +13,9 @@ body{
     margin-bottom: 68px;
 }
 
-.main{
+/* Display sebelah kiri */
+
+.main {
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -19,49 +23,49 @@ body{
     width: 1200px;
 }
 
-.movie{
+.movie {
     background-color: #DCD7C9;
     border-radius: 20px;
     padding: 22px;
 }
 
-.movie > div{
+.movie>div {
     display: flex;
     justify-content: space-between;
     align-items: start;
 
 }
 
-.movie > div > div{
+.movie>div>div {
     display: flex;
     justify-content: start;
     align-items: center;
     gap: 10px;
 }
 
-.poster-pp{
+.poster-pp {
     width: 86px;
     height: 128px;
 }
 
-.poster{
+.poster {
     display: flex;
     flex-direction: column;
     gap: 2px;
 }
 
-.date{
+.date {
     display: flex;
     justify-content: center;
     width: fit-content;
     gap: 6px;
 }
 
-.detail-date{
+.detail-date {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color:#D9C8B5;
+    background-color: #D9C8B5;
     border-radius: 999px;
     gap: 2px;
     padding: 4px 6px;
@@ -69,18 +73,18 @@ body{
 }
 
 
-.detail-date > p{
+.detail-date>p {
     font-family: "Space Grotesk";
     font-weight: 700;
     font-size: 12px;
     margin: 0;
 }
 
-.detail-date-t{
+.detail-date-t {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color:#C9C2B3;
+    background-color: #C9C2B3;
     border-radius: 999px;
     gap: 2px;
     padding: 4px 6px;
@@ -88,7 +92,7 @@ body{
 }
 
 
-.detail-date-t > p{
+.detail-date-t>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 700;
@@ -96,15 +100,15 @@ body{
     color: #4E5B5B;
 }
 
-.detail-date-no{
+.detail-date-no {
     display: flex;
-    background-color:#C9C2B3;
+    background-color: #C9C2B3;
     border-radius: 999px;
     padding: 4px 6px;
     width: fit-content;
 }
 
-.detail-date-no p{
+.detail-date-no p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 700;
@@ -112,7 +116,7 @@ body{
     color: #4E5B5B;
 }
 
-.jdl-mv{
+.jdl-mv {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: 700;
@@ -120,21 +124,21 @@ body{
     color: #2C3639;
 }
 
-.time{
+.time {
     display: flex;
     justify-content: start;
     align-items: center;
     gap: 8px;
 }
 
-.detail-room{
+.detail-room {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 5px
 }
 
-.detail-room > p{
+.detail-room>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 500;
@@ -142,7 +146,7 @@ body{
     color: #4E5B5B;
 }
 
-.back-mv{
+.back-mv {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -151,7 +155,7 @@ body{
     border: 1px solid #2C3639;
 }
 
-.back-mv > p{
+.back-mv>p {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: 600;
@@ -159,7 +163,8 @@ body{
     color: #2C3639;
 }
 
-.sect-pay{
+/* Page payment.html */
+.sect-pay {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -170,7 +175,7 @@ body{
     gap: 12px;
 }
 
-.jdl-pay{
+.jdl-pay {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: 700;
@@ -178,7 +183,7 @@ body{
     color: #2C3639;
 }
 
-.desc-pay{
+.desc-pay {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -187,14 +192,14 @@ body{
     color: #4E5B5B;
 }
 
-.pay-method{
+.pay-method {
     display: grid;
     grid-template-columns: repeat(2, 500px);
     align-items: center;
     gap: 20px;
 }
 
-.card-pay{
+.card-pay {
     display: flex;
     justify-content: space-between;
     background-color: #D9C8B5;
@@ -206,7 +211,7 @@ body{
     padding: 14px 15px;
 }
 
-.card-pay-no{
+.card-pay-no {
     display: flex;
     justify-content: space-between;
     background-color: #E9E5DC;
@@ -218,26 +223,26 @@ body{
     padding: 14px 15px;
 }
 
-.cont-pay{
+.cont-pay {
     display: flex;
     justify-content: start;
     align-items: center;
     gap: 10px;
 }
 
-.payment{
+.payment {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 8px;
 }
 
-.text-pay{
+.text-pay {
     display: flex;
     flex-direction: column;
 }
 
-.jdl-method{
+.jdl-method {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 700;
@@ -245,7 +250,7 @@ body{
     color: #2C3639;
 }
 
-.desc-method{
+.desc-method {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -254,13 +259,14 @@ body{
     color: #4E5B5B;
 }
 
-.icon-pay{
+.icon-pay {
     width: 38px;
     height: 38px;
 }
 
+/* Bagian card seat */
 
-.seat{
+.seat {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -273,7 +279,7 @@ body{
     gap: 10px;
 }
 
-.seat-avail{
+.seat-avail {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -281,7 +287,7 @@ body{
     margin-bottom: 34px;
 }
 
-.seat-av{
+.seat-av {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -289,7 +295,7 @@ body{
     padding: 10px;
 }
 
-.seat-av p{
+.seat-av p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 500;
@@ -297,7 +303,7 @@ body{
     color: #C1C4BC;
 }
 
-.head-seat{
+.head-seat {
     display: flex;
     width: max-content;
     justify-content: center;
@@ -311,7 +317,7 @@ body{
     border-top-right-radius: 255px;
 }
 
-.head-seat > p{
+.head-seat>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 700;
@@ -320,7 +326,7 @@ body{
     text-align: center;
 }
 
-.seat-no{
+.seat-no {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -328,21 +334,27 @@ body{
     margin-bottom: 4px;
 }
 
-.no-seat{
+/* Style for element dom */
+
+.no-seat {
     display: grid;
     border-radius: 12px;
     grid-template-columns: repeat(6, 32px);
     gap: 5px;
 }
 
-.no-seat-2{
+.no-seat-2 {
     display: grid;
     border-radius: 12px;
     grid-template-columns: repeat(5, 32px);
     gap: 5px;
 }
 
-.hrf{
+
+.hrf {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background-color: transparent;
     border: none;
     margin: 0;
@@ -352,7 +364,7 @@ body{
     color: #9DA5A0;
 }
 
-.no{
+.no {
     background-color: #3F4E4F;
     border: 1px solid #DCD7C947;
     border-bottom-left-radius: 5px;
@@ -367,7 +379,12 @@ body{
     color: #DCD7C9C7;
 }
 
-.selected{
+
+.no:hover {
+    background-color: #626f70;
+}
+
+.selected {
     background-color: #A27B5C;
     border: 1px solid #DCD7C947;
     border-bottom-left-radius: 5px;
@@ -382,38 +399,11 @@ body{
     color: #20282A;
 }
 
-.no:hover{
-    background-color: #626f70;
-    border: 1px solid #DCD7C947;
-    border-bottom-left-radius: 5px;
-    border-top-left-radius: 9px;
-    border-bottom-right-radius: 5px;
-    border-top-right-radius: 9px;
-    width: 32px;
-    height: 32px;
-    font-family: "Space Grotesk";
-    font-weight: 600;
-    font-size: 10px;
-    color: #DCD7C9C7;
+.selected:hover {
+    background-color: #a3876f;
 }
 
-.x{
-    background-color: transparent;
-    border: 1px dashed #DCD7C947;
-    border-bottom-left-radius: 5px;
-    border-top-left-radius: 9px;
-    border-bottom-right-radius: 5px;
-    border-top-right-radius: 9px;
-    font-family: "Space Grotesk";
-    font-weight: 600;
-      
-    font-size: 10px;
-    color: #DCD7C952;
-    width: 32px;
-    height: 32px;
-}
-
-.bottom-desc{
+.bottom-desc {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 500;
@@ -421,7 +411,9 @@ body{
     color: #9DA5A0;
 }
 
-.receipt{
+/* Card struck */
+
+.receipt {
     display: flex;
     flex-direction: column;
     justify-self: end;
@@ -432,14 +424,14 @@ body{
     height: fit-content;
 }
 
-.jdl-rec{
+.jdl-rec {
     display: flex;
     justify-content: start;
     align-items: center;
     margin-bottom: 4px;
 }
 
-.jdl-rec > p{
+.jdl-rec>h3 {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: 700;
@@ -447,30 +439,37 @@ body{
     color: #2C3639;
 }
 
-.order-seat{
+.order-seat {
     display: flex;
     justify-content: start;
     align-items: center;
     gap: 4px;
 }
 
-.no-os{
+.no-os {
+    display: flex;
+    justify-content: start;
+    gap: 8px;
+}
+
+.nomor-seat {
     background-color: #2C3639;
     border-radius: 999px;
     border: none;
     padding: 6px 10px;
-}
-
-.no-os > p{
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
-      
     font-size: 12px;
     color: #DCD7C9;
 }
 
-.receipt > p{
+
+.desc-none {
+    display: none;
+}
+
+.desc-rec {
     margin-bottom: 10px;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -479,43 +478,49 @@ body{
     color: #4E5B5B;
 }
 
-.disc{
+.disc {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
-.sect-seat{
+.sect-seat {
     display: flex;
     justify-content: space-between;
     margin-top: 10px;
 }
 
-.sect-seat > p{
+.price-awal {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 500;
-      
     font-size: 14px;
     color: #2C3639;
 }
 
-.sect-promo{
+.total-awal {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 500;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.sect-promo {
     display: flex;
     justify-content: space-between;
 }
 
-.sect-promo > p{
+.sect-promo>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 500;
-      
     font-size: 14px;
     color: #2C3639;
 }
 
 
-.total{
+.total {
     display: flex;
     justify-content: space-between;
     border-top: 1px dashed #2C363952;
@@ -524,7 +529,7 @@ body{
     gap: 100px;
 }
 
-.total-str{
+.total-str {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -534,16 +539,15 @@ body{
     gap: 170px;
 }
 
-.result-total{
+.result-total {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: 700;
-      
     font-size: 20px;
     color: #2C3639;
 }
 
-.fix-total{
+.fix-total {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -551,7 +555,7 @@ body{
     color: #2C3639;
 }
 
-.fix-total > span{
+.fix-total>span {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 700;
@@ -560,7 +564,7 @@ body{
 }
 
 
-.total > p{
+.total>p {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: 700;
@@ -568,7 +572,7 @@ body{
     color: #2C3639;
 }
 
-.section-pr{
+.section-pr {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -581,13 +585,13 @@ body{
     margin-bottom: 15px;
 }
 
-.input-promo{
+.input-promo {
     display: flex;
     justify-content: space-between;
     gap: 4px;
 }
 
-.inp{
+.inp {
     border-radius: 999px;
     border: 1px solid #2C363938;
     padding: 10px;
@@ -595,16 +599,15 @@ body{
     background-color: #E9E5DC;
 }
 
-.inp::placeholder{
+.inp::placeholder {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
-      
     font-size: 13px;
     color: #6F7B79;
 }
 
-.inp-isi{
+.inp-isi {
     border-radius: 999px;
     border: 1px solid #2C363938;
     padding: 10px;
@@ -612,7 +615,7 @@ body{
     background-color: #E9E5DC;
 }
 
-.inp-isi::placeholder{
+.inp-isi::placeholder {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -620,9 +623,9 @@ body{
     color: #2C3639;
 }
 
-.input-promo > button{
+.input-promo>button {
     border-radius: 999px;
-    background-color:#A27B5C;
+    background-color: #A27B5C;
     border: none;
     color: #20282A2E;
     margin: 0;
@@ -633,14 +636,14 @@ body{
     width: 62px;
 }
 
-.card-prom{
+.card-prom {
     display: flex;
     justify-content: start;
     align-items: center;
     gap: 6px;
 }
 
-.card-prom > p{
+.card-prom>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -649,7 +652,7 @@ body{
     color: #4E5B5B;
 }
 
-.promo-1{
+.promo-1 {
     display: flex;
     text-decoration: none;
     background-color: #C9C2B3;
@@ -661,7 +664,7 @@ body{
     gap: 4px;
 }
 
-.promo-1 > p{
+.promo-1>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -669,7 +672,11 @@ body{
     color: #2C3639;
 }
 
-.code-promo{
+.code-promo-none {
+    display: none;
+}
+
+.code-promo {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -681,14 +688,14 @@ body{
     margin-top: -15px;
 }
 
-.mes-promo{
+.mes-promo {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 4px;
 }
 
-.mes-promo > p{
+.mes-promo>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -696,7 +703,7 @@ body{
     color: #2C3639;
 }
 
-.mes-promo > p > span{
+.mes-promo>p>span {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 900;
@@ -704,7 +711,7 @@ body{
     color: #2C3639;
 }
 
-.btn-order{
+.btn-order {
     background-color: #A27B5C80;
     border-radius: 999px;
     border: none;
@@ -718,9 +725,9 @@ body{
     text-align: center;
 }
 
-.pay-info{
+.pay-info {
     display: flex;
-    justify-content:start;
+    justify-content: start;
     align-items: start;
     gap: 6px;
     margin-top: 10px;
@@ -728,7 +735,7 @@ body{
     padding: 6px;
 }
 
-.pay-info > p{
+.pay-info>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -737,7 +744,7 @@ body{
     color: #20282A;
 }
 
-.btn-os{
+.btn-os {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -748,9 +755,6 @@ body{
     padding: 10px;
     text-decoration: none;
     background-color: #A27B5C;
-}
-
-.btn-os > p{
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -758,13 +762,13 @@ body{
     color: #20282A;
 }
 
-.btn-payment{
+.btn-payment {
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
 
-.btn-bs{
+.btn-bs {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -777,7 +781,7 @@ body{
     background-color: transparent;
 }
 
-.btn-bs > a{
+.btn-bs>a {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -786,7 +790,9 @@ body{
     text-decoration: none;
 }
 
-.struck{
+/* Page payment-succes.html */
+
+.struck {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -794,14 +800,14 @@ body{
     margin-top: 28px;
 }
 
-.struck-top{
+.struck-top {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-.confirm{
+.confirm {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: 700;
@@ -809,7 +815,7 @@ body{
     color: #DCD7C9;
 }
 
-.no-booking{
+.no-booking {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -818,7 +824,7 @@ body{
     color: #C1C4BC;
 }
 
-.sub-book{
+.sub-book {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -832,14 +838,14 @@ body{
     margin-top: 22px;
 }
 
-.nm-book{
+.nm-book {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: start;
 }
 
-.jdl-book{
+.jdl-book {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: 700;
@@ -847,7 +853,7 @@ body{
     color: #DCD7C9;
 }
 
-.date-book{
+.date-book {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 500;
@@ -855,19 +861,19 @@ body{
     color: #C1C4BC;
 }
 
-.icon-book{
+.icon-book {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 4px;
-    background-color:#D2DBD2 ;
+    background-color: #D2DBD2;
     border-radius: 999px;
     padding: 4px;
     width: 96px;
     height: 22px;
 }
 
-.icon-book > p{
+.icon-book>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 700;
@@ -875,7 +881,7 @@ body{
     color: #3D5646;
 }
 
-.main-book{
+.main-book {
     display: flex;
     flex-direction: column;
     justify-content: start;
@@ -889,14 +895,14 @@ body{
     border-bottom-right-radius: 20px;
 }
 
-.jdl-code{
+.jdl-code {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 6px;
 }
 
-.jdl-code > p{
+.jdl-code>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -904,7 +910,7 @@ body{
     color: #4E5B5B;
 }
 
-.jdl-booking{
+.jdl-booking {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 700;
@@ -912,7 +918,7 @@ body{
     color: #2C3639;
 }
 
-.card-struck{
+.card-struck {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -921,7 +927,7 @@ body{
     margin-top: 20px;
 }
 
-.card-struck > p{
+.card-struck>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -929,14 +935,14 @@ body{
     color: #2C3639;
 }
 
-.card-jdl-str{
+.card-jdl-str {
     display: flex;
     justify-content: start;
     align-items: center;
     gap: 4px;
 }
 
-.card-jdl-str > p{
+.card-jdl-str>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -944,18 +950,18 @@ body{
     color: #4E5B5B;
 }
 
-.card-str-full{
+.card-str-full {
     display: grid;
     grid-template-columns: repeat(2, 300px);
     gap: 5px;
 }
 
-.code-str{
+.code-str {
     width: 536px;
     height: 42px;
 }
 
-.bot-str{
+.bot-str {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -965,7 +971,7 @@ body{
     margin-top: 10px;
 }
 
-.btn-str{
+.btn-str {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -974,8 +980,8 @@ body{
     border-radius: 999px;
     background-color: #A27B5C;
 }
- 
-.btn-str > a{
+
+.btn-str>a {
     text-decoration: none;
     color: #20282A;
     font-family: "Space Grotesk";
@@ -984,7 +990,7 @@ body{
     margin: 0;
 }
 
-.btn-back{
+.btn-back {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -995,7 +1001,7 @@ body{
     background-color: transparent;
 }
 
-.btn-back > a{
+.btn-back>a {
     text-decoration: none;
     color: #DCD7C9;
     font-family: "Space Grotesk";
@@ -1004,7 +1010,7 @@ body{
     margin: 0;
 }
 
-.btn-print{
+.btn-print {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1015,7 +1021,7 @@ body{
     background-color: #DCD7C9;
 }
 
-.btn-print > a{
+.btn-print>a {
     text-decoration: none;
     color: #20282A;
     font-family: "Space Grotesk";
@@ -1024,7 +1030,7 @@ body{
     margin: 0;
 }
 
-.full-btn{
+.full-btn {
     display: flex;
     justify-content: center;
     margin-bottom: 50px;
