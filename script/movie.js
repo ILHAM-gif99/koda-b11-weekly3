@@ -1,8 +1,22 @@
-fetch("https://api.themoviedb.org/3/movie/now_playing?api_key=e40b9894e6ea720ef8fb2588273efd18&region=ID")
-    .then(res => res.json())
-    .then(data => {
-        const movie = data.results
-        console.log(movie)
+async function movieAll() {
+    try {
+        const resMov = await fetch("https://api.themoviedb.org/3/movie/now_playing?api_key=e40b9894e6ea720ef8fb2588273efd18&region=ID")
+        const resGenre = await fetch("https://api.themoviedb.org/3/genre/movie/list?api_key=e40b9894e6ea720ef8fb2588273efd18&region=ID")
+        const res = await resMov.json()
+        const resGen = await resGenre.json()
+        const movie = res.results
+        const genres = resGen.genres
+
+        for (let i = 0; i < movie.length; i++) {
+            const mv = movie[i]
+            for (let j = 0; j < mv.genre_ids.length; j++) {
+                const id = mv.genre_ids[j]
+                const cari = genres.find((el) => el.id == id)
+                console.log(mv.title, cari.name)
+            }
+        }
+
+
         const url = new URL(window.location.href);
         const page = Number(url.searchParams.get("page")) || 1;
         const limit = 6;
@@ -100,6 +114,12 @@ fetch("https://api.themoviedb.org/3/movie/now_playing?api_key=e40b9894e6ea720ef8
 
             movieCard.append(gambar, cardBottom)
         });
-    })
+    }
 
+    catch (error) {
 
+        console.error(error)
+    }
+}
+
+movieAll()

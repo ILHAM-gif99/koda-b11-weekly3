@@ -779,9 +779,7 @@ body {
     height: 36px;
     border: 1px solid #2C36393D;
     background-color: transparent;
-}
-
-.btn-bs>a {
+    text-decoration: none;
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
