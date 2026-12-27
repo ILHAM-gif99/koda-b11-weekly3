@@ -337,6 +337,74 @@ body {
     font-size: 14px;
 }
 
+@media(width < 768px) {
+
+    .desc-login {
+        flex-direction: column;
+        padding: 15px 10px;
+    }
+
+    .jdl-desc {
+        font-size: 32px;
+    }
+
+    .isi-desc {
+        font-size: 12px;
+        margin-top: 2px;
+    }
+
+    .desc-tick {
+        width: 200px;
+        height: 90px;
+    }
+
+    .seat-tick {
+        height: 125px;
+        width: 104px;
+    }
+
+    .seat-tick>img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .admit {
+        font-size: 26px;
+    }
+
+    .card-form {
+        padding-left: 10px;
+        padding-right: 10px;
+        width: 402px;
+        border-bottom-right-radius: 28px;
+        border-top-right-radius: 28px;
+    }
+
+    .text {
+        font-size: 12px;
+    }
+
+    .log {
+        line-height: 35px;
+    }
+
+    .card-fm>input {
+        width: 95%;
+        height: 45px;
+        background-color: #E9E5DC;
+        padding-left: 10px;
+    }
+
+    .btn-sub {
+        width: 98%;
+        height: 44px;
+    }
+
+    .sub-log {
+        margin-bottom: 30px;
+    }
+}
+
 @media(width < 648px) {
     .card-login {
         justify-content: center;
@@ -380,76 +448,6 @@ body {
         border-bottom-left-radius: 28px;
         border-top-right-radius: 0;
         border-top-left-radius: 0;
-    }
-
-    .card-fm>input {
-        width: 95%;
-        height: 45px;
-        background-color: #E9E5DC;
-        padding-left: 10px;
-    }
-
-    .btn-sub {
-        width: 98%;
-        height: 44px;
-    }
-
-    .sub-log {
-        margin-bottom: 30px;
-    }
-}
-
-@media(width < 768px) {
-
-    .desc-login {
-        flex-direction: column;
-        padding: 15px 10px;
-    }
-
-    .jdl-desc {
-        font-size: 32px;
-    }
-
-    .isi-desc {
-        font-size: 12px;
-        margin-top: 2px;
-    }
-
-    .desc-tick {
-        width: 200px;
-        height: 90px;
-    }
-
-    .seat-tick {
-        height: 125px;
-        width: 104px;
-    }
-
-    .seat-tick>img {
-        width: 24px;
-        height: 24px;
-    }
-
-    .admit {
-        font-size: 26px;
-    }
-
-
-    .card-form {
-        padding-left: 10px;
-        padding-right: 10px;
-        width: 402px;
-        height: fit-content;
-        border-bottom-right-radius: 28px;
-        border-top-right-radius: 28px;
-    }
-
-    .text {
-        font-size: 12px;
-    }
-
-    .log {
-        line-height: 35px;
     }
 
     .card-fm>input {
