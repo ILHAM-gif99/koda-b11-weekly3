@@ -284,12 +284,11 @@ body {
     position: absolute;
     bottom: 175px;
     right: 30px;
-    ;
     width: 30px;
     height: 30px;
 }
 
-/* style for section 2 in index.html */
+/* style for three taps and now showing */
 
 .section-2 {
     display: flex;
@@ -347,6 +346,8 @@ body {
     justify-content: space-between;
     align-items: center;
 }
+
+/* card showtime */
 
 .card-sect2 {
     display: flex;
@@ -495,6 +496,8 @@ body {
     height: 13px;
 }
 
+/* part description from card movies */
+
 .card-sect3 {
     display: flex;
     flex-direction: column;
@@ -611,6 +614,7 @@ body {
     height: 11px;
 }
 
+
 .desc-card-3 {
     margin: 0;
     margin-top: 10px;
@@ -687,7 +691,7 @@ body {
     margin-top: 20px;
 }
 
-/* Part filter */
+/* Part filter for all movies*/
 
 .filters {
     display: flex;
@@ -800,7 +804,7 @@ form {
     color: #6F7B79;
 }
 
-/* Part genre */
+/* Part genre for all movies */
 
 .all-genre {
     display: grid;
@@ -954,6 +958,162 @@ form {
     background-color: transparent;
     text-decoration: none;
     color: #DCD7C9;
+}
+
+@media(width < 768px) {
+    .first {
+        padding: 28px 24px;
+    }
+
+    .jdl-utama {
+        font-size: 50px;
+        line-height: 50px;
+    }
+
+    .jdl-utama>span {
+        font-size: 50px;
+    }
+
+    .desc-jdl {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .btn-top {
+        gap: 8px;
+    }
+
+    .button {
+        padding: 6px 12px;
+        width: 80px;
+    }
+
+    .button>img {
+        width: 14px;
+        height: 14px;
+    }
+
+    .button>p {
+        font-size: 14px;
+        line-height: 12px;
+    }
+
+    .button-2 {
+        padding: 6px 12px;
+        width: 80px;
+    }
+
+    .button-2>img {
+        width: 14px;
+        height: 14px;
+    }
+
+    .button-2>p {
+        font-size: 14px;
+        line-height: 12px;
+    }
+
+    .info {
+        display: flex;
+        justify-content: start;
+        margin-top: 28px;
+    }
+
+    .card-info {
+        justify-content: start;
+        padding: 10px;
+        height: 80px;
+    }
+
+    .no {
+        font-size: 16px;
+    }
+
+    .text {
+        font-size: 12px;
+    }
+
+    .card {
+        gap: 2px;
+    }
+
+    .movie-card-2 {
+        top: 90px;
+        right: 150px;
+    }
+
+    .poster {
+        width: 168px;
+    }
+
+    .gambar>img {
+        width: 192px;
+        height: 282px;
+    }
+
+    .poster>p {
+        font-size: 14px;
+    }
+
+    .time>p {
+        font-size: 10px;
+    }
+
+    .start {
+        top: 115px;
+        right: 325px;
+    }
+
+    .start-2 {
+        bottom: 255px;
+        right: 10px;
+    }
+
+    .section-2 {
+        margin-left: 24px;
+        margin-right: 24px;
+        margin-bottom: 60px;
+    }
+
+    .jdl-sect-2 {
+        font-size: 32px;
+    }
+
+    .desc-sect-2 {
+        font-size: 14px;
+    }
+
+    .container-card2 {
+        gap: 10px;
+    }
+
+    .card-sect2 {
+        width: 210px;
+    }
+
+    .card2-sect2 {
+        width: 210px;
+        height: 175px;
+    }
+
+    .jdl-card-2 {
+        display: flex;
+        height: 25px;
+        margin: 0;
+        margin-top: 10px;
+    }
+
+    .desc-card-2 {
+        font-size: 14px;
+    }
+
+    .container-card3 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4px;
+    }
+
+
 }
 
 @media(width < 648px) {
