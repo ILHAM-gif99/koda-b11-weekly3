@@ -7,15 +7,6 @@ async function movieAll() {
         const movie = res.results
         const genres = resGen.genres
 
-        for (let i = 0; i < movie.length; i++) {
-            const mv = movie[i]
-            for (let j = 0; j < mv.genre_ids.length; j++) {
-                const id = mv.genre_ids[j]
-                const cari = genres.find((el) => el.id == id)
-                console.log(mv.title, cari.name)
-            }
-        }
-
 
         const url = new URL(window.location.href);
         const page = Number(url.searchParams.get("page")) || 1;
@@ -67,6 +58,21 @@ async function movieAll() {
             const cardBottom = document.createElement("div")
             cardBottom.setAttribute("class", "card-sect3")
 
+            const category = document.createElement("div")
+            category.className = "category"
+
+            const id = mv.genre_ids
+            id.forEach((genre) => {
+                const cate = document.createElement("div")
+                cate.className = "genre1"
+                const genreFull = document.createElement("p")
+                const cari = genres.find((el) => el.id == genre)
+                genreFull.textContent = cari.name
+                cate.append(genreFull)
+                category.append(cate)
+            })
+
+
             const namaMovie = document.createElement("p")
             namaMovie.setAttribute("class", "jdl-card-2")
             namaMovie.textContent = mv.title
@@ -110,7 +116,7 @@ async function movieAll() {
 
 
             cardBtn.append(price, btnTicket)
-            cardBottom.append(namaMovie, time, descript, cardBtn)
+            cardBottom.append(category, namaMovie, time, descript, cardBtn)
 
             movieCard.append(gambar, cardBottom)
         });
