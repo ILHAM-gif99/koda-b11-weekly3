@@ -473,6 +473,57 @@ body {
     gap: 4px;
 }
 
+@media(width < 768px) {
+    .section-1 {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .jdl-card {
+        font-size: 46px;
+        line-height: 52px;
+    }
+
+    .desc-movie {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .section-2 {
+        margin: 31px 43px;
+    }
+
+    .jdl-sect-2 {
+        font-size: 32px;
+    }
+
+    .desc-sect-2 {
+        font-size: 14px;
+    }
+
+    .card-sect-2 {
+        width: 600px;
+    }
+
+    .card-wo-2 {
+        width: 600px;
+    }
+
+    .card-mov {
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+        width: 200px;
+        height: 260px;
+    }
+
+    .nm-movie {
+        font-size: 18px;
+        line-height: 20px;
+    }
+
+}
+
 @media(width < 648px) {
     .section-1 {
         flex-direction: column;
