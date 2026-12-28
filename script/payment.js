@@ -18,3 +18,26 @@ cardPay.forEach((card) => {
     })
 })
 
+const getData = JSON.parse(window.localStorage.getItem("data"))
+const seat = getData.seat
+const orderSeat = document.getElementById("no_os")
+
+seat.forEach((s) => {
+    const seatOrders = document.createElement("p")
+    seatOrders.setAttribute("class", "nomor-seat")
+    seatOrders.textContent = s
+    orderSeat.append(seatOrders)
+})
+
+const totalAwal = document.getElementById("total_awal")
+const priceAwal = document.getElementById("price_awal")
+totalAwal.textContent = "Seats (" + seat.length + "x Rp 40.000)"
+priceAwal.textContent = "Rp " + getData.total
+
+const totalPromo = document.getElementById("total_promo")
+totalPromo.textContent = "-Rp " + getData.discon
+
+const finalTotal = document.getElementById("full_total")
+finalTotal.textContent = "Rp " + getData.finalTotal
+
+

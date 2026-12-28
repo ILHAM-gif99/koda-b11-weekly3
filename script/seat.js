@@ -32,6 +32,8 @@ for (let i = 0; i < 6; i++) {
 
 const noSeat = document.querySelectorAll(".no")
 let jmlSeat = []
+let dataTotal = {}
+
 
 // Logika ketika seat di pilih
 function seatOrd() {
@@ -69,7 +71,15 @@ function seatOrd() {
             seatNo()
         })
     })
-    return
+
+    const button = document.getElementById("btn_os")
+    button.addEventListener("click", () => {
+        const booking = {
+            seat: jmlSeat,
+            ...dataTotal
+        }
+        window.localStorage.setItem("data", JSON.stringify(booking))
+    })
 }
 seatOrd()
 
@@ -133,4 +143,11 @@ function price() {
 
     total.textContent = "Seats " + "(" + jmlSeat.length + "x Rp 40.000)"
     price.textContent = "Rp " + final
+
+
+    dataTotal = {
+        discon: disc,
+        finalTotal: finalProm,
+        total: final
+    }
 }
