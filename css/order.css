@@ -33,7 +33,6 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: start;
-
 }
 
 .movie>div>div {
@@ -1033,4 +1032,77 @@ body {
     justify-content: center;
     margin-bottom: 50px;
     gap: 10px;
+}
+
+@media(width < 768px) {
+    .display {
+        flex-direction: column;
+    }
+
+    .main {
+        width: 700px;
+    }
+}
+
+@media(width < 648px) {
+    .display {
+        flex-direction: column;
+    }
+
+    .main {
+        width: 500px;
+    }
+
+    .movie {
+        width: 450px;
+    }
+
+    .jdl-mv {
+        font-size: 24px;
+    }
+
+    .time {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .detail-room {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px
+    }
+
+    .detail-room>p {
+        font-size: 10px;
+    }
+
+    .back-mv>p {
+        font-size: 10px;
+    }
+
+    .head-seat {
+        padding: 8px 10px;
+        margin-bottom: 30px;
+        width: 430px;
+    }
+
+    .pay-method {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .card-pay {
+        width: 185px;
+    }
+
+    .card-pay-no {
+        width: 185px;
+    }
+
+
+
+
 }
