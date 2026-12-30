@@ -1,5 +1,10 @@
 const ticket = JSON.parse(window.localStorage.getItem("history"))
 const containerCard = $("#cont_card")
+const hargaTicket = ticket.reduce((sum, t) =>
+    sum + t.finalTotal, 0
+)
+
+$("#info_ticket").text(ticket.length + " bookings · " + ticket.length + " confirmed · 0 cancelled · Rp " + hargaTicket + " spent")
 
 // Menampilkan daftar ticket
 ticket.forEach((tick) => {
@@ -15,7 +20,7 @@ ticket.forEach((tick) => {
 
     const dateTick = $("<div>").addClass("info-ticket-card").append($("<img>").attr("src", "/img/icon-date-black.png"), $("<p>").text("Tue, 22 Dec 2026 · 12:30"))
     const room = $("<div>").addClass("info-ticket-card").append($("<img>").attr("src", "/img/icon-studio.png"), $("<p>").text("Studio 2 - Velvet Room"))
-    const promo = $("<div>").addClass("info-ticket-card").append($("<img>").attr("src", "/img/icon-studio.png"), $("<p>").text("Promo " + tick.namaDisc + " · saved Rp" + tick.discon))
+    const promo = $("<div>").addClass("info-ticket-card").append($("<img>").attr("src", "/img/icon-studio.png"), $("<p>").text("Promo " + tick.namaDisc + " · saved Rp " + tick.discon))
     descTick.append(dateTick, room, promo)
 
     const contSeat = $("<div>").addClass("seat")
