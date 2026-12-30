@@ -45,6 +45,7 @@ body {
 .poster-pp {
     width: 86px;
     height: 128px;
+    border-radius: 20px;
 }
 
 .poster {
