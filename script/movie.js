@@ -106,6 +106,15 @@ async function movieAll() {
             btnTicket.className = "btn-tick"
             btnTicket.href = "seat.html"
 
+            btnTicket.addEventListener("click", () => {
+                const movie = {
+                    name: mv.title,
+                    img: imgMovie.src
+                }
+                window.localStorage.setItem("movie", JSON.stringify(movie))
+            })
+
+
             const descBtn = document.createElement("p")
             descBtn.textContent = "Get tickets"
             const iconBtn = document.createElement("img")
