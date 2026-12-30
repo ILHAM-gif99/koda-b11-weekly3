@@ -147,6 +147,7 @@ function price() {
 
     dataTotal = {
         discon: disc,
+        namaDisc: nmPromo,
         finalTotal: finalProm,
         total: final
     }

@@ -15,10 +15,16 @@ cardPay.forEach((card) => {
         iconDpn.setAttribute("src", "/img/icon-select.png")
         iconSelect.src = "/img/icon-accept.png"
         card.append(iconSelect)
+        btn.addEventListener("click", () => {
+            const pilih = card.getAttributeNode("id").value
+            window.localStorage.setItem("method", JSON.stringify(pilih))
+        })
     })
 })
 
+
 const getData = JSON.parse(window.localStorage.getItem("data"))
+const getMethod = JSON.parse(window.localStorage.getItem("method"))
 const seat = getData.seat
 const orderSeat = document.getElementById("no_os")
 
@@ -39,5 +45,10 @@ totalPromo.textContent = "-Rp " + getData.discon
 
 const finalTotal = document.getElementById("full_total")
 finalTotal.textContent = "Rp " + getData.finalTotal
+
+const btn = document.getElementById("btn_os")
+
+
+
 
 
