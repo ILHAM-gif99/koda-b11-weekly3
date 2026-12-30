@@ -1,3 +1,16 @@
+// Menampilkan nama dan gambar
+const getMovie = JSON.parse(window.localStorage.getItem("movie"))
+const poster = document.getElementById("poster")
+poster.src = getMovie.img
+poster.className = "poster-pp"
+
+const judulMovie = document.getElementById("jdl_mv")
+judulMovie.textContent = getMovie.name
+
+
+
+
+
 // Menampilkan seat 
 const no_seat = document.getElementById("no_seat")
 const hrf = ["A", "B", "C", "D", "E", "F"]

@@ -1,3 +1,14 @@
+// Menampilkan nama dan gambar
+const getMovie = JSON.parse(window.localStorage.getItem("movie"))
+const poster = document.getElementById("poster")
+poster.src = getMovie.img
+poster.className = "poster-pp"
+
+const judulMovie = document.getElementById("jdl_mv")
+judulMovie.textContent = getMovie.name
+
+
+// Memilih payment method
 const cardPay = document.querySelectorAll(".card-pay-no")
 const iconSelect = document.createElement("img")
 
@@ -22,9 +33,8 @@ cardPay.forEach((card) => {
     })
 })
 
-
+// Menampilkan order
 const getData = JSON.parse(window.localStorage.getItem("data"))
-const getMethod = JSON.parse(window.localStorage.getItem("method"))
 const seat = getData.seat
 const orderSeat = document.getElementById("no_os")
 

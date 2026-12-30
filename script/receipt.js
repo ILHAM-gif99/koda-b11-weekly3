@@ -1,3 +1,10 @@
+// Menampilkan nama movie
+const getMovie = JSON.parse(window.localStorage.getItem("movie"))
+
+const judulMovie = document.getElementById("jdl_mv")
+judulMovie.textContent = getMovie.name
+
+
 const getData = JSON.parse(window.localStorage.getItem("data"))
 const getMethod = JSON.parse(window.localStorage.getItem("method"))
 const seat = getData.seat
@@ -29,6 +36,7 @@ const myTick = document.getElementById("my_ticket")
 myTick.addEventListener("click", () => {
     let history = JSON.parse(window.localStorage.getItem("history")) || []
     const transaksi = {
+        name: getMovie.name,
         ...getData,
         method: getMethod
     }
