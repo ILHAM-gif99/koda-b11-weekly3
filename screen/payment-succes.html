@@ -189,7 +189,7 @@
 
                             <p>TOTAL PAID</p>
                         </div>
-                        <p>Rp 72.000</p>
+                        <p id="full_to">Rp 0</p>
                     </div>
                     <div class="card-struck">
                         <div class="card-jdl-str">
@@ -212,7 +212,7 @@
 
                             <p>PAYMENT METHOD</p>
                         </div>
-                        <p>Card</p>
+                        <p id="pay-method">Card</p>
                     </div>
                 </div>
                 <div class="card-struck">
@@ -237,18 +237,14 @@
                         <p>SEATS</p>
                     </div>
                     <div class="order-seat">
-                        <div class="no-os">
-                            <p>D4</p>
-                        </div>
-                        <div class="no-os">
-                            <p>D5</p>
+                        <div id="no_os" class="no-os">
                         </div>
                     </div>
                 </div>
 
                 <div class="total-str">
-                    <p class="fix-total">2 seats × Rp 40.000 <span>· POPCORN10</span> - Rp 8.000</p>
-                    <p class="result-total">Rp 72.000</p>
+                    <p id="fix_total" class="fix-total"></p>
+                    <p id="result" class="result-total"></p>
                 </div>
                 <div class="bot-str">
                     <img class="code-str" src="/img/code-str.png" alt="code">
@@ -337,6 +333,8 @@
             <p>© 2026 CinePop.</p>
         </div>
     </footer>
+
+    <script src="/script/receipt.js"></script>
 </body>
 
 </html>
