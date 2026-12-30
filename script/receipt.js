@@ -4,7 +4,7 @@ const getMovie = JSON.parse(window.localStorage.getItem("movie"))
 const judulMovie = document.getElementById("jdl_mv")
 judulMovie.textContent = getMovie.name
 
-
+// Menampilkan seat dan payment method
 const getData = JSON.parse(window.localStorage.getItem("data"))
 const getMethod = JSON.parse(window.localStorage.getItem("method"))
 const seat = getData.seat
@@ -33,6 +33,7 @@ result.textContent = finalTotal.textContent
 
 const myTick = document.getElementById("my_ticket")
 
+// Upload history ke local storage
 myTick.addEventListener("click", () => {
     let history = JSON.parse(window.localStorage.getItem("history")) || []
     const transaksi = {
