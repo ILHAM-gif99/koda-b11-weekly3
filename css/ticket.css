@@ -1,8 +1,8 @@
-body{
+body {
     background-color: #2C3639F7;
 }
 
-.section-1{
+.section-1 {
     display: flex;
     flex-direction: column;
     justify-content: start;
@@ -10,7 +10,7 @@ body{
     padding: 34px 42px;
 }
 
-.banner{
+.banner {
     display: flex;
     gap: 4px;
     align-items: center;
@@ -22,7 +22,7 @@ body{
     padding: 4px;
 }
 
-.banner > p{
+.banner>p {
     margin: 0;
     color: #D9C8B5;
     font-family: "Space Grotesk";
@@ -30,26 +30,26 @@ body{
     font-size: 12px;
 }
 
-.banner > img{
+.banner>img {
     width: 13px;
     height: 13px;
 }
 
-.sect-top{
+.sect-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
     width: 100%;
 }
 
-.info-status{
+.info-status {
     display: flex;
     justify-content: space-between;
     border-radius: 999px;
     border: 1px solid #DCD7C938;
 }
 
-.all{
+.all {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -64,7 +64,7 @@ body{
     border-top-left-radius: 999px;
 }
 
-.confirm{
+.confirm {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -78,7 +78,7 @@ body{
     padding: 8px 15px;
 }
 
-.cancel{
+.cancel {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -94,13 +94,13 @@ body{
     border-top-right-radius: 999px;
 }
 
-.headline{
+.headline {
     display: flex;
     flex-direction: column;
     gap: 12px;
 }
 
-.jdl-utama{
+.jdl-utama {
     margin-bottom: 0;
     color: #D9C8B5;
     font-family: "Baloo 2";
@@ -109,7 +109,7 @@ body{
     margin-top: 8px;
 }
 
-.desc-jdl{
+.desc-jdl {
     margin: 0;
     margin-top: 10px;
     color: #C1C4BC;
@@ -118,7 +118,7 @@ body{
     font-size: 15px;
 }
 
-.info-ticket{
+.info-ticket {
     margin: 0;
     margin-top: 10px;
     color: #C1C4BC;
@@ -127,14 +127,15 @@ body{
     font-size: 14px;
 }
 
-.full-card-tick{
+.full-card-tick {
     display: grid;
     grid-template-columns: repeat(3, 410px);
     gap: 70px;
     grid-template-rows: 270px;
+    margin-bottom: 100px;
 }
 
-.card-top{
+.card-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -147,7 +148,7 @@ body{
     border-top-right-radius: 20px;
 }
 
-.card-top > p{
+.card-top>p {
     margin: 0;
     margin-top: 10px;
     color: #C1C4BC;
@@ -156,7 +157,7 @@ body{
     font-size: 13px;
 }
 
-.status{
+.status {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -166,7 +167,7 @@ body{
     gap: 4px;
 }
 
-.status > p{
+.status>p {
     margin: 0;
     color: #2C3639;
     font-family: "Space Grotesk";
@@ -174,7 +175,7 @@ body{
     font-size: 13px;
 }
 
-.card-bott{
+.card-bott {
     background-color: #DCD7C9;
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
@@ -183,7 +184,7 @@ body{
 }
 
 
-.card-bott > p{
+.card-bott>p {
     margin: 0;
     color: #2C3639;
     font-family: "Baloo 2";
@@ -191,13 +192,13 @@ body{
     font-size: 20px;
 }
 
-.desc-tick{
+.desc-tick {
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
 
-.info-ticket-card{
+.info-ticket-card {
     display: flex;
     justify-content: start;
     align-items: center;
@@ -205,7 +206,7 @@ body{
     gap: 6px;
 }
 
-.info-ticket-card > p{
+.info-ticket-card>p {
     margin: 0;
     color: #4E5B5B;
     font-family: "Space Grotesk";
@@ -213,7 +214,7 @@ body{
     font-size: 14px;
 }
 
-.seat{
+.seat {
     display: flex;
     justify-content: start;
     align-items: center;
@@ -221,7 +222,7 @@ body{
     margin-top: 10px;
 }
 
-.no-seat{
+.no-seat {
     padding: 4px 10px;
     background-color: #2C3639;
     border-radius: 999px;
@@ -232,7 +233,7 @@ body{
     font-size: 12px;
 }
 
-.total{
+.total {
     display: flex;
     justify-content: space-between;
     align-items: end;
@@ -240,7 +241,7 @@ body{
     margin-top: 10px;
 }
 
-.total-2{
+.total-2 {
     display: flex;
     justify-content: space-between;
     align-items: end;
@@ -248,14 +249,14 @@ body{
     margin-top: 42px;
 }
 
-.final{
+.final {
     display: flex;
     flex-direction: column;
     gap: 4px;
     margin-top: 13px;
 }
 
-.total-all{
+.total-all {
     margin: 0;
     color: #2C3639;
     font-family: "Baloo 2";
@@ -263,7 +264,7 @@ body{
     font-size: 18px;
 }
 
-.paid{
+.paid {
     margin: 0;
     color: #4E5B5B;
     font-family: "Space Grotesk";
@@ -271,14 +272,14 @@ body{
     font-size: 12px;
 }
 
-.btn-tick{
+.btn-tick {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 4px;
 }
 
-.btn-vt{
+.btn-vt {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -286,10 +287,10 @@ body{
     border-radius: 999px;
     padding: 8px 14px;
     gap: 6px;
-    text-decoration: none;
+    border: none;
 }
 
-.btn-vt > p{
+.btn-vt>p {
     margin: 0;
     color: #4E5B5B;
     font-family: "Space Grotesk";
@@ -297,7 +298,7 @@ body{
     font-size: 12px;
 }
 
-.btn-cancel{
+.btn-cancel {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -305,10 +306,10 @@ body{
     border-radius: 999px;
     padding: 8px 14px;
     gap: 6px;
-    text-decoration: none;
+    border: none;
 }
 
-.btn-cancel > p{
+.btn-cancel>p {
     margin: 0;
     color: #DCD7C9;
     font-family: "Space Grotesk";
@@ -316,7 +317,7 @@ body{
     font-size: 12px;
 }
 
-.drop-profil{
+.drop-profil {
     position: fixed;
     top: 10;
     right: 0;
@@ -334,7 +335,7 @@ body{
     margin-right: 25px;
 }
 
-.profile{
+.profile {
     display: flex;
     justify-content: start;
     align-items: center;
@@ -343,7 +344,7 @@ body{
     text-decoration: none;
 }
 
-.profile > p{
+.profile>p {
     margin: 0;
     color: #DCD7C9;
     font-family: "Space Grotesk";
@@ -351,7 +352,7 @@ body{
     font-size: 16px;
 }
 
-.overlay{
+.overlay {
     position: absolute;
     z-index: 200;
     background: rgba(0, 0, 0, 0.55);
@@ -363,12 +364,12 @@ body{
     align-items: center;
 }
 
-.detail-ticket{
+.detail-ticket {
     display: flex;
     flex-direction: column;
 }
 
-.screen-ticket-top{
+.screen-ticket-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -382,14 +383,14 @@ body{
 }
 
 
-.desc-yt{
+.desc-yt {
     display: flex;
     gap: 4px;
     justify-content: center;
     align-items: center;
 }
 
-.yt{
+.yt {
     margin: 0;
     color: #2C3639;
     font-family: "Baloo 2";
@@ -397,7 +398,7 @@ body{
     font-size: 22px;
 }
 
-.desc-method{
+.desc-method {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -405,7 +406,8 @@ body{
     font-size: 12px;
     color: #4E5B5B;
 }
-.total-str{
+
+.total-str {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -415,7 +417,7 @@ body{
     gap: 10px;
 }
 
-.fix-total{
+.fix-total {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -423,7 +425,7 @@ body{
     color: #2C3639;
 }
 
-.fix-total > span{
+.fix-total>span {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 700;
@@ -431,7 +433,7 @@ body{
     color: #2C3639;
 }
 
-.result-total{
+.result-total {
     margin: 0;
     font-family: "Baloo 2";
     font-weight: 700;
@@ -439,29 +441,29 @@ body{
     color: #2C3639;
 }
 
-.icon-top{
+.icon-top {
     width: 26px;
     height: 26px;
 }
 
-.screen-ticket-mid{
+.screen-ticket-mid {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background-color:#DCD7C9 ;
+    background-color: #DCD7C9;
     width: 606px;
     height: 550px;
     border-top: 1px solid #2C363929;
     border-bottom: 1px solid #2C363929;
 }
 
-.main-book{
+.main-book {
     display: flex;
     flex-direction: column;
     justify-content: start;
     align-items: start;
-    background-color:#DCD7C9;
+    background-color: #DCD7C9;
     box-shadow: 2px 2px 999px gray;
     padding: 22px;
     width: 430px;
@@ -471,21 +473,21 @@ body{
     border-bottom-right-radius: 20px;
 }
 
-.order-seat{
+.order-seat {
     display: flex;
     justify-content: start;
     align-items: center;
     gap: 4px;
 }
 
-.jdl-code{
+.jdl-code {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 6px;
 }
 
-.jdl-code > p{
+.jdl-code>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -493,7 +495,7 @@ body{
     color: #4E5B5B;
 }
 
-.jdl-booking{
+.jdl-booking {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 700;
@@ -501,7 +503,7 @@ body{
     color: #2C3639;
 }
 
-.card-struck{
+.card-struck {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -510,7 +512,7 @@ body{
     margin-top: 6px;
 }
 
-.card-struck > p{
+.card-struck>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -518,14 +520,14 @@ body{
     color: #2C3639;
 }
 
-.card-jdl-str{
+.card-jdl-str {
     display: flex;
     justify-content: start;
     align-items: center;
     gap: 4px;
 }
 
-.card-jdl-str > p{
+.card-jdl-str>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
@@ -533,34 +535,34 @@ body{
     color: #4E5B5B;
 }
 
-.card-str-full{
+.card-str-full {
     display: grid;
     grid-template-columns: repeat(2, 250px);
     gap: 5px;
 }
 
-.code-str{
+.code-str {
     width: 420px;
     height: 38px;
 }
 
-.no-os{
+.no-os {
     background-color: #2C3639;
     border-radius: 999px;
     border: none;
     padding: 6px 10px;
 }
 
-.no-os > p{
+.no-os>p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 600;
-      
+
     font-size: 12px;
     color: #DCD7C9;
 }
 
-.bot-str{
+.bot-str {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -570,7 +572,7 @@ body{
     margin-top: 6px;
 }
 
-.screen-ticket-bot{
+.screen-ticket-bot {
     display: flex;
     justify-content: end;
     align-items: center;
@@ -583,7 +585,7 @@ body{
     border-bottom-right-radius: 20px;
 }
 
-.btn-close{
+.btn-close {
     text-decoration: none;
     padding: 10px 20px;
     margin: 0;
@@ -595,7 +597,7 @@ body{
     font-size: 16px;
 }
 
-.btn-print{
+.btn-print {
     text-decoration: none;
     padding: 10px 20px;
     margin: 0;
@@ -607,7 +609,7 @@ body{
     font-size: 16px;
 }
 
-.card-top-screen{
+.card-top-screen {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -620,14 +622,14 @@ body{
     border-top-right-radius: 20px;
 }
 
-.jdl-mv{
+.jdl-mv {
     display: flex;
     flex-direction: column;
     justify-content: start;
     align-items: start;
 }
 
-.nm-mv{
+.nm-mv {
     margin: 0;
     color: #DCD7C9;
     font-family: "Baloo 2";
@@ -635,7 +637,7 @@ body{
     font-size: 22px;
 }
 
-.dt-mv{
+.dt-mv {
     margin: 0;
     color: #C1C4BC;
     font-family: "Space Grotesk";
@@ -643,7 +645,7 @@ body{
     font-size: 12px;
 }
 
-.status-screen{
+.status-screen {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -653,7 +655,7 @@ body{
     gap: 4px;
 }
 
-.status-screen > p{
+.status-screen>p {
     margin: 0;
     color: #2C3639;
     font-family: "Space Grotesk";
