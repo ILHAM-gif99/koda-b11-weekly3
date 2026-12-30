@@ -978,13 +978,19 @@ body {
     background-color: #A27B5C;
 }
 
-.btn-str>a {
+#my_ticket {
+    background-color: transparent;
+    border: none;
+}
+
+#my_ticket>a {
     text-decoration: none;
     color: #20282A;
     font-family: "Space Grotesk";
     font-weight: 600;
     font-size: 14px;
     margin: 0;
+    background-color: transparent;
 }
 
 .btn-back {
