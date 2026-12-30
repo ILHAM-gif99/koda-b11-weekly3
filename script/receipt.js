@@ -23,3 +23,16 @@ fixTotal.textContent = seat.length + " seats x Rp 40.000 · " + nmDisc.toUpperCa
 
 const result = document.getElementById("result")
 result.textContent = finalTotal.textContent
+
+const myTick = document.getElementById("my_ticket")
+
+myTick.addEventListener("click", () => {
+    let history = JSON.parse(window.localStorage.getItem("history")) || []
+    const transaksi = {
+        ...getData,
+        method: getMethod
+    }
+    history.push(transaksi)
+
+    window.localStorage.setItem("history", JSON.stringify(history))
+})
