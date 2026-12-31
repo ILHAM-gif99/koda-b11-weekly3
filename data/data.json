@@ -1,9 +1,12 @@
 {
-    "movies": [
+    "jadwal": [
         {
             "id": 1,
             "title": "Dune: Part Two",
             "poster_path": "/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
+            "category": "Sci-Fi",
+            "duration": 166,
+            "age_rating": "PG-13",
             "date": "2026-01-02",
             "time": "10:00"
         },
@@ -11,6 +14,9 @@
             "id": 2,
             "title": "Interstellar",
             "poster_path": "/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+            "category": "Sci-Fi",
+            "duration": 169,
+            "age_rating": "PG-13",
             "date": "2026-01-02",
             "time": "10:00"
         },
@@ -18,6 +24,9 @@
             "id": 3,
             "title": "Avatar: The Way of Water",
             "poster_path": "/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+            "category": "Sci-Fi",
+            "duration": 192,
+            "age_rating": "PG-13",
             "date": "2026-01-02",
             "time": "13:00"
         },
@@ -25,6 +34,9 @@
             "id": 4,
             "title": "Spider-Man: Across the Spider-Verse",
             "poster_path": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+            "category": "Animation",
+            "duration": 140,
+            "age_rating": "PG",
             "date": "2026-01-02",
             "time": "13:00"
         },
@@ -32,6 +44,9 @@
             "id": 5,
             "title": "The Batman",
             "poster_path": "/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+            "category": "Crime",
+            "duration": 176,
+            "age_rating": "PG-13",
             "date": "2026-01-02",
             "time": "16:00"
         },
@@ -39,6 +54,9 @@
             "id": 6,
             "title": "Oppenheimer",
             "poster_path": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+            "category": "Drama",
+            "duration": 180,
+            "age_rating": "R",
             "date": "2026-01-02",
             "time": "16:00"
         },
@@ -46,6 +64,9 @@
             "id": 7,
             "title": "John Wick: Chapter 4",
             "poster_path": "/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
+            "category": "Action",
+            "duration": 169,
+            "age_rating": "R",
             "date": "2026-01-02",
             "time": "19:30"
         },
@@ -53,6 +74,9 @@
             "id": 8,
             "title": "Top Gun: Maverick",
             "poster_path": "/62HCnUTziyWcpDaBO2i1DX17ljH.jpg",
+            "category": "Action",
+            "duration": 130,
+            "age_rating": "PG-13",
             "date": "2026-01-02",
             "time": "19:30"
         },
@@ -60,6 +84,9 @@
             "id": 9,
             "title": "Joker",
             "poster_path": "/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+            "category": "Crime",
+            "duration": 122,
+            "age_rating": "R",
             "date": "2026-01-02",
             "time": "21:45"
         },
@@ -67,6 +94,9 @@
             "id": 10,
             "title": "Avengers: Endgame",
             "poster_path": "/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+            "category": "Action",
+            "duration": 181,
+            "age_rating": "PG-13",
             "date": "2026-01-02",
             "time": "21:45"
         },
@@ -74,6 +104,9 @@
             "id": 11,
             "title": "Inception",
             "poster_path": "/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+            "category": "Sci-Fi",
+            "duration": 148,
+            "age_rating": "PG-13",
             "date": "2026-01-03",
             "time": "10:00"
         },
@@ -81,6 +114,9 @@
             "id": 12,
             "title": "The Dark Knight",
             "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+            "category": "Action",
+            "duration": 152,
+            "age_rating": "PG-13",
             "date": "2026-01-03",
             "time": "10:00"
         },
@@ -88,6 +124,9 @@
             "id": 13,
             "title": "Parasite",
             "poster_path": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+            "category": "Thriller",
+            "duration": 132,
+            "age_rating": "R",
             "date": "2026-01-03",
             "time": "13:00"
         },
@@ -95,6 +134,9 @@
             "id": 14,
             "title": "Whiplash",
             "poster_path": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+            "category": "Drama",
+            "duration": 106,
+            "age_rating": "R",
             "date": "2026-01-03",
             "time": "13:00"
         },
@@ -102,6 +144,9 @@
             "id": 15,
             "title": "La La Land",
             "poster_path": "/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+            "category": "Romance",
+            "duration": 128,
+            "age_rating": "PG-13",
             "date": "2026-01-03",
             "time": "16:00"
         },
@@ -109,6 +154,9 @@
             "id": 16,
             "title": "Coco",
             "poster_path": "/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg",
+            "category": "Animation",
+            "duration": 105,
+            "age_rating": "PG",
             "date": "2026-01-03",
             "time": "16:00"
         },
@@ -116,6 +164,9 @@
             "id": 17,
             "title": "Soul",
             "poster_path": "/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg",
+            "category": "Animation",
+            "duration": 100,
+            "age_rating": "PG",
             "date": "2026-01-03",
             "time": "19:30"
         },
@@ -123,6 +174,9 @@
             "id": 18,
             "title": "Inside Out 2",
             "poster_path": "/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+            "category": "Animation",
+            "duration": 96,
+            "age_rating": "PG",
             "date": "2026-01-03",
             "time": "19:30"
         },
@@ -130,6 +184,9 @@
             "id": 19,
             "title": "Kung Fu Panda 4",
             "poster_path": "/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+            "category": "Animation",
+            "duration": 94,
+            "age_rating": "PG",
             "date": "2026-01-03",
             "time": "21:45"
         },
@@ -137,6 +194,9 @@
             "id": 20,
             "title": "Godzilla x Kong: The New Empire",
             "poster_path": "/z1p34vh7dEOnLDmyCrlUVLuoDzd.jpg",
+            "category": "Action",
+            "duration": 115,
+            "age_rating": "PG-13",
             "date": "2026-01-03",
             "time": "21:45"
         },
@@ -144,6 +204,9 @@
             "id": 21,
             "title": "Kingdom of the Planet of the Apes",
             "poster_path": "/gKkl37BQuKTanygYQG1pyYgLVgf.jpg",
+            "category": "Sci-Fi",
+            "duration": 145,
+            "age_rating": "PG-13",
             "date": "2026-01-04",
             "time": "10:00"
         },
@@ -151,6 +214,9 @@
             "id": 22,
             "title": "Furiosa: A Mad Max Saga",
             "poster_path": "/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
+            "category": "Action",
+            "duration": 148,
+            "age_rating": "R",
             "date": "2026-01-04",
             "time": "10:00"
         },
@@ -158,6 +224,9 @@
             "id": 23,
             "title": "Deadpool & Wolverine",
             "poster_path": "/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+            "category": "Action",
+            "duration": 128,
+            "age_rating": "R",
             "date": "2026-01-04",
             "time": "13:00"
         },
@@ -165,6 +234,9 @@
             "id": 24,
             "title": "Past Lives",
             "poster_path": "/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg",
+            "category": "Romance",
+            "duration": 106,
+            "age_rating": "PG-13",
             "date": "2026-01-04",
             "time": "13:00"
         },
@@ -172,6 +244,9 @@
             "id": 25,
             "title": "Poor Things",
             "poster_path": "/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
+            "category": "Comedy",
+            "duration": 141,
+            "age_rating": "R",
             "date": "2026-01-04",
             "time": "16:00"
         },
@@ -179,6 +254,9 @@
             "id": 26,
             "title": "The Holdovers",
             "poster_path": "/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+            "category": "Comedy",
+            "duration": 133,
+            "age_rating": "R",
             "date": "2026-01-04",
             "time": "16:00"
         },
@@ -186,6 +264,9 @@
             "id": 27,
             "title": "Killers of the Flower Moon",
             "poster_path": "/dB6Krk806zeqd0YNp2ngQ9zXteH.jpg",
+            "category": "Crime",
+            "duration": 206,
+            "age_rating": "R",
             "date": "2026-01-04",
             "time": "19:30"
         },
@@ -193,6 +274,9 @@
             "id": 28,
             "title": "Barbie",
             "poster_path": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+            "category": "Comedy",
+            "duration": 114,
+            "age_rating": "PG-13",
             "date": "2026-01-04",
             "time": "19:30"
         },
@@ -200,6 +284,9 @@
             "id": 29,
             "title": "Guardians of the Galaxy Vol. 3",
             "poster_path": "/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+            "category": "Sci-Fi",
+            "duration": 150,
+            "age_rating": "PG-13",
             "date": "2026-01-04",
             "time": "21:45"
         },
@@ -207,6 +294,9 @@
             "id": 30,
             "title": "The Super Mario Bros. Movie",
             "poster_path": "/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg",
+            "category": "Animation",
+            "duration": 92,
+            "age_rating": "PG",
             "date": "2026-01-04",
             "time": "21:45"
         },
@@ -214,6 +304,9 @@
             "id": 31,
             "title": "Wonka",
             "poster_path": "/qhb1qOilapbapxWQn9jtRCMwXJF.jpg",
+            "category": "Fantasy",
+            "duration": 116,
+            "age_rating": "PG",
             "date": "2026-01-05",
             "time": "10:00"
         },
@@ -221,6 +314,9 @@
             "id": 32,
             "title": "Aquaman and the Lost Kingdom",
             "poster_path": "/7lTnXOy0iNtBAdRP3TZvaKJ77F6.jpg",
+            "category": "Action",
+            "duration": 124,
+            "age_rating": "PG-13",
             "date": "2026-01-05",
             "time": "10:00"
         },
@@ -228,6 +324,9 @@
             "id": 33,
             "title": "Migration",
             "poster_path": "/ldfCF9RhR40mppkzmftxapaHeTo.jpg",
+            "category": "Animation",
+            "duration": 83,
+            "age_rating": "PG",
             "date": "2026-01-05",
             "time": "13:00"
         },
@@ -235,6 +334,9 @@
             "id": 34,
             "title": "Anyone But You",
             "poster_path": "/5qHoazZiaLe7oFBok7XlUhg96f2.jpg",
+            "category": "Romance",
+            "duration": 103,
+            "age_rating": "R",
             "date": "2026-01-05",
             "time": "13:00"
         },
@@ -242,6 +344,9 @@
             "id": 35,
             "title": "The Marvels",
             "poster_path": "/Ag3D9qXjhJ2FUkrlJ0Cv1tpgLBL.jpg",
+            "category": "Action",
+            "duration": 105,
+            "age_rating": "PG-13",
             "date": "2026-01-05",
             "time": "16:00"
         },
@@ -249,6 +354,9 @@
             "id": 36,
             "title": "Five Nights at Freddy's",
             "poster_path": "/A4j8S6moJS2zNtRR8oWF08gRnL5.jpg",
+            "category": "Horror",
+            "duration": 110,
+            "age_rating": "PG-13",
             "date": "2026-01-05",
             "time": "16:00"
         },
@@ -256,6 +364,9 @@
             "id": 37,
             "title": "Saw X",
             "poster_path": "/aQPeznSu7XDTrrdCtT5eLiu52Yu.jpg",
+            "category": "Horror",
+            "duration": 118,
+            "age_rating": "R",
             "date": "2026-01-05",
             "time": "19:30"
         },
@@ -263,6 +374,9 @@
             "id": 38,
             "title": "The Nun II",
             "poster_path": "/5gzzkR7y3hnY8AD1wXBoCnVlXQz.jpg",
+            "category": "Horror",
+            "duration": 110,
+            "age_rating": "R",
             "date": "2026-01-05",
             "time": "19:30"
         },
@@ -270,6 +384,9 @@
             "id": 39,
             "title": "A Haunting in Venice",
             "poster_path": "/1Xgjl22MkAZQUavvOeBqRe6vqbo.jpg",
+            "category": "Thriller",
+            "duration": 103,
+            "age_rating": "PG-13",
             "date": "2026-01-05",
             "time": "21:45"
         },
@@ -277,6 +394,9 @@
             "id": 40,
             "title": "The Creator",
             "poster_path": "/vBZ0qvaRxqEhZwl6LWmruJqWE8Z.jpg",
+            "category": "Sci-Fi",
+            "duration": 133,
+            "age_rating": "PG-13",
             "date": "2026-01-05",
             "time": "21:45"
         },
@@ -284,6 +404,9 @@
             "id": 41,
             "title": "The Equalizer 3",
             "poster_path": "/b0Ej6fnXAP8fK75hlyi2jKqdhHz.jpg",
+            "category": "Action",
+            "duration": 109,
+            "age_rating": "R",
             "date": "2026-01-06",
             "time": "10:00"
         },
@@ -291,6 +414,9 @@
             "id": 42,
             "title": "Gran Turismo",
             "poster_path": "/51tqzRtKMMZEYUpSYkrUE7v9ehm.jpg",
+            "category": "Drama",
+            "duration": 134,
+            "age_rating": "PG-13",
             "date": "2026-01-06",
             "time": "10:00"
         },
@@ -298,6 +424,9 @@
             "id": 43,
             "title": "Blue Beetle",
             "poster_path": "/mXLOHHc1Zeuwsl4xYKjKhI0N9zw.jpg",
+            "category": "Action",
+            "duration": 127,
+            "age_rating": "PG-13",
             "date": "2026-01-06",
             "time": "13:00"
         },
@@ -305,6 +434,9 @@
             "id": 44,
             "title": "Meg 2: The Trench",
             "poster_path": "/4m1Au3YkjqsxF8iwQbjWeIBPMSx.jpg",
+            "category": "Action",
+            "duration": 116,
+            "age_rating": "PG-13",
             "date": "2026-01-06",
             "time": "13:00"
         },
@@ -312,6 +444,9 @@
             "id": 45,
             "title": "Mission: Impossible - Dead Reckoning",
             "poster_path": "/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
+            "category": "Action",
+            "duration": 163,
+            "age_rating": "PG-13",
             "date": "2026-01-06",
             "time": "16:00"
         },
@@ -319,6 +454,9 @@
             "id": 46,
             "title": "Indiana Jones and the Dial of Destiny",
             "poster_path": "/Af4bXE63pVsb2FbnWjnqw6gkls.jpg",
+            "category": "Adventure",
+            "duration": 154,
+            "age_rating": "PG-13",
             "date": "2026-01-06",
             "time": "16:00"
         },
@@ -326,6 +464,9 @@
             "id": 47,
             "title": "Elemental",
             "poster_path": "/4Y1WNkd88JXmGfhtWR7dmDAo1T2.jpg",
+            "category": "Animation",
+            "duration": 101,
+            "age_rating": "PG",
             "date": "2026-01-06",
             "time": "19:30"
         },
@@ -333,6 +474,9 @@
             "id": 48,
             "title": "The Flash",
             "poster_path": "/rktDFPbfHfUbArZ6OOOKsXcv0Bm.jpg",
+            "category": "Action",
+            "duration": 144,
+            "age_rating": "PG-13",
             "date": "2026-01-06",
             "time": "19:30"
         },
@@ -340,6 +484,9 @@
             "id": 49,
             "title": "Transformers: Rise of the Beasts",
             "poster_path": "/gPbM0MK8CP8A174rmUwGsADNYKD.jpg",
+            "category": "Action",
+            "duration": 127,
+            "age_rating": "PG-13",
             "date": "2026-01-06",
             "time": "21:45"
         },
@@ -347,6 +494,9 @@
             "id": 50,
             "title": "Fast X",
             "poster_path": "/fiVW06jE7z9YnO4trhaMEdclSiC.jpg",
+            "category": "Action",
+            "duration": 141,
+            "age_rating": "PG-13",
             "date": "2026-01-06",
             "time": "21:45"
         },
@@ -354,6 +504,9 @@
             "id": 51,
             "title": "Ant-Man and the Wasp: Quantumania",
             "poster_path": "/qnqGbB22YJ7dSs4o6M7exTpNxPz.jpg",
+            "category": "Action",
+            "duration": 124,
+            "age_rating": "PG-13",
             "date": "2026-01-07",
             "time": "10:00"
         },
@@ -361,6 +514,9 @@
             "id": 52,
             "title": "Creed III",
             "poster_path": "/cvsXj3I9Q2iyyIo95AecSd1tad7.jpg",
+            "category": "Drama",
+            "duration": 116,
+            "age_rating": "PG-13",
             "date": "2026-01-07",
             "time": "10:00"
         },
@@ -368,6 +524,9 @@
             "id": 53,
             "title": "Scream VI",
             "poster_path": "/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
+            "category": "Horror",
+            "duration": 122,
+            "age_rating": "R",
             "date": "2026-01-07",
             "time": "13:00"
         },
@@ -375,6 +534,9 @@
             "id": 54,
             "title": "Shazam! Fury of the Gods",
             "poster_path": "/A3ZbZsmsvNGdprRi2lKgGEeVLEH.jpg",
+            "category": "Action",
+            "duration": 130,
+            "age_rating": "PG-13",
             "date": "2026-01-07",
             "time": "13:00"
         },
@@ -382,6 +544,9 @@
             "id": 55,
             "title": "65",
             "poster_path": "/rzRb63TldOKdKydCvWJM8B6EkPM.jpg",
+            "category": "Sci-Fi",
+            "duration": 93,
+            "age_rating": "PG-13",
             "date": "2026-01-07",
             "time": "16:00"
         },
@@ -389,6 +554,9 @@
             "id": 56,
             "title": "Cocaine Bear",
             "poster_path": "/gOnmaxHo0412UVr1QM5Nekv1xPi.jpg",
+            "category": "Comedy",
+            "duration": 95,
+            "age_rating": "R",
             "date": "2026-01-07",
             "time": "16:00"
         },
@@ -396,6 +564,9 @@
             "id": 57,
             "title": "Knock at the Cabin",
             "poster_path": "/dm06L9pxDOL9jNSK4Cb6y139rrG.jpg",
+            "category": "Thriller",
+            "duration": 100,
+            "age_rating": "R",
             "date": "2026-01-07",
             "time": "19:30"
         },
@@ -403,6 +574,9 @@
             "id": 58,
             "title": "Magic Mike's Last Dance",
             "poster_path": "/9A7FLo7q2yU3V7YF1y1Y1x1x1x1.jpg",
+            "category": "Comedy",
+            "duration": 112,
+            "age_rating": "R",
             "date": "2026-01-07",
             "time": "19:30"
         },
@@ -410,6 +584,9 @@
             "id": 59,
             "title": "Titanic",
             "poster_path": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+            "category": "Romance",
+            "duration": 194,
+            "age_rating": "PG-13",
             "date": "2026-01-07",
             "time": "21:45"
         },
@@ -417,6 +594,9 @@
             "id": 60,
             "title": "Gladiator II",
             "poster_path": "/2cxhvwyEclRlysAmRH4iodkvo0z.jpg",
+            "category": "Action",
+            "duration": 148,
+            "age_rating": "R",
             "date": "2026-01-07",
             "time": "21:45"
         }
