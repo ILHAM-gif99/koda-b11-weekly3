@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="/css/movie.css">
     <link rel="stylesheet" href="/css/nav.css">
     <link rel="stylesheet" href="/css/footer.css">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
     <title>CinePop</title>
 </head>
 
@@ -274,7 +275,7 @@
                     <p class="desc-top2">Plan showtimes across studios. Overlapping slots in the same studio are blocked
                         automatically.</p>
                 </div>
-                <a class="btn-am" href="#">
+                <button class="btn-am" id="add_schedule" type="button">
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M7.7251 3.21875V12.2313" stroke-width="1.2875" stroke-linecap="round"
                             stroke-linejoin="round" stroke="#20282A" />
@@ -284,7 +285,7 @@
                     <p>
                         Add schedule
                     </p>
-                </a>
+                </button>
             </div>
             <div class="section-main-mv">
                 <div class="flex flex-row justify-between items-end gap-5">
@@ -361,12 +362,9 @@
                             <path d="M6.56006 2.7334L10.3867 6.56006L6.56006 10.3867" stroke-width="1.09333"
                                 stroke-linecap="round" stroke-linejoin="round" stroke="#2C3639" />
                         </svg>
-
-
                     </a>
                 </div>
             </div>
-
         </section>
     </main>
     <footer>
@@ -399,6 +397,7 @@
             <p>© 2026 CinePop.</p>
         </div>
     </footer>
+    <script src="/script/schedule.js"></script>
 </body>
 
 </html>
