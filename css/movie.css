@@ -883,6 +883,23 @@ tbody {
     align-items: end;
 }
 
+.warning {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    width: 560px;
+    height: fit-content;
+    background-color: #DCD7C9;
+    padding: 10px;
+    border-top: 1px solid #2C363929;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
 .container-mid {
     display: flex;
     flex-direction: column;
