@@ -1,5 +1,6 @@
 body {
     background-color: #2C3639F7;
+    margin: 0;
 }
 
 .section-1 {
@@ -15,8 +16,8 @@ body {
     background-color: #3F4E4F;
     border-radius: 20px;
     border: 1px solid #DCD7C929;
-    width: 238px;
-    height: 460px;
+    width: 268px;
+    height: fit-content;
     padding: 27px 15px;
 }
 

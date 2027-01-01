@@ -1,5 +1,6 @@
 body {
     background-color: #2C3639F7;
+    margin: 0;
 }
 
 /* admin movies */
@@ -8,7 +9,6 @@ body {
     justify-content: space-between;
     padding: 28px 42px;
     gap: 16px;
-    margin-bottom: 50px;
 }
 
 .panel {
