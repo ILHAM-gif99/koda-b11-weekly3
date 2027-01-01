@@ -12,6 +12,7 @@ async function movie() {
         const offset = (page - 1) * limit;
         const end = offset + limit;
         const pathPoster = "https://image.tmdb.org/t/p/w780"
+        const totalPage = data.length / limit
 
         const tbody = $("tbody")
         data.slice(offset, end).forEach(mv => {
@@ -45,6 +46,18 @@ async function movie() {
 
             tbody.append($("<tr>").append(tdImg, tdCategory, tdUpcom, tdBtn))
         });
+
+        const divBtnPage = $("<div>").addClass("btn-bottom")
+        for (let i = 1; i <= totalPage; i++) {
+            const btnNomor = $("<a>").attr("href", "admin-movies.html?page=" + i).text(i)
+            if (i === page) {
+                btnNomor.addClass("btn-no-select")
+            } else {
+                btnNomor.addClass("btn-no")
+            }
+            divBtnPage.append(btnNomor)
+        }
+        $("#card_table").append(divBtnPage)
     } catch (error) {
         console.log(error)
     }
