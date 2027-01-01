@@ -588,15 +588,18 @@ tbody {
     align-items: center;
     background-color: #2C36391A;
     border-radius: 999px;
-    padding: 4px 10px;
+    height: 30px;
+    gap: 4px;
+    padding: 10px;
+    border: none;
+}
+
+.vp p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
     font-size: 12px;
     color: #4E5B5B;
-    text-decoration: none;
-    height: 20px;
-    gap: 4px;
 }
 
 .ed {
@@ -605,15 +608,18 @@ tbody {
     align-items: center;
     background-color: #C9C2B3;
     border-radius: 999px;
-    padding: 4px 10px;
+    height: 30px;
+    gap: 4px;
+    padding: 10px;
+    border: none;
+}
+
+.ed p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
     font-size: 12px;
-    color: #2C3639;
-    text-decoration: none;
-    height: 20px;
-    gap: 4px;
+    color: #4E5B5B;
 }
 
 .hd {
@@ -622,16 +628,19 @@ tbody {
     align-items: center;
     background-color: #C9C2B3;
     border-radius: 999px;
-    padding: 4px 10px;
+    padding: 10px;
+    height: 30px;
+    gap: 4px;
+    margin-top: -20px;
+    border: none;
+}
+
+.hd p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
     font-size: 12px;
     color: #2C3639;
-    text-decoration: none;
-    height: 20px;
-    gap: 4px;
-    margin-top: -20px;
 }
 
 .dlt {
@@ -640,16 +649,19 @@ tbody {
     align-items: center;
     background-color: #8A4B3C;
     border-radius: 999px;
-    padding: 4px 10px;
+    padding: 10px;
+    height: 30px;
+    gap: 4px;
+    margin-top: -20px;
+    border: none;
+}
+
+.dlt p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
     font-size: 12px;
     color: #DCD7C9;
-    text-decoration: none;
-    height: 20px;
-    gap: 4px;
-    margin-top: -20px;
 }
 
 .btn-bottom {
