@@ -136,6 +136,20 @@ function afterAdd() {
         pActivate.textContent = "Activate"
         btnActivate.append(imgActivate, pActivate)
 
+        btnActivate.addEventListener("click", function () {
+            if (pActivate.textContent === "Activate") {
+                status.setAttribute("class", "active")
+                status.textContent = "Active"
+                pActivate.textContent = "Paused"
+                imgActivate.setAttribute("src", "/img/icon-pause.png")
+            } else {
+                status.setAttribute("class", "status")
+                status.textContent = "Paused"
+                pActivate.textContent = "Activate"
+                imgActivate.setAttribute("src", "/img/icon-activated.png")
+            }
+        })
+
         const btnDelete = document.createElement("button")
         btnDelete.setAttribute("type", "button")
         btnDelete.setAttribute("class", "delete")
