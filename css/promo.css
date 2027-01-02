@@ -1,0 +1,671 @@
+body {
+    background-color: #2C3639F7;
+    margin: 0;
+}
+
+.section-1 {
+    display: flex;
+    justify-content: space-between;
+    padding: 28px 42px;
+    gap: 16px;
+}
+
+.panel {
+    display: flex;
+    flex-direction: column;
+    background-color: #3F4E4F;
+    border-radius: 20px;
+    border: 1px solid #DCD7C929;
+    width: 268px;
+    height: fit-content;
+    padding: 27px 15px;
+}
+
+.headline {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 4px 12px;
+    border-bottom: 1px dashed #DCD7C92E;
+    margin-bottom: 8px;
+}
+
+.jdl-menu {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 11px;
+    color: #D9C8B5;
+}
+
+.name-logo {
+    margin: 0;
+    font-family: "Baloo 2";
+    font-weight: bold;
+    font-size: 21px;
+    color: #DCD7C9;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+}
+
+.menu-show {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 12px;
+    background-color: #A27B5C;
+    width: 240px;
+    padding-right: 5px;
+    text-decoration: none;
+}
+
+.menu-reg-show {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    padding: 10px 13px;
+    border-radius: 12px;
+    background-color: transparent;
+    gap: 12px;
+}
+
+.menu-reg-show>p {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #20282A;
+}
+
+
+.menu-reg-full {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+.menu-reg {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    padding: 10px 13px;
+    border-radius: 12px;
+    background-color: transparent;
+    gap: 12px;
+}
+
+.menu-reg>p {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #C1C4BC;
+}
+
+.notif-show {
+    background-color: #DCD7C924;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #20282A;
+}
+
+.notif {
+    background-color: #DCD7C924;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #C1C4BC;
+}
+
+.bottom-menu {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border-top: 1px dashed #DCD7C92E;
+    padding-top: 12px;
+    gap: 8px;
+}
+
+.bottom-menu>p {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #9DA5A0;
+}
+
+.section-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    width: 100%;
+}
+
+.sect-2-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    width: 100%;
+}
+
+.headline-sect2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 4px;
+}
+
+.jdl-top2 {
+    margin: 0;
+    font-family: "Baloo 2";
+    font-weight: bold;
+    font-size: 36px;
+    color: #DCD7C9;
+}
+
+.desc-top2 {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 14px;
+    color: #C1C4BC;
+}
+
+.btn-am {
+    display: flex;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+    background-color: #A27B5C;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 15px;
+    color: #20282A;
+    border-radius: 999px;
+    gap: 4px;
+    width: 136px;
+    height: 40px;
+    border: none;
+}
+.table-mov {
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+thead {
+    border-radius: 20px;
+    background-color: #C9C2B3;
+    border-spacing: 0 10px;
+}
+
+th {
+    border: none;
+    margin: 0;
+    width: 1020px;
+    padding: 15px;
+    text-align: left;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #4E5B5B;
+}
+
+td {
+    padding: 10px 15px;
+
+}
+
+tr {
+    border: 1px solid #2C363929;
+
+}
+
+tbody {
+    padding: 2px;
+    background-color: #E9E5DC;
+    border-radius: 20px;
+}
+
+.section-main-mv {
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    background-color: #DCD7C9;
+    padding: 22px;
+    margin-top: 20px;
+
+}
+
+.jdl-main-mv {
+    margin: 0;
+    font-family: "Baloo 2";
+    font-weight: bold;
+    font-size: 26px;
+    color: #2C3639;
+}
+
+.desc-main-mv {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 14px;
+    color: #4E5B5B;
+}
+
+.promo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 210px;
+    gap: 6px;
+}
+
+.promo div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.nm-promo {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.status{
+    display: flex;
+    border-radius: 999px;
+    padding: 3px 10px;
+    background-color: #2C36391A;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #4E5B5B;
+}
+
+.info-promo {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #4E5B5B;
+}
+
+.dicount{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.off{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.max{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #4E5B5B;
+}
+
+.validity{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.end{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.start{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #4E5B5B;
+}
+
+.usage{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.use{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.limit{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #4E5B5B;
+}
+
+.btn-prm {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    align-items: center;
+    width: 190px;
+    height: 90px;
+    gap: 6px;
+}
+
+.edit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #C9C2B3;
+    border-radius: 999px;
+    padding: 16px 14px;
+    height: 20px;
+    gap: 4px;
+    border: none;
+}
+
+.edit>p {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #2C3639;
+}
+
+.delete {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #8A4B3C;
+    border-radius: 999px;
+    padding: 16px 14px;
+    height: 20px;
+    gap: 4px;
+    border: none;
+    margin-top: -20px;
+}
+
+.delete>p {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #DCD7C9;
+}
+
+/* Overlay add promo */
+.overlay {
+    position: absolute;
+    z-index: 200;
+    background: rgba(0, 0, 0, 0.55);
+    inset: 0;
+    width: 100%;
+    height: 2070px;
+}
+
+.card-edit {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    margin-top: 200px;
+}
+
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #DCD7C9;
+    padding: 22px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    width: 560px;
+    height: 60px;
+}
+
+.card-top>div {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 4px;
+}
+
+.card-top>div>p {
+    margin: 0;
+    font-family: "Baloo 2";
+    font-weight: bold;
+    font-size: 20px;
+    color: #2C3639;
+}
+
+.card-mid {
+    display: flex;
+    justify-content: start;
+    align-items: end;
+}
+
+.container-mid {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    width: 560px;
+    height: fit-content;
+    background-color: #DCD7C9;
+    padding: 10px;
+    border-top: 1px solid #2C363929;
+}
+
+.form-top{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    width: 560px;
+    padding: 0px 20px;
+    gap: 10px;
+}
+
+.promo-code{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: start;
+    gap: 6px;
+    width: 242px;
+}
+
+.promo-code label{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.promo-code input{
+    border: 1px solid #2C363938;
+    width: 242px;
+    background-color: #E9E5DC;
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #2C3639;
+}
+
+.promo-code select{
+    border: 1px solid #2C363938;
+    width: 260px;
+    background-color: #E9E5DC;
+    border-radius: 10px;
+    padding: 12px 12px;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #2C3639;
+}
+
+.promo-code p {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #4E5B5B;
+}
+
+.form-mid{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    width: 560px;
+    padding: 0px 20px;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.desc-promo{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 4px;
+}
+.desc-promo label{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.desc-promo p{
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 400;
+    font-size: 12px;
+    color: #6F7B79;
+}
+
+.form-mid input{
+    border: 1px solid #2C363938;
+    width: 510px;
+    background-color: #E9E5DC;
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 12px;
+    color: #2C3639;
+}
+
+.form-bot{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 560px;
+    padding: 0px 20px;
+    margin-top: 20px;
+}
+
+
+
+.btn-showtime {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    background-color: #E9E5DC;
+    width: 560px;
+    height: 70px;
+    gap: 10px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.cancel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #C9C2B3;
+    border-radius: 999px;
+    padding: 10px 20px;
+    border: none;
+}
+
+.cancel p {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+.add {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #A27B5C;
+    border-radius: 999px;
+    padding: 10px 20px;
+    border: none;
+    margin-right: 10px;
+    gap: 6px;
+}
+
+.add p {
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}

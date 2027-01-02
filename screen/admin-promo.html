@@ -10,6 +10,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap"
         rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="/css/promo.css">
     <link rel="stylesheet" href="/css/nav.css">
     <link rel="stylesheet" href="/css/footer.css">
@@ -273,7 +274,7 @@
                     <p class="desc-top2">Create discount codes, cap their value, and control when they can be redeemed.
                     </p>
                 </div>
-                <a class="btn-am" href="#">
+                <button class="btn-am" id="add_promo" type="button">
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M7.7251 3.21875V12.2313" stroke-width="1.2875" stroke-linecap="round"
                             stroke-linejoin="round" stroke="#20282A" />
@@ -283,7 +284,7 @@
                     <p>
                         Add promo
                     </p>
-                </a>
+                </button>
             </div>
             <div class="section-main-mv">
                 <p class="jdl-main-mv">All promos</p>
@@ -352,8 +353,75 @@
                     </table>
                 </div>
             </div>
-
         </section>
+        <div class="overlay">
+            <div class="card-edit">
+                <div class="card-top">
+                    <div>
+                        <img src="/img/icon-date-black.png" alt="">
+                        <p>Add promo</p>
+                    </div>
+                    <button id="close" type="button">
+                        <img src="/img/icon-close.png" alt="">
+                    </button>
+                </div>
+                <div class="card-mid">
+                    <form>
+                        <div class="container-mid">
+                            <div class="form-top">
+                                <div class="promo-code">
+                                    <label for="promo_code">Promo code</label>
+                                    <input type="text" name="name_promo" id="name_promo" placeholder="e.g. POPCORN10">
+                                    <p>3-20 characters: letters, numbers, dashes,
+                                        underscores.</p>
+                                </div>
+                                <div class="promo-code">
+                                    <label for="discount_type">Discount type</label>
+                                    <select name="discount_type" id="discount_type">
+                                        <option value="">Percentage(%)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-mid">
+                                <div class="desc-promo">
+                                    <label for="description">Description</label>
+                                    <p>optional, shown on promo chips</p>
+                                </div>
+                                <input type="text" name="desc_promo" id="desc_promo"
+                                    placeholder="Leave blank to auto-generate">
+                            </div>
+                            <div class="form-bot">
+                                <div class="promo-code">
+                                    <label for="">Discount (%)</label>
+                                    <input type="number" name="discount" id="discount">
+                                </div>
+                                <div class="promo-code">
+                                    <label for="">Max discount cap (Rp)</label>
+                                    <input type="number" name="max_discount" id="max_discount">
+                                </div>
+                                <div class="promo-code">
+                                    <label for="">Minimum spend (Rp)</label>
+                                    <input type="number" name="min_spend" id="min_spend">
+                                </div>
+                                <div class="promo-code">
+                                    <label for="">Usage limit</label>
+                                    <input type="number" name="usage_limit" id="usage_limit">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="btn-showtime">
+                            <button class="cancel" type="button">
+                                <p>Cancel</p>
+                            </button>
+                            <button id="add" class="add" type="submit">
+                                <img src="/img/icon-save.png" alt="">
+                                <p>Add promo</p>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
     </main>
     <footer>
         <div class="top">
