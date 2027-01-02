@@ -38,7 +38,6 @@ function addPromo() {
 
     })
 }
-addPromo()
 
 function afterAdd() {
     let promo = JSON.parse(window.localStorage.getItem("promo")) || []
@@ -140,6 +139,7 @@ function afterAdd() {
         const btnDelete = document.createElement("button")
         btnDelete.setAttribute("type", "button")
         btnDelete.setAttribute("class", "delete")
+        btnDelete.setAttribute("data-id", promo.id)
 
         const imgDelete = document.createElement("img")
         imgDelete.setAttribute("src", "/img/icon-delete.png")
@@ -157,4 +157,96 @@ function afterAdd() {
     });
 
 }
+
+function deletePromo() {
+    const body = document.querySelector("body")
+    const tbody = document.querySelector("tbody")
+
+    tbody.addEventListener("click", function (e) {
+
+        const btnDlt = e.target.closest(".delete")
+
+        const promo = JSON.parse(window.localStorage.getItem("promo")) || []
+        const id = Number(btnDlt.getAttribute("data-id"))
+        const hapus = promo.findIndex((hps) => hps.id === id)
+        const item = promo[hapus]
+        const baris = btnDlt.closest("tr")
+
+        const cardOverlay = document.createElement("div")
+        cardOverlay.setAttribute("class", "overlay-dlt")
+        const cardEdit = document.createElement("div")
+        cardEdit.setAttribute("class", "card-edit")
+
+        const cardTop = document.createElement("div")
+        cardTop.setAttribute("class", "card-top-dlt")
+        const jdlCardTop = document.createElement("div")
+        const imgJdl = document.createElement("img")
+        imgJdl.setAttribute("src", "/img/icon-date-black.png")
+        const pJdl = document.createElement("p")
+        pJdl.textContent = "Delete promo"
+        jdlCardTop.append(imgJdl, pJdl)
+
+        const btnClose = document.createElement("button")
+        btnClose.setAttribute("id", "close")
+        btnClose.setAttribute("type", "button")
+
+        const imgClose = document.createElement("img")
+        imgClose.setAttribute("src", "/img/icon-close.png")
+        btnClose.append(imgClose)
+        cardTop.append(jdlCardTop, btnClose)
+
+        const cardMid = document.createElement("div")
+        cardMid.setAttribute("class", "card-mid-dlt")
+        const warning = document.createElement("p")
+        warning.setAttribute("class", "warning")
+        warning.textContent = `Delete ${item.desc_promo} (${item.discount}% off) ? This cannot be undone.`
+        cardMid.append(warning)
+
+
+        const button = document.createElement("div")
+        button.setAttribute("class", "btn-showtime")
+        const btnCancel = document.createElement("button")
+        btnCancel.setAttribute("class", "cancel")
+        btnCancel.setAttribute("type", "button")
+        const pCancel = document.createElement("p")
+        pCancel.textContent = "Cancel"
+        btnCancel.append(pCancel)
+
+        const btnDelete = document.createElement("button")
+        btnDelete.setAttribute("class", "add")
+        btnDelete.setAttribute("type", "button")
+        btnDelete.setAttribute("id", "delete")
+
+        const imgDelete = document.createElement("img")
+        imgDelete.setAttribute("src", "/img/icon-save.png")
+        const pDelete = document.createElement("p")
+        pDelete.textContent = "Delete promo"
+
+        btnDelete.append(imgDelete, pDelete)
+        button.append(btnCancel, btnDelete)
+
+        btnDelete.addEventListener("click", function () {
+            promo.splice(hapus, 1)
+            window.localStorage.setItem("promo", JSON.stringify(promo))
+            baris.remove()
+            window.alert("promo successfully deleted")
+            cardOverlay.remove()
+        })
+
+        btnCancel.addEventListener("click", function () {
+            cardOverlay.remove()
+        })
+
+        btnClose.addEventListener("click", function () {
+            cardOverlay.remove()
+        })
+
+        cardEdit.append(cardTop, cardMid, button)
+        cardOverlay.append(cardEdit)
+        body.append(cardOverlay)
+    })
+}
+deletePromo()
 afterAdd()
+addPromo()
+

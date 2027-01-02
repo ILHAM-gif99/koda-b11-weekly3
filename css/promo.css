@@ -208,6 +208,7 @@ body {
     height: 40px;
     border: none;
 }
+
 .table-mov {
     border-radius: 20px;
     overflow: hidden;
@@ -303,7 +304,7 @@ tbody {
     color: #2C3639;
 }
 
-.status{
+.status {
     display: flex;
     border-radius: 999px;
     padding: 3px 10px;
@@ -323,13 +324,13 @@ tbody {
     color: #4E5B5B;
 }
 
-.dicount{
+.dicount {
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
 
-.off{
+.off {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -337,7 +338,7 @@ tbody {
     color: #2C3639;
 }
 
-.max{
+.max {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -345,13 +346,13 @@ tbody {
     color: #4E5B5B;
 }
 
-.validity{
+.validity {
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
 
-.end{
+.end {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -359,7 +360,7 @@ tbody {
     color: #2C3639;
 }
 
-.start{
+.start {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -367,13 +368,13 @@ tbody {
     color: #4E5B5B;
 }
 
-.usage{
+.usage {
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
 
-.use{
+.use {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -381,7 +382,7 @@ tbody {
     color: #2C3639;
 }
 
-.limit{
+.limit {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -441,6 +442,10 @@ tbody {
 }
 
 /* Overlay add promo */
+.overlay-none {
+    display: none;
+}
+
 .overlay {
     position: absolute;
     z-index: 200;
@@ -492,6 +497,22 @@ tbody {
     align-items: end;
 }
 
+.card-mid-dlt p {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    width: 560px;
+    height: fit-content;
+    background-color: #DCD7C9;
+    padding: 20px 22px;
+    border-top: 1px solid #2C363929;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 500;
+    font-size: 14px;
+    color: #2C3639;
+}
+
 .container-mid {
     display: flex;
     flex-direction: column;
@@ -504,7 +525,7 @@ tbody {
     border-top: 1px solid #2C363929;
 }
 
-.form-top{
+.form-top {
     display: flex;
     justify-content: start;
     align-items: start;
@@ -513,7 +534,7 @@ tbody {
     gap: 10px;
 }
 
-.promo-code{
+.promo-code {
     display: flex;
     justify-content: center;
     flex-direction: column;
@@ -522,7 +543,7 @@ tbody {
     width: 242px;
 }
 
-.promo-code label{
+.promo-code label {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -530,7 +551,7 @@ tbody {
     color: #2C3639;
 }
 
-.promo-code input{
+.promo-code input {
     border: 1px solid #2C363938;
     width: 242px;
     background-color: #E9E5DC;
@@ -543,7 +564,7 @@ tbody {
     color: #2C3639;
 }
 
-.promo-code select{
+.promo-code select {
     border: 1px solid #2C363938;
     width: 260px;
     background-color: #E9E5DC;
@@ -564,7 +585,7 @@ tbody {
     color: #4E5B5B;
 }
 
-.form-mid{
+.form-mid {
     display: flex;
     flex-direction: column;
     justify-content: start;
@@ -575,13 +596,14 @@ tbody {
     margin-top: 10px;
 }
 
-.desc-promo{
+.desc-promo {
     display: flex;
     justify-content: start;
     align-items: center;
     gap: 4px;
 }
-.desc-promo label{
+
+.desc-promo label {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
@@ -589,7 +611,7 @@ tbody {
     color: #2C3639;
 }
 
-.desc-promo p{
+.desc-promo p {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: 400;
@@ -597,7 +619,7 @@ tbody {
     color: #6F7B79;
 }
 
-.form-mid input{
+.form-mid input {
     border: 1px solid #2C363938;
     width: 510px;
     background-color: #E9E5DC;
@@ -610,7 +632,7 @@ tbody {
     color: #2C3639;
 }
 
-.form-bot{
+.form-bot {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     width: 560px;
@@ -666,6 +688,69 @@ tbody {
     margin: 0;
     font-family: "Space Grotesk";
     font-weight: bold;
+    font-size: 14px;
+    color: #2C3639;
+}
+
+/* Overlay delete */
+.overlay-none {
+    display: none;
+}
+
+.overlay-dlt {
+    position: absolute;
+    z-index: 200;
+    background: rgba(0, 0, 0, 0.55);
+    inset: 0;
+    width: 100%;
+    height: 2070px;
+}
+
+.card-top-dlt {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #DCD7C9;
+    padding: 22px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    width: 560px;
+    height: 60px;
+}
+
+.card-top-dlt>div {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 4px;
+}
+
+.card-top-dlt>div>p {
+    margin: 0;
+    font-family: "Baloo 2";
+    font-weight: bold;
+    font-size: 20px;
+    color: #2C3639;
+}
+
+.card-mid-dlt {
+    display: flex;
+    justify-content: start;
+    align-items: end;
+}
+
+.card-mid-dlt p {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    width: 560px;
+    height: fit-content;
+    background-color: #DCD7C9;
+    padding: 20px 22px;
+    border-top: 1px solid #2C363929;
+    margin: 0;
+    font-family: "Space Grotesk";
+    font-weight: 500;
     font-size: 14px;
     color: #2C3639;
 }
