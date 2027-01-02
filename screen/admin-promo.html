@@ -354,7 +354,7 @@
                 </div>
             </div>
         </section>
-        <div class="overlay">
+        <div id="overlay" class="overlay-none">
             <div class="card-edit">
                 <div class="card-top">
                     <div>
@@ -378,7 +378,7 @@
                                 <div class="promo-code">
                                     <label for="discount_type">Discount type</label>
                                     <select name="discount_type" id="discount_type">
-                                        <option value="">Percentage(%)</option>
+                                        <option value="percentage">Percentage(%)</option>
                                     </select>
                                 </div>
                             </div>
@@ -410,7 +410,7 @@
                             </div>
                         </div>
                         <div class="btn-showtime">
-                            <button class="cancel" type="button">
+                            <button id="cancel" class="cancel" type="button">
                                 <p>Cancel</p>
                             </button>
                             <button id="add" class="add" type="submit">
@@ -453,6 +453,7 @@
             <p>© 2026 CinePop.</p>
         </div>
     </footer>
+    <script src="/script/admin-promo.js"></script>
 </body>
 
 </html>
